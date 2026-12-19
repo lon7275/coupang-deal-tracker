@@ -71,7 +71,7 @@ def run_pipeline(
     offline: bool = False,
     strict: bool = False,
     force: bool = False,
-    delay_seconds: float = 0.25,
+    delay_seconds: float = 0.15,
     timeout: float = 12.0,
 ) -> dict:
     now = datetime.now(TAIPEI_TZ)
