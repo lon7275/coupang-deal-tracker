@@ -33,3 +33,21 @@ def test_run_pipeline_offline_generates_valid_static_site(tmp_path: Path) -> Non
     assert "var BOARD = {" in html_text
     assert "{{" not in html_text
     assert report["bootstrapped_history_points"] > 0
+
+
+def test_run_pipeline_offline_applies_manual_quotes(tmp_path: Path) -> None:
+    manual = tmp_path / "manual.json"
+    manual.write_text(
+        '{"quotes":[{"sku_id":"sku-016-152f17c1","platform":"coupang","total_price":120,"packs":4,"in_stock":true,"verified":true}]}',
+        encoding="utf-8",
+    )
+    out_json = tmp_path / "data.json"
+    report = run_pipeline(
+        db_path=tmp_path / "prices.db",
+        output_html=tmp_path / "index.html",
+        output_json=out_json,
+        report_path=tmp_path / "report.json",
+        manual_quotes_path=manual,
+        offline=True,
+    )
+    assert report["summary"]["live_coupang_count"] == 1

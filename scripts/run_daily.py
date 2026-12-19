@@ -87,12 +87,16 @@ def run_pipeline(
         export_manual_template(items, export_template_path)
 
     existing_today = storage.get_quotes_for_date(run_date)
+    manual_path = manual_quotes_path if (manual_quotes_path and manual_quotes_path.is_file()) else None
 
     if offline:
-        quotes_by_sku: dict[str, dict[str, PlatformQuote]] = existing_today
+        if manual_path is not None:
+            from src.fetchers.manual_import import load_manual_quotes
+            for mq in load_manual_quotes(manual_path):
+                storage.save_quote(run_date, mq)
+        quotes_by_sku: dict[str, dict[str, PlatformQuote]] = storage.get_quotes_for_date(run_date)
     else:
         target_ids = None if fetch_all else select_verification_targets(items, existing_today)
-        manual_path = manual_quotes_path if (manual_quotes_path and manual_quotes_path.is_file()) else None
         fetched = fetch_all_quotes(
             items,
             target_sku_ids=target_ids,
