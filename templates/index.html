@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{META_DESCRIPTION}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#fffdf7; --surface:#ffffff; --text:#14213d; --dim:#5b6472; --border:#e8e2d4;
+  --accent:#ff6b1a; --navy:#14213d; --sun:#ffc531; --save:#1e9e6a; --blue:#2563eb; --purple:#7c3aed;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1526; --surface:#16213a; --text:#f4f1e8; --dim:#a7b0c2; --border:#2a3752;
+    --accent:#ff7d33; --navy:#0a1120; --save:#3ecf8e; --blue:#5b8cff;
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--bg);color:var(--text);line-height:1.55;
+  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+a{color:inherit}
+.wrap{max-width:768px;margin:0 auto;padding:0 16px 40px}
+header{background:var(--navy);color:#fff}
+.head-in{max-width:768px;margin:0 auto;padding:16px}
+h1{margin:0;font-size:24px;font-weight:900;line-height:1.3}
+.snapshot{margin:6px 0 0;font-size:12.5px;color:rgba(255,255,255,.72)}
+.counts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;font-size:14px}
+.counts span{background:rgba(255,255,255,.10);border-radius:999px;padding:4px 12px;font-variant-numeric:tabular-nums}
+.counts .hot{background:var(--accent);font-weight:800}
+section.today{margin-top:16px;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:12px 14px;font-size:14px}
+section.today h2{margin:0 0 4px;font-size:16px;font-weight:900}
+section.today p{margin:2px 0;font-variant-numeric:tabular-nums}
+section.today .dim{color:var(--dim)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.tabs button{
+  font:inherit;font-size:14px;min-height:36px;border-radius:999px;padding:6px 14px;cursor:pointer;
+  background:var(--surface);color:var(--dim);border:1px solid var(--border);font-variant-numeric:tabular-nums;
+}
+.tabs button[aria-selected="true"]{background:var(--navy);color:#fff;font-weight:800;border-color:var(--navy)}
+@media (prefers-color-scheme:dark){.tabs button[aria-selected="true"]{background:var(--sun);color:#14213d;border-color:var(--sun)}}
+.sec-head{margin:26px 0 4px;font-size:18px;font-weight:900}
+.sec-head .n{margin-left:8px;font-size:14px;font-weight:700;color:var(--dim);font-variant-numeric:tabular-nums}
+.sec-note{margin:0 0 12px;font-size:13.5px;color:var(--dim);line-height:1.6}
+ul.cards{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:12px;box-shadow:0 1px 3px rgba(20,33,61,.06)}
+.card.dimmed{opacity:.78}
+.card-in{display:flex;gap:12px}
+.tile{flex:none;width:56px;height:56px;border-radius:12px;background:color-mix(in srgb,var(--sun) 32%,transparent);
+  display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;color:var(--accent)}
+.card-body{min-width:0;flex:1}
+.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.card h3{margin:0;font-size:16px;font-weight:800;line-height:1.4;min-width:0}
+.rank{display:inline-block;background:var(--navy);color:var(--sun);border-radius:6px;padding:1px 7px;
+  font-size:12px;font-weight:900;margin-right:6px;vertical-align:2px;font-variant-numeric:tabular-nums}
+.badge{flex:none;max-width:48%;text-align:center;border-radius:999px;padding:4px 10px;
+  font-size:13.5px;font-weight:900;line-height:1.3;font-variant-numeric:tabular-nums}
+.badge.deal{background:var(--accent);color:#fff}
+.badge.reverse{background:var(--blue);color:#fff}
+.badge.pending{border:1.5px dashed var(--dim);color:var(--dim)}
+.coupang-line{margin:4px 0 0;font-size:16px;font-weight:900;font-variant-numeric:tabular-nums}
+.coupang-line .dim{color:var(--dim);font-weight:700;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;font-size:12px}
+.chip{border-radius:999px;padding:2px 9px;font-weight:700;background:var(--bg);color:var(--dim);border:1px solid var(--border);font-variant-numeric:tabular-nums}
+.chip.navy{background:var(--navy);color:var(--sun);border-color:var(--navy)}
+.chip.sun{background:color-mix(in srgb,var(--sun) 40%,transparent);color:var(--text);border-color:transparent}
+.chip.purple{background:var(--purple);color:#fff;border-color:var(--purple)}
+.chip.green{background:var(--save);color:#fff;border-color:var(--save)}
+.chip.blue{background:var(--blue);color:#fff;border-color:var(--blue)}
+.chip.dashed{border-style:dashed}
+.chip.warn{border-color:var(--accent);color:var(--accent);border-style:dashed;background:transparent}
+.meta{margin:6px 0 0;font-size:12.5px;color:var(--dim);line-height:1.6;font-variant-numeric:tabular-nums}
+.meta b{color:var(--text)}
+.meta.warn{color:var(--accent);font-weight:700}
+.meta.formula{font-weight:800}
+.meta.formula.save{color:var(--save)}
+.meta.formula.blue{color:var(--blue)}
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px;text-align:center}
+.cell{display:block;text-decoration:none;border-radius:12px;padding:6px 4px;background:var(--bg);color:var(--dim)}
+.cell.win{background:color-mix(in srgb,var(--sun) 38%,transparent);color:var(--text);box-shadow:inset 0 0 0 1.5px var(--sun)}
+.cell.est{border:1.5px dashed color-mix(in srgb,var(--dim) 55%,transparent)}
+.cell .plat{display:block;font-size:12px;font-weight:800;opacity:.85}
+.cell .amt{display:block;font-weight:900;font-size:13.5px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cell .sub{display:block;font-size:11px;line-height:1.45;opacity:.85;font-variant-numeric:tabular-nums}
+.cell .sub.ok{color:var(--save);font-weight:800;opacity:1}
+.buy{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;margin-top:10px;
+  border-radius:12px;background:var(--accent);color:#fff;font-weight:900;text-decoration:none;
+  padding:10px 14px;text-align:center;font-variant-numeric:tabular-nums}
+.buy.blue{background:var(--blue)}
+.buy:active{transform:scale(.99)}
+.history{margin-top:8px}
+.history svg{display:block;margin-top:6px;width:100%;max-width:320px;height:44px}
+.empty{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px;font-size:14px}
+.empty p{margin:0}
+.empty .dim{color:var(--dim);margin-top:4px;line-height:1.65}
+
+.claw-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.claw-row{display:flex;gap:10px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:10px 12px;text-decoration:none}
+.claw-row .rank{margin:0;flex:none}
+.claw-main{min-width:0;flex:1}
+.claw-name{font-weight:800;font-size:15px;line-height:1.4}
+.claw-meta{font-size:12.5px;color:var(--dim);font-variant-numeric:tabular-nums;line-height:1.6}
+.claw-g{flex:none;text-align:right;font-weight:900;color:var(--purple);font-variant-numeric:tabular-nums;line-height:1.3}
+.claw-g small{display:block;font-size:11px;color:var(--dim);font-weight:700}
+details.pending{margin-top:30px}
+details.pending>summary{cursor:pointer;font-size:18px;font-weight:900;min-height:36px}
+details.pending>summary .n{margin-left:8px;font-size:14px;font-weight:700;color:var(--dim);font-variant-numeric:tabular-nums}
+footer{margin-top:34px;font-size:12.5px;line-height:1.75;color:var(--dim)}
+footer h2{font-size:14px;font-weight:900;color:var(--text);margin:0 0 6px}
+footer p{margin:0 0 10px}
+footer strong{color:var(--text)}
+@media (max-width:480px){.tile{width:40px;height:40px;font-size:18px;border-radius:10px}.card-in{gap:9px}}
+@media (prefers-reduced-motion:reduce){.buy:active{transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="head-in">
+    <h1>雙邊核實真特價・娃娃機零食排行</h1>
+    <p class="snapshot">{{SNAPSHOT_LINE}}</p>
+    <div class="counts">
+      {{COUNTS_HTML}}
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="today" aria-label="今日變動">
+    <h2>今日變動</h2>
+    {{TODAY_HTML}}
+  </section>
+
+  <div class="tabs" role="tablist" aria-label="類別頁籤" id="tabs"></div>
+
+  <h2 class="sec-head">雙邊核實特價<span class="n" id="deal-count"></span></h2>
+  <p class="sec-note">首頁只放雙邊核實達門檻的真特價與反向特價。門檻：餅乾類／iPhone／iPad／Mac／Apple 生態／筆電便宜 10% 以上，洋芋片與膨化零食（可樂果、卡迪那、滿天星、寶咔咔）／電腦周邊／充電配件 15% 以上，雙向適用；Apple 商品另以官網價為基準，任一平台核實售價低於官網 15% 以上也上榜。</p>
+  <div id="deals"></div>
+
+  <h2 class="sec-head">反向特價：其他平台比酷澎便宜<span class="n" id="reverse-count"></span></h2>
+  <p class="sec-note">momo／PChome 同規格反而便宜達門檻、且雙邊當日商品頁核實、規格與貨源對齊、熱門度達標，才列反向特價。</p>
+  <div id="reverse"></div>
+
+
+  <div id="claw-wrap">
+  <h2 class="sec-head">娃娃機已核實<span class="n">{{CLAW_COUNT_TEXT}}</span></h2>
+  <p class="sec-note">酷澎商品頁今日已核實、未列特價與待核實候選的零食今日僅 1 款；每包 NT$25 以下、效期剩 3 個月以上，點列直達酷澎商品頁。</p>
+  <div id="claw"></div>
+  </div>
+
+  <details class="pending" id="pending-details">
+    <summary>待核實候選（摺疊）<span class="n" id="pending-count"></span></summary>
+    <p class="sec-note" style="margin-top:6px">估算價差達門檻，但便宜方或對照方至少一邊還不是當日商品頁核實價，或規格／貨源未對齊、熱門度不足，所以不算特價、也不算反向特價。每列標示尚未上榜的原因、三平台價格與核實狀態、價差算式、最後核實時間、核實歷史最低與近 30 天走勢（綠點＝核實、灰點＝彙整估算）；零食依娃娃機適合度排序，其餘依價差排序。</p>
+    <div id="pending"></div>
+  </details>
+
+  <footer>
+    <h2>規則與追蹤範圍說明</h2>
+    <p><strong>{{FOOTER_SNAPSHOT_LEAD}}</strong>價格與庫存隨時變動，下單前請以各平台商品頁顯示為準。</p>
+    <p>追蹤範圍：洋芋片與餅乾・零食小包裝（酷澎每包 NT$25 以下、無下限，多包裝整組換算每包價），餅乾種類包含消化餅、威化餅、蘇打餅、夾心餅乾、蛋捲、米餅／米果、蝦餅、蔬菜餅、起司餅、巧克力餅乾、燕麥餅、手工餅乾等，並納入聯華食品的可樂果、卡迪那、滿天星、寶咔咔小包裝；每包常見售價一定超過 NT$25 的品項（如蓮花餅、萬歲牌堅果、元本山海苔）不追蹤、也不搜尋。零食是娃娃機獎品用途，必須個別包裝，優先單價低、體積大／克數多／包裝蓬鬆的品項；卡片標示每包克數、每元克數（g/NT$）、單包尺寸與效期（有標示才列、未標示寫「未標示」）與娃娃機適合度（0–100＝體積蓬鬆度 40%＋品牌知名度 20%＋g/NT$ 20%＋單價越低越好 20%，效期不計分；效期剩不到 3 個月直接排除，只顯示款數、不顯示名稱）。電腦周邊只追熱門滑鼠與耳機；iPhone、iPad、Mac 只追最新一代主機本體；Apple 生態追最新一代 AirPods、Apple Watch 與原廠 iPad 配件、MagSafe 配件（只收原廠正品）；筆電追熱門 CP 款 Windows 筆電；充電配件追熱門品牌行動電源、充電線與充電器。無指定必追專區與目標價：G304 X LIGHTSPEED、MSI Versa 300 Elite（黑、白分開）都是一般電腦周邊型號，適用同一套規則，缺貨同樣排除、不顯示名稱。</p>
+    <p>門檻與正確性：<strong>餅乾類、iPhone、iPad、Mac、Apple 生態、筆電便宜 10% 以上列特價；洋芋片與膨化零食（含可樂果、卡迪那、滿天星、寶咔咔）、電腦周邊、充電配件便宜 15% 以上列特價；反向特價用同樣門檻。</strong>上榜除規格逐項對齊（型號、晶片、記憶體、儲存、顏色、尺寸、包數、每包克數、口味；筆電加 CPU／GPU／RAM／SSD／螢幕）外，貨源也要對齊——公司貨或平輸、保固年限、賣家類型（平台自營或第三方賣家）都要相同，任一項不同或不明就不算同規格，列待核實候選並註明原因。便宜方與對照方都必須是當日（24 小時內）商品頁核實的一般售價，任一方未核實、核實過期或規格待確認，一律只列待核實候選。熱門度門檻（至少一平台達標）：零食／充電評論 ≥300 且評分 ≥4.5，電腦周邊 ≥100／4.5，筆電 ≥20／4.3，Apple 最新一代視為熱門；未達門檻不列特價，價差達門檻 2 倍以上才列待核實並註明熱門度不足。Apple 商品另加官網價基準：任一平台核實售價低於官網價 15% 以上也上榜，卡片顯示官網價與算式——本次 3 款皆依此規則上榜（低於官網 16.6%–23.4%）；其中 MagSafe 充電器 2 公尺對 momo NT$1,750 價差 21.0%、低於官網 NT$1,790 達 22.7%，AirPods Pro 3 對 momo／PChome NT$7,490 便宜 16.6%、低於官網 NT$7,490 達 16.6%，MagSafe 充電器 1 公尺對 PChome NT$999 僅便宜 1.1%、低於官網 NT$1,290 達 23.4%，三平台貨源未完全對齊者卡片已註明並以官網基準列示；iPad Air M4 13 吋（低於官網 18.8%）與 Apple Watch SE 3 44mm（低於官網 15.9%）因貨源／賣家未對齊，列待核實、不列特價。</p>
+    <p>一般售價定義：未登入、不用折價券、不用信用卡、不用會員價（含 WOW）就能結帳的頁面售價；限時折後價、需領券的價格不算，商品頁同時顯示「折扣後價格」時記折扣前的一般售價。運費預設已達免運門檻，不比運費。價差 %＝（高價 − 低價）÷ 高價 × 100%，每列列出算式、三個平台價格、最後核實時間、核實歷史最低（彙整估算不計入）與近 30 天價格走勢小圖（綠點＝核實、灰點＝彙整估算）。商品頁確認缺貨的商品完全排除，名稱不顯示、只報款數；對照平台缺貨同樣不作對照價。彙整站估算價可能含優惠券套用價或已過時，所以便宜方與對照方都要開商品頁核實，彙整估算再便宜也只列待核實候選。</p>
+    <p>核實分層：每類別（零食／電腦周邊／充電／筆電／Apple）只核實估計價差前 5 名，零食另外核實娃娃機適合度前 5 名，3C 每類再加酷澎折扣標籤最深 2 名補漏；其餘候選列待核實，不逐一開商品頁。頁面最上方是今日變動（上榜款數變化、降為待核實、待核實重點），類別用頁籤切換：零食／電腦周邊／充電／筆電／Apple，手機閱讀優先；長說明放在頁尾。</p>
+  </footer>
+
+</main>
+
+<script>
+var DATA = {{DATA_JSON}};
+var TABS = {{TABS_JSON}};
+var PLAT = {coupang:"酷澎", momo:"momo", pchome:"PChome"};
+var KNOWN = ["樂事","波的多","卡迪那","湖池屋","品客","卡樂比","Chip Star","華元","孔雀","乖乖","義美","可口","旺旺","77","奧利奧","麗滋","掬水軒","中祥","福義軒","喜年來","麗芝士","好麗友","樂天","明治","格力高","麥維他","茱蒂絲","老楊","盛香珍","萊佳","百樂順","Gery","Kid-O","皇冠","可樂果","滿天星","寶咔咔","聯華食品","雀巢","琣伯莉","Walkers","好時","Milka","農心","海太","三立","不二家","櫻桃爺爺","六月初一","龜田","三幸","岡田屋","KAKA","青澤","健司"];
+var currentTab = "全部";
+
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(ch){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch];});}
+function money(v){
+  if(v==null) return "—";
+  var s = (v%1===0)? v.toFixed(0) : v.toFixed(2).replace(/0$/,"");
+  var parts = s.split(".");
+  parts[0] = Number(parts[0]).toLocaleString("en-US");
+  return "NT$" + parts.join(".");
+}
+function pct(v){return Math.abs(v).toFixed(1).replace(/\.0$/,"") + "%";}
+function isSnack(c){return c.category==="洋芋片"||c.category==="餅乾";}
+function catLabel(c){return c.category==="餅乾" ? "餅乾・零食" : c.category;}
+function subtypeOf(c){
+  if(c.category!=="餅乾") return null;
+  var t = c.brand+" "+c.flavor+" "+c.title;
+  if(/可樂果|滿天星|寶咔咔|波塔庫米|聯華食品/.test(t)||c.brand==="卡迪那") return "聯華零食";
+  if(/消化餅/.test(t)) return "消化餅";
+  if(/威化|哈斯餅/.test(t)) return "威化餅";
+  if(/蝦餅/.test(t)) return "蝦餅";
+  if(/米餅|米果|仙貝|雪餅|米米脆|米小餅|柿種/.test(t)) return "米餅/米果";
+  if(/蛋捲/.test(t)) return "蛋捲";
+  if(/蘇打餅/.test(t)) return "蘇打餅";
+  if(/夾心/.test(t)) return "夾心餅乾";
+  if(/燕麥/.test(t)) return "燕麥餅";
+  if(/蔬菜|蔬果/.test(t)) return "蔬菜餅";
+  if(/起司|芝士|帕瑪森|帕馬森/.test(t)) return "起司餅";
+  if(/手工/.test(t)) return "手工餅乾";
+  if(/巧克力|可可/.test(t)) return "巧克力餅乾";
+  return "其他餅乾";
+}
+function clawScore(c){
+  if(!isSnack(c)||c.coupangPer==null||c.grams==null) return null;
+  var per=c.coupangPer, grams=c.grams;
+  function clamp01(v){return Math.min(1,Math.max(0,v));}
+  var dim = c.packageDimensions && c.packageDimensions.match(/(\d+(?:\.\d+)?)\s*[x×*]\s*(\d+(?:\.\d+)?)\s*[x×*]\s*(\d+(?:\.\d+)?)/);
+  var st = subtypeOf(c);
+  var puff = (c.category==="洋芋片"||st==="蝦餅"||["可樂果","滿天星","寶咔咔"].indexOf(c.brand)>=0) ? 18
+    : (st==="米餅/米果"||st==="威化餅"||st==="蛋捲") ? 10
+    : (st==="蘇打餅"||st==="消化餅") ? 4 : 6;
+  var vol = dim ? Number(dim[1])*Number(dim[2])*Number(dim[3]) : grams*puff;
+  return Math.round(clamp01(vol/1200)*40 + (KNOWN.indexOf(c.brand)>=0?20:6)
+    + clamp01((grams/per)/5)*20 + clamp01((25-per)/25)*20);
+}
+function sortRows(list){
+  return list.slice().sort(function(a,b){
+    var ac=clawScore(a), bc=clawScore(b);
+    if(ac!=null||bc!=null){
+      if(ac==null) return 1;
+      if(bc==null) return -1;
+      if(bc!==ac) return bc-ac;
+    } else {
+      var as=isSnack(a), bs=isSnack(b);
+      if(as!==bs) return as?-1:1;
+    }
+    return ((b.gapPct||0)-(a.gapPct||0));
+  });
+}
+DATA.candidates.forEach(function(c){c.gapPct=Math.max(c.discountPct||-1,c.reversePct||-1);});
+DATA.deals.forEach(function(c){c.gapPct=Math.max(c.discountPct||-1,c.reversePct||-1);});
+
+function priceCell(c, key, label){
+  var per=c[key+"Per"], total=c[key+"Total"], packs=c[key+"Packs"], url=c[key+"Url"];
+  var verified=c[key+"Verified"], verifiedAt=c[key+"VerifiedAt"];
+  var oos = key==="coupang" ? !c.inStock : c[key+"InStock"]===false;
+  var note = key==="coupang" ? null : c[key+"Match"];
+  var snack=isSnack(c);
+  var inner = '<span class="plat">'+esc(label)+(c.refPlatform===key?" ★":"")+(per!=null&&url?' <span aria-hidden="true">↗</span>':"")+"</span>";
+  inner += '<span class="amt">'+(oos?"缺貨":per!=null?(snack?money(per)+"/包":money(per)):(key==="coupang"?"待核實":"無同規格"))+"</span>";
+  if(oos) inner += '<span class="sub">商品頁缺貨，不列入對照</span>';
+  if(snack&&per!=null&&total!=null&&packs!=null) inner += '<span class="sub">整組 '+money(total)+" · "+packs+" 包</span>";
+  if(note) inner += '<span class="sub">'+esc(note)+"</span>";
+  if(per!=null){
+    if(verified) inner += '<span class="sub ok">✓ 商品頁核實 '+esc(verifiedAt||"")+"</span>";
+    else if(verifiedAt) inner += '<span class="sub">核實已過期 '+esc(verifiedAt)+"</span>";
+    else inner += '<span class="sub">估算 · 未核實</span>';
+  }
+  var cls = "cell"+(c.cheaperPlatform===key?" win":"")+((per!=null&&!verified)?" est":"");
+  if(per!=null&&url&&!oos){
+    return '<a class="'+cls+'" href="'+esc(url)+'" target="_blank" rel="noopener" aria-label="'+esc(label)+" 商品頁，"+(snack?"每包 "+money(per):"整件 "+money(per))+"，"+(verified?"商品頁核實 "+esc(verifiedAt||""):verifiedAt?"核實已過期":"估算未核實")+'">'+inner+"</a>";
+  }
+  return '<div class="'+cls+'">'+inner+"</div>";
+}
+
+function historyHtml(c){
+  var byDay={};
+  (c.history||[]).forEach(function(p){
+    var ex=byDay[p.runDate];
+    if(!ex||p.verified||!ex.verified) byDay[p.runDate]=p;
+  });
+  var all=Object.keys(byDay).sort().map(function(k){return byDay[k];});
+  var points=all.slice(-30);
+  if(!points.length) return '<p class="meta">近 30 天價格走勢：尚無價格歷史（核實後開始累積）</p>';
+  var verified=points.filter(function(p){return p.verified;});
+  var basis=verified.length?verified:points;
+  var lowest=Math.min.apply(null,basis.map(function(p){return p.coupangPer;}));
+  var allVerified=all.filter(function(p){return p.verified;});
+  var histLow=allVerified.length?Math.min.apply(null,allVerified.map(function(p){return p.coupangPer;})):null;
+  var latest=points[points.length-1];
+  var isLowest=latest.verified&&latest.coupangPer<=lowest;
+  var max=Math.max.apply(null,points.map(function(p){return p.coupangPer;}));
+  var min=Math.min.apply(null,points.map(function(p){return p.coupangPer;}));
+  var range=Math.max(max-min,0.1), w=260, h=44;
+  var coords=points.map(function(p,i){
+    return {x:points.length===1?w/2:(i/(points.length-1))*(w-8)+4,
+            y:h-4-((p.coupangPer-min)/range)*(h-10), p:p};
+  });
+  var svg='<svg viewBox="0 0 '+w+" "+h+'" role="img" aria-label="'+esc(c.brand+" "+c.flavor)+" 價格走勢，"+points[0].runDate+" "+money(points[0].coupangPer)+" 到 "+latest.runDate+" "+money(latest.coupangPer)+"，最低 "+money(lowest)+'">';
+  if(points.length>1) svg+='<polyline points="'+coords.map(function(o){return o.x+","+o.y;}).join(" ")+'" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>';
+  coords.forEach(function(o){
+    svg+='<circle cx="'+o.x+'" cy="'+o.y+'" r="'+(o.p.verified?3:2)+'" fill="'+(o.p.verified?"var(--save)":"var(--dim)")+'" opacity="'+(o.p.verified?1:0.55)+'"><title>'+o.p.runDate+" 酷澎 "+money(o.p.coupangPer)+(o.p.refPer!=null?"，對照 "+money(o.p.refPer):"")+(o.p.verified?"（核實）":"（彙整估算）")+"</title></circle>";
+  });
+  svg+="</svg>";
+  var head="近 30 天價格走勢（"+points.length+" 天，酷澎"+(isSnack(c)?"每包價":"整件價")+"）"
+    +(histLow!=null?" · 核實歷史最低 "+money(histLow)+" · 近30天核實最低 "+money(lowest)+"（彙整估算不計入）"
+                    :" · 彙整估算最低 "+money(lowest)+"（尚無核實歷史）")
+    +(isLowest?" · 今日核實價為核實歷史最低":"");
+  var foot=points[0].runDate+" "+money(points[0].coupangPer)+" → "+latest.runDate+" "+money(latest.coupangPer)
+    +(latest.refPer!=null?"；對照價 "+money(latest.refPer):"")
+    +"；近 30 天"+(verified.length?"核實":"彙整")+"最低 "+money(lowest)+"（綠點＝當日核實價，灰點＝彙整估算）";
+  return '<div class="history"><p class="meta" style="font-weight:800">'+head+"</p>"+svg+'<p class="meta">'+foot+"</p></div>";
+}
+
+function cardHtml(c, rank, kind){
+  var snack=isSnack(c);
+  var reverse=c.direction==="other-cheaper"&&(c.reversePct||0)>0;
+  var refLabel=c.refPlatform?PLAT[c.refPlatform]:"其他平台";
+  var badge, badgeCls;
+  if(kind==="deal"&&c.appleDealEligible&&!(c.dealEligible&&(c.discountPct||-1)>=c.thresholdPct)){
+    badge="低於 Apple 官網 "+pct(c.appleOfficialPct||0); badgeCls="deal";
+  } else if(kind==="reverse"){
+    badge=refLabel+"便宜 "+pct(c.reversePct||0); badgeCls="reverse";
+  } else if(kind==="deal"){
+    badge="酷澎便宜 "+pct(c.discountPct||0); badgeCls="deal";
+  } else {
+    badge=(reverse?refLabel+"便宜 "+pct(c.reversePct||0):"酷澎便宜 "+pct(c.discountPct||0))+" · 待核實";
+    badgeCls="pending";
+  }
+  var h='<li class="card'+(kind==="pending"?" dimmed":"")+'"><div class="card-in">';
+  h+='<div class="tile" aria-hidden="true">'+esc(c.brand.slice(0,1))+"</div>";
+  h+='<div class="card-body">';
+  h+='<div class="card-top"><h3>'+(rank!=null?'<span class="rank">'+rank+"</span>":"")+esc(c.brand+" "+c.flavor)+'</h3>'
+    +'<span class="badge '+badgeCls+'">'+esc(badge)+"</span></div>";
+  if(!c.inStock){
+    h+='<p class="coupang-line">酷澎 缺貨 <span class="dim">· 門檻便宜 '+c.thresholdPct+"% 以上</span></p>";
+  } else if(snack){
+    h+='<p class="coupang-line">酷澎整組 '+money(c.coupangTotal)+' <span class="dim">· '+c.coupangPacks+" 包 · "
+      +(c.grams!=null?c.grams+"g/包":"克數未標示")+" · 每包 "+money(c.coupangPer)+" · 門檻便宜 "+c.thresholdPct+"% 以上</span></p>";
+  } else {
+    h+='<p class="coupang-line">酷澎 '+money(c.coupangTotal)+' <span class="dim">· 整件總價 · 門檻便宜 '+c.thresholdPct+"% 以上</span></p>";
+  }
+  h+='<div class="chips">';
+  h+='<span class="chip navy">'+esc(catLabel(c))+"</span>";
+  var st=subtypeOf(c);
+  if(st) h+='<span class="chip sun">'+esc(st)+"</span>";
+  var claw=clawScore(c);
+  if(claw!=null) h+='<span class="chip purple">娃娃機適合度 '+claw+" 分 · "+(c.grams/c.coupangPer).toFixed(2)+" g/NT$</span>";
+  if(c.direction==="coupang-cheaper") h+='<span class="chip green">'+(kind==="pending"?"估算酷澎較便宜":"酷澎較便宜")+"</span>";
+  else if(reverse) h+='<span class="chip blue">'+(kind==="pending"?"估算":"")+esc(refLabel)+"較便宜"+(kind==="reverse"?" · 反向特價":"")+"</span>";
+  else if(c.direction==="equal") h+='<span class="chip">兩邊同價</span>';
+  if(c.coupangVerified) h+='<span class="chip green">酷澎核實 '+esc(c.coupangVerifiedAt||"")+"</span>";
+  else h+='<span class="chip dashed">酷澎'+(c.coupangVerifiedAt?"核實已過期":"估算未核實")+"</span>";
+  if(kind!=="pending") h+='<span class="chip green">雙邊核實 · 規格已確認</span>';
+  else h+='<span class="chip warn">待核實候選</span>';
+  h+="</div>";
+  if(kind==="pending"&&c.pendingReasons&&c.pendingReasons.length){
+    h+='<p class="meta warn">尚未上榜：'+esc(c.pendingReasons.join("；"))+"</p>";
+  }
+  if(c.priceAnomalyNote) h+='<p class="meta warn">'+esc(c.priceAnomalyNote)+"</p>";
+  else if(c.coupangVerified&&c.aggregatorTotal!=null)
+    h+='<p class="meta warn">彙整站標'+(snack?"整組":"")+" "+money(c.aggregatorTotal)+"，與商品頁不一致，已用核實價計算</p>";
+  if(c.packCheckNote) h+='<p class="meta warn">'+esc(c.packCheckNote)+"</p>";
+  if(c.verifyNote) h+='<p class="meta">'+esc(c.verifyNote)+"</p>";
+  h+='<div class="prices">'+priceCell(c,"coupang","酷澎")+priceCell(c,"momo","momo")+priceCell(c,"pchome","PChome")+"</div>";
+  if(c.specNote) h+='<p class="meta">對照規格：'+esc(c.specNote)+(c.refPlatform?(c.specConfirmed?"（規格已確認）":"（規格待確認，不上榜）"):"")+"</p>";
+  if(snack) h+='<p class="meta">單包尺寸 '+esc(c.packageDimensions||"未標示")+" · 效期 "+esc(c.expiryDate||"未標示")+(claw==null?" · 娃娃機適合度待克數標示":"")+"</p>";
+  var popParts=[];
+  [["酷澎",c.coupangReviewCount,c.coupangRating,c.coupangSalesRank],
+   ["momo",c.momoReviewCount,c.momoRating,c.momoSalesRank],
+   ["PChome",c.pchomeReviewCount,c.pchomeRating,c.pchomeSalesRank]].forEach(function(a){
+    var bits=[];
+    if(a[1]!=null) bits.push("評論 "+Number(a[1]).toLocaleString("en-US"));
+    if(a[2]!=null) bits.push("評分 "+a[2]);
+    if(a[3]!=null) bits.push("熱銷排行第 "+a[3]+" 名");
+    if(bits.length) popParts.push(a[0]+" "+bits.join("・"));
+  });
+  var appleAuto=["iPhone","iPad","Mac","Apple 生態"].indexOf(c.category)>=0;
+  h+='<p class="meta">熱門度 '+(c.popularityScore!=null?c.popularityScore+" 分":"—")
+    +(appleAuto?"（Apple 最新一代視為熱門）":c.popular?"（已達熱門門檻）":"（未達熱門門檻）")
+    +(popParts.length?"；"+esc(popParts.join("；")):"；評論數／評分／排行未標示")+"</p>";
+  if(c.sourceNote){
+    h+='<p class="meta">貨源：'+esc(c.sourceNote)
+      +(c.appleDealEligible?"（三平台貨源未完全對齊；本款依 Apple 官網基準上榜）"
+        :c.refPlatform?(c.sourceAligned?"（貨源已對齊）":"（貨源未對齊，不上榜）"):"")+"</p>";
+  }
+  if(c.appleOfficialTotal!=null){
+    var lowPrice=(c.appleDealPlatform&&c[c.appleDealPlatform+"Per"]!=null)?c[c.appleDealPlatform+"Per"]:Math.round(c.appleOfficialTotal*(1-(c.appleOfficialPct||0)/100));
+    h+='<p class="meta" style="font-weight:800">Apple 官網價 '+money(c.appleOfficialTotal)
+      +(c.appleOfficialPct!=null&&c.appleDealPlatform
+        ?"；"+esc(PLAT[c.appleDealPlatform]||c.appleDealPlatform)+"低於官網 "+pct(c.appleOfficialPct)
+          +"（（"+money(c.appleOfficialTotal)+" − "+money(lowPrice)+"）÷ "+money(c.appleOfficialTotal)+"）"
+          +(c.appleDealEligible?"，達低於官網 15% 上榜":"")
+        :"")
+      +(c.appleOfficialUrl?' <a href="'+esc(c.appleOfficialUrl)+'" target="_blank" rel="noopener">官網頁 ↗</a>':"")
+      +"</p>";
+  }
+  if(c.coupangPer!=null&&c.refPer!=null&&c.refPlatform){
+    var unit=snack?"/包":"";
+    if(c.refPer<c.coupangPer&&c.reversePct!=null){
+      h+='<p class="meta formula blue">價差算式：（酷澎 '+money(c.coupangPer)+unit+" − "+esc(refLabel)+" "+money(c.refPer)+unit+"）÷ 酷澎 "+money(c.coupangPer)+" = "+pct(c.reversePct)+"（"+esc(refLabel)+"便宜）</p>";
+    } else if(c.discountPct!=null&&c.discountPct>0){
+      h+='<p class="meta formula save">價差算式：（'+esc(refLabel)+" "+money(c.refPer)+unit+" − 酷澎 "+money(c.coupangPer)+unit+"）÷ "+esc(refLabel)+" "+money(c.refPer)+" = "+pct(c.discountPct)+"（酷澎便宜）</p>";
+    } else {
+      h+='<p class="meta formula">價差算式：酷澎 '+money(c.coupangPer)+unit+" 與 "+esc(refLabel)+" "+money(c.refPer)+unit+" 同價，價差 0%</p>";
+    }
+  }
+  h+='<p class="meta">最後核實時間 '+(c.lastVerified?esc(c.lastVerified):"尚未核實（估算價）")+"</p>";
+  if(c.wowTotal!=null) h+='<p class="meta">WOW 會員價 '+money(c.wowTotal)+"（參考，不作上榜依據；上榜用一般售價）</p>";
+  if(c.refPlatform){
+    h+='<p class="meta">對照基準：'+esc(refLabel)+" "+(snack?"每包 ":"")+money(c.refPer)+"（有同規格者中較便宜）"
+      +(kind==="pending"?"；便宜幅度待雙邊核實與貨源／熱門度確認，不宣稱特價":"；雙邊當日核實")
+      +"</p>";
+  }
+  var buyKey=reverse?c.refPlatform:"coupang";
+  var buyUrl=c[buyKey+"Url"], buyTotal=c[buyKey+"Total"], buyPacks=c[buyKey+"Packs"];
+  if(buyUrl){
+    h+='<a class="buy'+(reverse?" blue":"")+'" href="'+esc(buyUrl)+'" target="_blank" rel="noopener">去'
+      +esc(PLAT[buyKey])+"購買 · "+(snack?"整組 "+money(buyTotal)+(buyPacks!=null?"（"+buyPacks+" 包）":""):money(buyTotal))
+      +(kind==="pending"?" · 待核實候選，不宣稱特價":"")
+      +' <span aria-hidden="true">↗</span></a>';
+  }
+  h+=historyHtml(c);
+  h+="</div></div></li>";
+  return h;
+}
+
+
+function clawHtml(c, rank){
+  var g = (c.grams/c.coupangPer).toFixed(2);
+  return '<li><a class="claw-row" href="'+esc(c.coupangUrl)+'" target="_blank" rel="noopener" aria-label="'+esc(c.brand+" "+c.flavor)+' 酷澎商品頁，每包 '+money(c.coupangPer)+'，'+g+' g/NT$">'
+    +'<span class="rank">'+rank+'</span>'
+    +'<span class="claw-main"><span class="claw-name">'+esc(c.brand+" "+c.flavor)+'</span>'
+    +'<span class="claw-meta" style="display:block">'+c.grams+'g/包 · 每包 '+money(c.coupangPer)+' · 整組 '+money(c.coupangTotal)+'（'+c.coupangPacks+' 包） · 效期 '+esc(c.expiryDate||"未標示")+' · 酷澎核實 '+esc(c.coupangVerifiedAt||"")+'</span></span>'
+    +'<span class="claw-g">'+g+'<small>g/NT$</small></span></a></li>';
+}
+
+function inTab(c){
+  var tab=TABS.filter(function(t){return t.key===currentTab;})[0];
+  return !tab.cats||tab.cats.indexOf(c.category)>=0;
+}
+function render(){
+  var tabsHtml=TABS.map(function(t){
+    return '<button type="button" role="tab" aria-selected="'+(t.key===currentTab)+'" data-tab="'+esc(t.key)+'">'
+      +esc(t.key)+" "+t.count+"</button>";
+  }).join("");
+  document.getElementById("tabs").innerHTML=tabsHtml;
+  Array.prototype.forEach.call(document.querySelectorAll("#tabs button"),function(btn){
+    btn.addEventListener("click",function(){currentTab=btn.getAttribute("data-tab");render();});
+  });
+  var deals=sortRows(DATA.deals.filter(inTab));
+  var reverse=sortRows(DATA.reverse.filter(inTab));
+  var pending=sortRows(DATA.candidates.filter(inTab));
+  document.getElementById("deal-count").textContent="雙邊核實 · "+deals.length+" 款";
+  document.getElementById("reverse-count").textContent="雙邊核實 · "+reverse.length+" 款";
+  document.getElementById("pending-count").textContent="今日未核實／未上榜 "+pending.length+" 款 · 點開看還差哪邊沒核實";
+  document.getElementById("deals").innerHTML=deals.length
+    ? '<ul class="cards">'+deals.map(function(c,i){return cardHtml(c,i+1,"deal");}).join("")+"</ul>"
+    : '<div class="empty"><p><b>'+esc(currentTab==="全部"?"目前":currentTab)+"沒有雙邊核實達門檻的特價</b></p>"
+      +'<p class="dim">估算達門檻但尚未雙邊核實（或規格／貨源未對齊、熱門度不足）的品項收在下方待核實摺疊區，不宣稱特價。</p></div>';
+  document.getElementById("reverse").innerHTML=reverse.length
+    ? '<ul class="cards">'+reverse.map(function(c,i){return cardHtml(c,i+1,"reverse");}).join("")+"</ul>"
+    : '<div class="empty"><p><b>'+esc(currentTab==="全部"?"本次":currentTab)+"沒有達門檻的反向特價（0 款）</b></p>"
+      +'<p class="dim">未發現 momo／PChome 比酷澎便宜達門檻、且雙邊有貨、規格與貨源對齊、熱門度達標的品項；估算反向便宜者列待核實候選。</p></div>';
+  var clawRows=(DATA.claw||[]).filter(inTab);
+  document.getElementById("claw-wrap").style.display=clawRows.length?"":"none";
+  document.getElementById("claw").innerHTML=clawRows.length
+    ? '<ul class="claw-list">'+clawRows.map(function(c,i){return clawHtml(c,i+1);}).join("")+"</ul>" : "";
+  document.getElementById("pending").innerHTML=pending.length
+    ? '<ul class="cards">'+pending.map(function(c){return cardHtml(c,null,"pending");}).join("")+"</ul>"
+    : '<div class="empty"><p class="dim">'+esc(currentTab)+"目前沒有待核實候選。</p></div>";
+}
+render();
+</script>
+</body>
+</html>

@@ -7,6 +7,9 @@ data/*.db
 data/*.db-journal
 data/*.db-wal
 data/runs/
+data/last_run_report.json
+data/manual_template.json
+data/manual_quotes.json
 logs/
 *.log
 .env

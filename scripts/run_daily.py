@@ -1,0 +1,224 @@
+"""Daily runner CLI: fetch quotes -> store history -> evaluate rules -> render docs/index.html."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import subprocess
+import sys
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from src.fetchers import TAIPEI_TZ
+from src.fetchers.manual_import import export_manual_template
+from src.fetchers.orchestrator import fetch_all_quotes
+from src.models import HistoryPoint, PlatformQuote
+from src.render import render_html
+from src.rules import evaluate_daily, select_verification_targets
+from src.storage import PriceStorage
+from src.watchlist import load_watchlist, load_watchlist_config
+
+
+def bootstrap_history_from_golden(storage: PriceStorage, golden_path: Path) -> int:
+    """Seed SQLite daily_history from golden_snapshot.json if DB has no history yet."""
+    if not golden_path.is_file():
+        return 0
+    items = load_watchlist()
+    if any(storage.get_history(it.sku_id, limit=1) for it in items):
+        return 0
+
+    raw = json.loads(golden_path.read_text(encoding="utf-8")).get("data", {})
+    golden_flat = (
+        raw.get("deals", [])
+        + raw.get("reverse", [])
+        + raw.get("claw", [])
+        + raw.get("candidates", [])
+    )
+    inserted = 0
+    for item, g in zip(items, golden_flat):
+        for pt in g.get("history", []):
+            storage.save_history_point(
+                item.sku_id,
+                HistoryPoint(
+                    runDate=pt["runDate"],
+                    coupangPer=pt.get("coupangPer"),
+                    momoPer=pt.get("momoPer"),
+                    pchomePer=pt.get("pchomePer"),
+                    refPer=pt.get("refPer"),
+                    discountPct=pt.get("discountPct"),
+                    verified=bool(pt.get("verified", False)),
+                ),
+            )
+            inserted += 1
+    return inserted
+
+
+def run_pipeline(
+    *,
+    db_path: Path = ROOT / "data" / "prices.db",
+    output_html: Path = ROOT / "docs" / "index.html",
+    output_json: Path = ROOT / "docs" / "data.json",
+    report_path: Path = ROOT / "data" / "last_run_report.json",
+    manual_quotes_path: Path | None = ROOT / "data" / "manual_quotes.json",
+    export_template_path: Path | None = None,
+    fetch_all: bool = False,
+    offline: bool = False,
+    strict: bool = False,
+    force: bool = False,
+    delay_seconds: float = 0.25,
+    timeout: float = 12.0,
+) -> dict:
+    now = datetime.now(TAIPEI_TZ)
+    run_date = now.strftime("%Y-%m-%d")
+    run_timestamp = now.strftime("%Y-%m-%d %H:%M")
+
+    cfg = load_watchlist_config()
+    items = load_watchlist()
+    storage = PriceStorage(db_path)
+    bootstrapped = bootstrap_history_from_golden(storage, ROOT / "data" / "golden_snapshot.json")
+
+    if export_template_path is not None:
+        export_manual_template(items, export_template_path)
+
+    existing_today = storage.get_quotes_for_date(run_date)
+
+    if offline:
+        quotes_by_sku: dict[str, dict[str, PlatformQuote]] = existing_today
+    else:
+        target_ids = None if fetch_all else select_verification_targets(items, existing_today)
+        manual_path = manual_quotes_path if (manual_quotes_path and manual_quotes_path.is_file()) else None
+        fetched = fetch_all_quotes(
+            items,
+            target_sku_ids=target_ids,
+            manual_quotes_path=manual_path,
+            delay_seconds=delay_seconds,
+            timeout=timeout,
+        )
+        for sku_id, plat_map in fetched.items():
+            for quote in plat_map.values():
+                storage.save_quote(run_date, quote)
+        quotes_by_sku = storage.get_quotes_for_date(run_date)
+
+    history_by_sku = {it.sku_id: storage.get_history(it.sku_id, limit=30) for it in items}
+    payload = evaluate_daily(
+        items,
+        quotes_by_sku,
+        history_by_sku,
+        run_date=run_date,
+        run_timestamp=run_timestamp,
+        rules_cfg=cfg.get("rules"),
+    )
+
+    # Save today's history point for every evaluated record
+    for rec in payload.deals + payload.reverse + payload.claw + payload.candidates:
+        sku_id = rec.get("skuId")
+        if not sku_id:
+            continue
+        any_verified = bool(rec.get("coupangVerified"))
+        storage.save_history_point(
+            sku_id,
+            HistoryPoint(
+                runDate=run_date,
+                coupangPer=rec.get("coupangPer"),
+                momoPer=rec.get("momoPer"),
+                pchomePer=rec.get("pchomePer"),
+                refPer=rec.get("refPer"),
+                discountPct=rec.get("discountPct"),
+                verified=any_verified,
+            ),
+        )
+
+    # Re-evaluate once with today's point included in sparkline history
+    history_by_sku = {it.sku_id: storage.get_history(it.sku_id, limit=30) for it in items}
+    payload = evaluate_daily(
+        items,
+        quotes_by_sku,
+        history_by_sku,
+        run_date=run_date,
+        run_timestamp=run_timestamp,
+        rules_cfg=cfg.get("rules"),
+    )
+    storage.save_run_summary(payload.summary)
+
+    # Anti-blank guardrail: if strict mode and zero verified quotes while existing HTML exists
+    skipped_overwrite = False
+    if strict and not force and not offline and payload.summary.verified_quotes_count == 0 and output_html.is_file():
+        skipped_overwrite = True
+    else:
+        render_html(payload, output_html)
+        output_json.parent.mkdir(parents=True, exist_ok=True)
+        output_json.write_text(
+            json.dumps(
+                {
+                    "summary": payload.summary.to_dict(),
+                    "tabs": payload.tabs,
+                    "data": payload.to_frontend_data(),
+                },
+                ensure_ascii=False,
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        (output_html.parent / ".nojekyll").write_text("", encoding="utf-8")
+
+    report = {
+        "run_date": run_date,
+        "run_timestamp": run_timestamp,
+        "bootstrapped_history_points": bootstrapped,
+        "skipped_overwrite": skipped_overwrite,
+        "output_html": str(output_html),
+        "summary": payload.summary.to_dict(),
+    }
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    return report
+
+
+def publish_docs_to_git(run_timestamp: str) -> bool:
+    """Stage docs/ and push to origin main if there are changes."""
+    subprocess.run(["git", "add", "docs/index.html", "docs/data.json", "docs/.nojekyll"], cwd=ROOT, check=True)
+    diff = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT)
+    if diff.returncode == 0:
+        return False
+    subprocess.run(
+        ["git", "commit", "-m", f"chore(data): daily snapshot {run_timestamp}"],
+        cwd=ROOT,
+        check=True,
+    )
+    subprocess.run(["git", "push", "origin", "main"], cwd=ROOT, check=True)
+    return True
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Run Coupang daily deal tracker pipeline")
+    parser.add_argument("--all", action="store_true", help="Fetch all SKUs instead of top-N tiers")
+    parser.add_argument("--offline", action="store_true", help="Render from local DB/seed without HTTP fetches")
+    parser.add_argument("--strict", action="store_true", help="Do not overwrite docs/index.html if 0 verified quotes")
+    parser.add_argument("--force", action="store_true", help="Force overwrite even under --strict")
+    parser.add_argument("--manual-quotes", type=Path, default=ROOT / "data" / "manual_quotes.json")
+    parser.add_argument("--export-manual-template", type=Path, default=None)
+    parser.add_argument("--publish", action="store_true", help="Commit and push docs/ to origin main")
+    args = parser.parse_args()
+
+    report = run_pipeline(
+        manual_quotes_path=args.manual_quotes,
+        export_template_path=args.export_manual_template,
+        fetch_all=args.all,
+        offline=args.offline,
+        strict=args.strict,
+        force=args.force,
+    )
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+
+    if args.publish and not report["skipped_overwrite"]:
+        pushed = publish_docs_to_git(report["run_timestamp"])
+        print(f"Published to git: {pushed}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
