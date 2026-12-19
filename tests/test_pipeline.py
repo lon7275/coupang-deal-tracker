@@ -30,6 +30,6 @@ def test_run_pipeline_offline_generates_valid_static_site(tmp_path: Path) -> Non
     assert (out_html.parent / ".nojekyll").is_file()
     assert tpl_export.is_file()
     html_text = out_html.read_text(encoding="utf-8")
-    assert "var DATA = {" in html_text
+    assert "var BOARD = {" in html_text
     assert "{{" not in html_text
     assert report["bootstrapped_history_points"] > 0

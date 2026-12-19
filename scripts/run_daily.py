@@ -1,4 +1,4 @@
-"""Daily runner CLI: fetch quotes -> store history -> evaluate rules -> render docs/index.html."""
+"""Daily runner CLI: fetch live market quotes -> store history -> build deal leaderboard -> docs/index.html."""
 
 from __future__ import annotations
 
@@ -16,7 +16,8 @@ if str(ROOT) not in sys.path:
 from src.fetchers import TAIPEI_TZ
 from src.fetchers.manual_import import export_manual_template
 from src.fetchers.orchestrator import fetch_all_quotes
-from src.models import HistoryPoint, PlatformQuote
+from src.leaderboard import evaluate_leaderboard, render_leaderboard_html
+from src.models import HistoryPoint, PlatformQuote, RunSummary
 from src.render import render_html
 from src.rules import evaluate_daily, select_verification_targets
 from src.storage import PriceStorage
@@ -65,7 +66,8 @@ def run_pipeline(
     report_path: Path = ROOT / "data" / "last_run_report.json",
     manual_quotes_path: Path | None = ROOT / "data" / "manual_quotes.json",
     export_template_path: Path | None = None,
-    fetch_all: bool = False,
+    mode: str = "leaderboard",
+    fetch_all: bool = True,
     offline: bool = False,
     strict: bool = False,
     force: bool = False,
@@ -97,6 +99,7 @@ def run_pipeline(
             manual_quotes_path=manual_path,
             delay_seconds=delay_seconds,
             timeout=timeout,
+            enable_pchome_search_fallback=True,
         )
         for sku_id, plat_map in fetched.items():
             for quote in plat_map.values():
@@ -104,74 +107,129 @@ def run_pipeline(
         quotes_by_sku = storage.get_quotes_for_date(run_date)
 
     history_by_sku = {it.sku_id: storage.get_history(it.sku_id, limit=30) for it in items}
-    payload = evaluate_daily(
-        items,
-        quotes_by_sku,
-        history_by_sku,
-        run_date=run_date,
-        run_timestamp=run_timestamp,
-        rules_cfg=cfg.get("rules"),
-    )
 
-    # Save today's history point for every evaluated record
-    for rec in payload.deals + payload.reverse + payload.claw + payload.candidates:
-        sku_id = rec.get("skuId")
-        if not sku_id:
-            continue
-        any_verified = bool(rec.get("coupangVerified"))
-        storage.save_history_point(
-            sku_id,
-            HistoryPoint(
-                runDate=run_date,
-                coupangPer=rec.get("coupangPer"),
-                momoPer=rec.get("momoPer"),
-                pchomePer=rec.get("pchomePer"),
-                refPer=rec.get("refPer"),
-                discountPct=rec.get("discountPct"),
-                verified=any_verified,
-            ),
+    if mode == "strict":
+        payload = evaluate_daily(
+            items,
+            quotes_by_sku,
+            history_by_sku,
+            run_date=run_date,
+            run_timestamp=run_timestamp,
+            rules_cfg=cfg.get("rules"),
         )
+        for rec in payload.deals + payload.reverse + payload.claw + payload.candidates:
+            sku_id = rec.get("skuId")
+            if not sku_id:
+                continue
+            storage.save_history_point(
+                sku_id,
+                HistoryPoint(
+                    runDate=run_date,
+                    coupangPer=rec.get("coupangPer"),
+                    momoPer=rec.get("momoPer"),
+                    pchomePer=rec.get("pchomePer"),
+                    refPer=rec.get("refPer"),
+                    discountPct=rec.get("discountPct"),
+                    verified=bool(rec.get("coupangVerified")),
+                ),
+            )
+        history_by_sku = {it.sku_id: storage.get_history(it.sku_id, limit=30) for it in items}
+        payload = evaluate_daily(
+            items,
+            quotes_by_sku,
+            history_by_sku,
+            run_date=run_date,
+            run_timestamp=run_timestamp,
+            rules_cfg=cfg.get("rules"),
+        )
+        storage.save_run_summary(payload.summary)
 
-    # Re-evaluate once with today's point included in sparkline history
-    history_by_sku = {it.sku_id: storage.get_history(it.sku_id, limit=30) for it in items}
-    payload = evaluate_daily(
-        items,
-        quotes_by_sku,
-        history_by_sku,
-        run_date=run_date,
-        run_timestamp=run_timestamp,
-        rules_cfg=cfg.get("rules"),
-    )
-    storage.save_run_summary(payload.summary)
+        skipped_overwrite = False
+        if strict and not force and not offline and payload.summary.verified_quotes_count == 0 and output_html.is_file():
+            skipped_overwrite = True
+        else:
+            render_html(payload, output_html)
+            output_json.parent.mkdir(parents=True, exist_ok=True)
+            output_json.write_text(
+                json.dumps(
+                    {
+                        "summary": payload.summary.to_dict(),
+                        "tabs": payload.tabs,
+                        "data": payload.to_frontend_data(),
+                    },
+                    ensure_ascii=False,
+                    indent=2,
+                ),
+                encoding="utf-8",
+            )
+            (output_html.parent / ".nojekyll").write_text("", encoding="utf-8")
 
-    # Anti-blank guardrail: if strict mode and zero verified quotes while existing HTML exists
-    skipped_overwrite = False
-    if strict and not force and not offline and payload.summary.verified_quotes_count == 0 and output_html.is_file():
-        skipped_overwrite = True
+        summary_dict = payload.summary.to_dict()
     else:
-        render_html(payload, output_html)
-        output_json.parent.mkdir(parents=True, exist_ok=True)
-        output_json.write_text(
-            json.dumps(
-                {
-                    "summary": payload.summary.to_dict(),
-                    "tabs": payload.tabs,
-                    "data": payload.to_frontend_data(),
-                },
-                ensure_ascii=False,
-                indent=2,
-            ),
-            encoding="utf-8",
+        board = evaluate_leaderboard(
+            items,
+            quotes_by_sku,
+            history_by_sku,
+            run_date=run_date,
+            run_timestamp=run_timestamp,
         )
-        (output_html.parent / ".nojekyll").write_text("", encoding="utf-8")
+        for row in board["items"]:
+            storage.save_history_point(
+                row["skuId"],
+                HistoryPoint(
+                    runDate=run_date,
+                    coupangPer=row.get("coupangPer"),
+                    momoPer=row.get("momoPer"),
+                    pchomePer=row.get("pchomePer"),
+                    refPer=row.get("marketPer"),
+                    discountPct=row.get("gapPct"),
+                    verified=bool(row.get("coupangLive")),
+                ),
+            )
+        history_by_sku = {it.sku_id: storage.get_history(it.sku_id, limit=30) for it in items}
+        board = evaluate_leaderboard(
+            items,
+            quotes_by_sku,
+            history_by_sku,
+            run_date=run_date,
+            run_timestamp=run_timestamp,
+        )
+        bs = board["summary"]
+        storage.save_run_summary(
+            RunSummary(
+                run_date=run_date,
+                run_timestamp=run_timestamp,
+                total_scanned=bs["total_items"],
+                total_tracked=bs["total_items"],
+                deals_count=bs["hot_gap_count"] + bs["good_gap_count"],
+                reverse_count=bs["reverse_count"],
+                verified_quotes_count=bs["live_market_count"] + bs["live_coupang_count"],
+                blocked_quotes_count=bs["blocked_count"],
+            )
+        )
+
+        skipped_overwrite = False
+        if strict and not force and not offline and bs["live_market_count"] == 0 and output_html.is_file():
+            skipped_overwrite = True
+        else:
+            render_leaderboard_html(board, output_html)
+            output_json.parent.mkdir(parents=True, exist_ok=True)
+            output_json.write_text(
+                json.dumps(board, ensure_ascii=False, indent=2),
+                encoding="utf-8",
+            )
+            (output_html.parent / ".nojekyll").write_text("", encoding="utf-8")
+
+        summary_dict = bs
 
     report = {
+        "mode": mode,
         "run_date": run_date,
         "run_timestamp": run_timestamp,
         "bootstrapped_history_points": bootstrapped,
         "skipped_overwrite": skipped_overwrite,
         "output_html": str(output_html),
-        "summary": payload.summary.to_dict(),
+        "summary": summary_dict,
     }
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -195,9 +253,10 @@ def publish_docs_to_git(run_timestamp: str) -> bool:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Run Coupang daily deal tracker pipeline")
-    parser.add_argument("--all", action="store_true", help="Fetch all SKUs instead of top-N tiers")
+    parser.add_argument("--mode", choices=["leaderboard", "strict"], default="leaderboard")
+    parser.add_argument("--tiered-only", action="store_true", help="Only fetch top-N tiered SKUs instead of all")
     parser.add_argument("--offline", action="store_true", help="Render from local DB/seed without HTTP fetches")
-    parser.add_argument("--strict", action="store_true", help="Do not overwrite docs/index.html if 0 verified quotes")
+    parser.add_argument("--strict", action="store_true", help="Do not overwrite docs/index.html if 0 live market quotes")
     parser.add_argument("--force", action="store_true", help="Force overwrite even under --strict")
     parser.add_argument("--manual-quotes", type=Path, default=ROOT / "data" / "manual_quotes.json")
     parser.add_argument("--export-manual-template", type=Path, default=None)
@@ -207,7 +266,8 @@ def main() -> int:
     report = run_pipeline(
         manual_quotes_path=args.manual_quotes,
         export_template_path=args.export_manual_template,
-        fetch_all=args.all,
+        mode=args.mode,
+        fetch_all=not args.tiered_only,
         offline=args.offline,
         strict=args.strict,
         force=args.force,

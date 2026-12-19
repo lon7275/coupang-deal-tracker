@@ -65,7 +65,11 @@ class AppleOfficialFetcher(PlatformFetcher):
                 return base
 
             min_price = _minimum_retail_price(item.apple_official_total)
-            price = _parse_retail_price(resp.text, min_price)
+            price = _parse_retail_price(
+                resp.text,
+                min_price,
+                reference_price=item.apple_official_total,
+            )
             if price is None:
                 base.status = "error"
                 base.error = "Could not parse Apple retail price"
@@ -88,7 +92,22 @@ def _minimum_retail_price(reference: float | None) -> float:
     return 500.0
 
 
-def _parse_retail_price(html: str, min_price: float) -> float | None:
+def _pick_best_price(
+    candidates: list[float],
+    reference_price: float | None = None,
+) -> float | None:
+    if not candidates:
+        return None
+    if reference_price and reference_price > 0:
+        return min(candidates, key=lambda p: abs(p - reference_price))
+    return min(candidates)
+
+
+def _parse_retail_price(
+    html: str,
+    min_price: float,
+    reference_price: float | None = None,
+) -> float | None:
     candidates: list[float] = []
     for match in _JSON_LD_RE.finditer(html):
         raw = match.group(1).strip()
@@ -101,7 +120,7 @@ def _parse_retail_price(html: str, min_price: float) -> float | None:
                 candidates.append(price)
 
     if candidates:
-        return min(candidates)
+        return _pick_best_price(candidates, reference_price)
 
     meta_match = re.search(
         r'property="product:price:amount"\s+content="([0-9.]+)"',
@@ -123,7 +142,7 @@ def _parse_retail_price(html: str, min_price: float) -> float | None:
             if price is not None and price >= min_price:
                 candidates.append(price)
 
-    return min(candidates) if candidates else None
+    return _pick_best_price(candidates, reference_price)
 
 
 def _iter_ld_prices(node: Any) -> list[float]:

@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
-<title>酷澎特價追蹤公開版｜2026-12-19 22:02 每日核實</title>
-<meta name="description" content="酷澎 vs momo / PChome 同規格比價公開靜態快照：2026-12-19 22:02 每日核實，雙邊核實特價 0 款、反向特價 0 款、待核實 17 款。">
+<title>熱門商品市價價差排行｜2026-12-19 22:44 更新</title>
+<meta name="description" content="酷澎 vs 市面即時價格（PChome 24h／Apple 官網／momo）熱門商品價差排行榜：共 22 款、大價差（≥20%）17 款，最大價差 79.2%（義美 小泡芙 香濃牛奶）。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -27,450 +27,278 @@ body{
   margin:0;background:var(--bg);color:var(--text);line-height:1.55;
   font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
   -webkit-font-smoothing:antialiased;
-  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
 }
 a{color:inherit}
-.wrap{max-width:768px;margin:0 auto;padding:0 16px 40px}
 header{background:var(--navy);color:#fff}
-.head-in{max-width:768px;margin:0 auto;padding:16px}
+.head-in{max-width:820px;margin:0 auto;padding:18px 16px}
 h1{margin:0;font-size:24px;font-weight:900;line-height:1.3}
-.snapshot{margin:6px 0 0;font-size:12.5px;color:rgba(255,255,255,.72)}
-.counts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;font-size:14px}
-.counts span{background:rgba(255,255,255,.10);border-radius:999px;padding:4px 12px;font-variant-numeric:tabular-nums}
+.snapshot{margin:6px 0 0;font-size:12.5px;color:rgba(255,255,255,.76)}
+.counts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;font-size:13px}
+.counts span{background:rgba(255,255,255,.11);border-radius:999px;padding:4px 12px;font-variant-numeric:tabular-nums}
 .counts .hot{background:var(--accent);font-weight:800}
-section.today{margin-top:16px;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:12px 14px;font-size:14px}
-section.today h2{margin:0 0 4px;font-size:16px;font-weight:900}
-section.today p{margin:2px 0;font-variant-numeric:tabular-nums}
-section.today .dim{color:var(--dim)}
-.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
-.tabs button{
-  font:inherit;font-size:14px;min-height:36px;border-radius:999px;padding:6px 14px;cursor:pointer;
+.wrap{max-width:820px;margin:0 auto;padding:14px 16px 48px}
+.notice{
+  background:var(--surface);border:1px solid var(--border);border-radius:14px;
+  padding:10px 14px;font-size:13px;color:var(--dim);margin-bottom:14px;
+}
+.notice b{color:var(--text)}
+.controls{display:grid;gap:10px;margin-bottom:16px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button,.sort-bar button{
+  font:inherit;font-size:13.5px;min-height:34px;border-radius:999px;padding:5px 13px;cursor:pointer;
   background:var(--surface);color:var(--dim);border:1px solid var(--border);font-variant-numeric:tabular-nums;
 }
-.tabs button[aria-selected="true"]{background:var(--navy);color:#fff;font-weight:800;border-color:var(--navy)}
-@media (prefers-color-scheme:dark){.tabs button[aria-selected="true"]{background:var(--sun);color:#14213d;border-color:var(--sun)}}
-.sec-head{margin:26px 0 4px;font-size:18px;font-weight:900}
-.sec-head .n{margin-left:8px;font-size:14px;font-weight:700;color:var(--dim);font-variant-numeric:tabular-nums}
-.sec-note{margin:0 0 12px;font-size:13.5px;color:var(--dim);line-height:1.6}
+.tabs button[aria-selected="true"],.sort-bar button[aria-pressed="true"]{
+  background:var(--navy);color:#fff;font-weight:800;border-color:var(--navy);
+}
+@media (prefers-color-scheme:dark){
+  .tabs button[aria-selected="true"],.sort-bar button[aria-pressed="true"]{
+    background:var(--sun);color:#14213d;border-color:var(--sun);
+  }
+}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.sort-bar{display:flex;flex-wrap:wrap;gap:6px}
+.search{
+  flex:1;min-width:180px;max-width:260px;height:36px;padding:0 12px;border-radius:999px;
+  border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit;font-size:13.5px;
+}
 ul.cards{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:12px;box-shadow:0 1px 3px rgba(20,33,61,.06)}
-.card.dimmed{opacity:.78}
-.card-in{display:flex;gap:12px}
-.tile{flex:none;width:56px;height:56px;border-radius:12px;background:color-mix(in srgb,var(--sun) 32%,transparent);
-  display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;color:var(--accent)}
-.card-body{min-width:0;flex:1}
-.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
-.card h3{margin:0;font-size:16px;font-weight:800;line-height:1.4;min-width:0}
-.rank{display:inline-block;background:var(--navy);color:var(--sun);border-radius:6px;padding:1px 7px;
-  font-size:12px;font-weight:900;margin-right:6px;vertical-align:2px;font-variant-numeric:tabular-nums}
-.badge{flex:none;max-width:48%;text-align:center;border-radius:999px;padding:4px 10px;
-  font-size:13.5px;font-weight:900;line-height:1.3;font-variant-numeric:tabular-nums}
-.badge.deal{background:var(--accent);color:#fff}
+.card{
+  background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:14px;
+  box-shadow:0 1px 3px rgba(20,33,61,.06);
+}
+.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.card-title{min-width:0;flex:1}
+.card h2{margin:0;font-size:16.5px;font-weight:800;line-height:1.38}
+.rank{
+  display:inline-block;background:var(--navy);color:var(--sun);border-radius:6px;
+  padding:1px 7px;font-size:12px;font-weight:900;margin-right:6px;vertical-align:2px;font-variant-numeric:tabular-nums;
+}
+.badge{
+  flex:none;border-radius:999px;padding:5px 11px;font-size:13.5px;font-weight:900;
+  white-space:nowrap;font-variant-numeric:tabular-nums;
+}
+.badge.hot{background:var(--accent);color:#fff}
+.badge.good{background:var(--save);color:#fff}
+.badge.close{background:var(--bg);color:var(--dim);border:1px solid var(--border)}
 .badge.reverse{background:var(--blue);color:#fff}
-.badge.pending{border:1.5px dashed var(--dim);color:var(--dim)}
-.coupang-line{margin:4px 0 0;font-size:16px;font-weight:900;font-variant-numeric:tabular-nums}
-.coupang-line .dim{color:var(--dim);font-weight:700;font-size:14px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;font-size:12px}
-.chip{border-radius:999px;padding:2px 9px;font-weight:700;background:var(--bg);color:var(--dim);border:1px solid var(--border);font-variant-numeric:tabular-nums}
-.chip.navy{background:var(--navy);color:var(--sun);border-color:var(--navy)}
-.chip.sun{background:color-mix(in srgb,var(--sun) 40%,transparent);color:var(--text);border-color:transparent}
+.badge.info{border:1px dashed var(--dim);color:var(--dim)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;font-size:12px}
+.chip{
+  border-radius:999px;padding:2px 9px;font-weight:700;background:var(--bg);color:var(--dim);
+  border:1px solid var(--border);font-variant-numeric:tabular-nums;
+}
+.chip.live{background:color-mix(in srgb,var(--save) 16%,transparent);color:var(--save);border-color:color-mix(in srgb,var(--save) 40%,transparent)}
+.chip.est{border-style:dashed}
 .chip.purple{background:var(--purple);color:#fff;border-color:var(--purple)}
-.chip.green{background:var(--save);color:#fff;border-color:var(--save)}
-.chip.blue{background:var(--blue);color:#fff;border-color:var(--blue)}
-.chip.dashed{border-style:dashed}
-.chip.warn{border-color:var(--accent);color:var(--accent);border-style:dashed;background:transparent}
-.meta{margin:6px 0 0;font-size:12.5px;color:var(--dim);line-height:1.6;font-variant-numeric:tabular-nums}
+.chip.navy{background:var(--navy);color:var(--sun);border-color:var(--navy)}
+.prices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px;text-align:center}
+@media (max-width:560px){.prices{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cell{
+  display:block;text-decoration:none;border-radius:12px;padding:8px 6px;
+  background:var(--bg);color:var(--dim);border:1px solid transparent;
+}
+.cell.win{background:color-mix(in srgb,var(--sun) 34%,transparent);color:var(--text);border-color:var(--sun)}
+.cell.est{border-style:dashed;border-color:color-mix(in srgb,var(--dim) 45%,transparent)}
+.cell .plat{display:block;font-size:11.5px;font-weight:800;opacity:.88}
+.cell .amt{display:block;font-size:14.5px;font-weight:900;color:var(--text);font-variant-numeric:tabular-nums;margin-top:2px}
+.cell .sub{display:block;font-size:11px;line-height:1.35;margin-top:2px;font-variant-numeric:tabular-nums}
+.cell .sub.ok{color:var(--save);font-weight:800}
+.meta{margin:8px 0 0;font-size:12.5px;color:var(--dim);font-variant-numeric:tabular-nums}
 .meta b{color:var(--text)}
-.meta.warn{color:var(--accent);font-weight:700}
-.meta.formula{font-weight:800}
-.meta.formula.save{color:var(--save)}
-.meta.formula.blue{color:var(--blue)}
-.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px;text-align:center}
-.cell{display:block;text-decoration:none;border-radius:12px;padding:6px 4px;background:var(--bg);color:var(--dim)}
-.cell.win{background:color-mix(in srgb,var(--sun) 38%,transparent);color:var(--text);box-shadow:inset 0 0 0 1.5px var(--sun)}
-.cell.est{border:1.5px dashed color-mix(in srgb,var(--dim) 55%,transparent)}
-.cell .plat{display:block;font-size:12px;font-weight:800;opacity:.85}
-.cell .amt{display:block;font-weight:900;font-size:13.5px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
-.cell .sub{display:block;font-size:11px;line-height:1.45;opacity:.85;font-variant-numeric:tabular-nums}
-.cell .sub.ok{color:var(--save);font-weight:800;opacity:1}
-.buy{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;margin-top:10px;
-  border-radius:12px;background:var(--accent);color:#fff;font-weight:900;text-decoration:none;
-  padding:10px 14px;text-align:center;font-variant-numeric:tabular-nums}
-.buy.blue{background:var(--blue)}
-.buy:active{transform:scale(.99)}
-.history{margin-top:8px}
-.history svg{display:block;margin-top:6px;width:100%;max-width:320px;height:44px}
-.empty{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px;font-size:14px}
-.empty p{margin:0}
-.empty .dim{color:var(--dim);margin-top:4px;line-height:1.65}
-
-.claw-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.claw-row{display:flex;gap:10px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:10px 12px;text-decoration:none}
-.claw-row .rank{margin:0;flex:none}
-.claw-main{min-width:0;flex:1}
-.claw-name{font-weight:800;font-size:15px;line-height:1.4}
-.claw-meta{font-size:12.5px;color:var(--dim);font-variant-numeric:tabular-nums;line-height:1.6}
-.claw-g{flex:none;text-align:right;font-weight:900;color:var(--purple);font-variant-numeric:tabular-nums;line-height:1.3}
-.claw-g small{display:block;font-size:11px;color:var(--dim);font-weight:700}
-details.pending{margin-top:30px}
-details.pending>summary{cursor:pointer;font-size:18px;font-weight:900;min-height:36px}
-details.pending>summary .n{margin-left:8px;font-size:14px;font-weight:700;color:var(--dim);font-variant-numeric:tabular-nums}
-footer{margin-top:34px;font-size:12.5px;line-height:1.75;color:var(--dim)}
-footer h2{font-size:14px;font-weight:900;color:var(--text);margin:0 0 6px}
-footer p{margin:0 0 10px}
-footer strong{color:var(--text)}
-@media (max-width:480px){.tile{width:40px;height:40px;font-size:18px;border-radius:10px}.card-in{gap:9px}}
-@media (prefers-reduced-motion:reduce){.buy:active{transform:none}}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{
+  flex:1;min-width:140px;display:flex;align-items:center;justify-content:center;gap:6px;
+  min-height:40px;border-radius:11px;font-weight:800;font-size:13.5px;text-decoration:none;
+  padding:8px 12px;font-variant-numeric:tabular-nums;
+}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.secondary{background:var(--bg);color:var(--text);border:1px solid var(--border)}
+.spark{margin-top:8px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.spark svg{width:200px;height:36px;flex:none}
+footer{margin-top:30px;font-size:12.5px;color:var(--dim);line-height:1.7}
+.empty{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px;text-align:center;color:var(--dim)}
 </style>
 </head>
 <body>
-
 <header>
   <div class="head-in">
-    <h1>雙邊核實真特價・娃娃機零食排行</h1>
-    <p class="snapshot">公開靜態快照 · 2026-12-19 22:02 每日核實（Asia/Taipei）· 比對 22 筆追蹤商品 · 下單前以各平台商品頁為準</p>
+    <h1>熱門商品市價價差排行</h1>
+    <p class="snapshot">每日自動更新 · 2026-12-19 22:44（Asia/Taipei）· 追蹤 22 款熱門商品 · 今日市價即時抓取 16 款</p>
     <div class="counts">
-      <span class="hot">真特價 0 款</span>
-      <span>反向特價 0 款</span>
-      <span>待核實候選 17 款</span>
-      <span>追蹤中 22 款</span>
-      <span>已排除缺貨 0 款</span>
-      <span>已排除效期剩不到 3 個月 0 款</span>
-      <span>已排除每包超過 NT$25 0 款</span>
+      <span class="hot">大價差 ≥20%：17 款</span>
+      <span>有價差 10–19%：2 款</span>
+      <span>市面更便宜：1 款</span>
+      <span>市價即時抓取：16/22 款</span>
+      <span>酷澎即時核實：0/22 款</span>
     </div>
   </div>
 </header>
 
 <main class="wrap">
-
-  <section class="today" aria-label="今日變動">
-    <h2>今日變動</h2>
-    <p><b>雙邊核實特價 0 款</b><span class="dim">：本次無同時達門檻且雙邊核實對齊之特價品項</span></p>
-    <p><b>反向特價 0 款</b><span class="dim">：momo／PChome 無同規格反向便宜達門檻且雙邊核實者</span></p>
-    <p><b>待核實候選 17 款</b><span class="dim">：估算價差達門檻但尚缺雙邊核實、規格或貨源對齊</span></p>
-    <p><b>排除</b><span class="dim">：缺貨 0 款、效期剩不到 3 個月 0 款、每包超過 NT$25 0 款（皆只報款數、不顯示名稱）</span></p>
-  </section>
-
-  <div class="tabs" role="tablist" aria-label="類別頁籤" id="tabs"></div>
-
-  <h2 class="sec-head">雙邊核實特價<span class="n" id="deal-count"></span></h2>
-  <p class="sec-note">首頁只放雙邊核實達門檻的真特價與反向特價。門檻：餅乾類／iPhone／iPad／Mac／Apple 生態／筆電便宜 10% 以上，洋芋片與膨化零食（可樂果、卡迪那、滿天星、寶咔咔）／電腦周邊／充電配件 15% 以上，雙向適用；Apple 商品另以官網價為基準，任一平台核實售價低於官網 15% 以上也上榜。</p>
-  <div id="deals"></div>
-
-  <h2 class="sec-head">反向特價：其他平台比酷澎便宜<span class="n" id="reverse-count"></span></h2>
-  <p class="sec-note">momo／PChome 同規格反而便宜達門檻、且雙邊當日商品頁核實、規格與貨源對齊、熱門度達標，才列反向特價。</p>
-  <div id="reverse"></div>
-
-
-  <div id="claw-wrap">
-  <h2 class="sec-head">娃娃機已核實<span class="n">今日 0 款 · 依 g/NT$ 排序</span></h2>
-  <p class="sec-note">酷澎商品頁今日已核實、未列特價與待核實候選的零食今日僅 1 款；每包 NT$25 以下、效期剩 3 個月以上，點列直達酷澎商品頁。</p>
-  <div id="claw"></div>
+  <div class="notice">
+    <b>排序方式</b>：直接依「酷澎 vs 市面即時價格（PChome 24h 單品／即時搜尋在架價、Apple 官網、momo）」價差 % 由高到低排列，不隱藏商品。標記 <b>🟢 即時抓取</b> 為今日線上實抓價格；標記 <b>🟡 參考價</b> 為遇平台反爬封鎖時沿用最近紀錄，下單前請點擊按鈕確認即時結帳價。
   </div>
 
-  <details class="pending" id="pending-details">
-    <summary>待核實候選（摺疊）<span class="n" id="pending-count"></span></summary>
-    <p class="sec-note" style="margin-top:6px">估算價差達門檻，但便宜方或對照方至少一邊還不是當日商品頁核實價，或規格／貨源未對齊、熱門度不足，所以不算特價、也不算反向特價。每列標示尚未上榜的原因、三平台價格與核實狀態、價差算式、最後核實時間、核實歷史最低與近 30 天走勢（綠點＝核實、灰點＝彙整估算）；零食依娃娃機適合度排序，其餘依價差排序。</p>
-    <div id="pending"></div>
-  </details>
+  <div class="controls">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="toolbar">
+      <div class="sort-bar" id="sort-bar">
+        <button type="button" data-sort="gap" aria-pressed="true">價差 % 高→低</button>
+        <button type="button" data-sort="save" aria-pressed="false">省最多 NT$</button>
+        <button type="button" data-sort="cp" aria-pressed="false">零食 g/NT$</button>
+      </div>
+      <input class="search" id="search" type="search" placeholder="搜尋品牌或品名…">
+    </div>
+  </div>
+
+  <div id="list"></div>
 
   <footer>
-    <h2>規則與追蹤範圍說明</h2>
-    <p><strong>這是 2026-12-19 22:02 每日核實的公開靜態快照。</strong>價格與庫存隨時變動，下單前請以各平台商品頁顯示為準。</p>
-    <p>追蹤範圍：洋芋片與餅乾・零食小包裝（酷澎每包 NT$25 以下、無下限，多包裝整組換算每包價），餅乾種類包含消化餅、威化餅、蘇打餅、夾心餅乾、蛋捲、米餅／米果、蝦餅、蔬菜餅、起司餅、巧克力餅乾、燕麥餅、手工餅乾等，並納入聯華食品的可樂果、卡迪那、滿天星、寶咔咔小包裝；每包常見售價一定超過 NT$25 的品項（如蓮花餅、萬歲牌堅果、元本山海苔）不追蹤、也不搜尋。零食是娃娃機獎品用途，必須個別包裝，優先單價低、體積大／克數多／包裝蓬鬆的品項；卡片標示每包克數、每元克數（g/NT$）、單包尺寸與效期（有標示才列、未標示寫「未標示」）與娃娃機適合度（0–100＝體積蓬鬆度 40%＋品牌知名度 20%＋g/NT$ 20%＋單價越低越好 20%，效期不計分；效期剩不到 3 個月直接排除，只顯示款數、不顯示名稱）。電腦周邊只追熱門滑鼠與耳機；iPhone、iPad、Mac 只追最新一代主機本體；Apple 生態追最新一代 AirPods、Apple Watch 與原廠 iPad 配件、MagSafe 配件（只收原廠正品）；筆電追熱門 CP 款 Windows 筆電；充電配件追熱門品牌行動電源、充電線與充電器。無指定必追專區與目標價：G304 X LIGHTSPEED、MSI Versa 300 Elite（黑、白分開）都是一般電腦周邊型號，適用同一套規則，缺貨同樣排除、不顯示名稱。</p>
-    <p>門檻與正確性：<strong>餅乾類、iPhone、iPad、Mac、Apple 生態、筆電便宜 10% 以上列特價；洋芋片與膨化零食（含可樂果、卡迪那、滿天星、寶咔咔）、電腦周邊、充電配件便宜 15% 以上列特價；反向特價用同樣門檻。</strong>上榜除規格逐項對齊（型號、晶片、記憶體、儲存、顏色、尺寸、包數、每包克數、口味；筆電加 CPU／GPU／RAM／SSD／螢幕）外，貨源也要對齊——公司貨或平輸、保固年限、賣家類型（平台自營或第三方賣家）都要相同，任一項不同或不明就不算同規格，列待核實候選並註明原因。便宜方與對照方都必須是當日（24 小時內）商品頁核實的一般售價，任一方未核實、核實過期或規格待確認，一律只列待核實候選。熱門度門檻（至少一平台達標）：零食／充電評論 ≥300 且評分 ≥4.5，電腦周邊 ≥100／4.5，筆電 ≥20／4.3，Apple 最新一代視為熱門；未達門檻不列特價，價差達門檻 2 倍以上才列待核實並註明熱門度不足。Apple 商品另加官網價基準：任一平台核實售價低於官網價 15% 以上也上榜，卡片顯示官網價與算式——本次 3 款皆依此規則上榜（低於官網 16.6%–23.4%）；其中 MagSafe 充電器 2 公尺對 momo NT$1,750 價差 21.0%、低於官網 NT$1,790 達 22.7%，AirPods Pro 3 對 momo／PChome NT$7,490 便宜 16.6%、低於官網 NT$7,490 達 16.6%，MagSafe 充電器 1 公尺對 PChome NT$999 僅便宜 1.1%、低於官網 NT$1,290 達 23.4%，三平台貨源未完全對齊者卡片已註明並以官網基準列示；iPad Air M4 13 吋（低於官網 18.8%）與 Apple Watch SE 3 44mm（低於官網 15.9%）因貨源／賣家未對齊，列待核實、不列特價。</p>
-    <p>一般售價定義：未登入、不用折價券、不用信用卡、不用會員價（含 WOW）就能結帳的頁面售價；限時折後價、需領券的價格不算，商品頁同時顯示「折扣後價格」時記折扣前的一般售價。運費預設已達免運門檻，不比運費。價差 %＝（高價 − 低價）÷ 高價 × 100%，每列列出算式、三個平台價格、最後核實時間、核實歷史最低（彙整估算不計入）與近 30 天價格走勢小圖（綠點＝核實、灰點＝彙整估算）。商品頁確認缺貨的商品完全排除，名稱不顯示、只報款數；對照平台缺貨同樣不作對照價。彙整站估算價可能含優惠券套用價或已過時，所以便宜方與對照方都要開商品頁核實，彙整估算再便宜也只列待核實候選。</p>
-    <p>核實分層：每類別（零食／電腦周邊／充電／筆電／Apple）只核實估計價差前 5 名，零食另外核實娃娃機適合度前 5 名，3C 每類再加酷澎折扣標籤最深 2 名補漏；其餘候選列待核實，不逐一開商品頁。頁面最上方是今日變動（上榜款數變化、降為待核實、待核實重點），類別用頁籤切換：零食／電腦周邊／充電／筆電／Apple，手機閱讀優先；長說明放在頁尾。</p>
+    資料來源：每日自動抓取 PChome 24h 公開商品／搜尋 API 與 Apple 台灣官網價；酷澎與 momo 若遇反爬封鎖自動標註「參考價」並支援本機核實檔覆蓋。本頁僅供比價參考，實際結帳價與庫存以各購物網站為準。
   </footer>
-
 </main>
 
 <script>
-var DATA = {"candidates":[{"skuId":"sku-001-34ac1469","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":"pchome","appleOfficialPct":-38.8,"appleOfficialTotal":1290.0,"appleOfficialUrl":"https://www.apple.com/tw/shop/product/mgd74ta/a/magsafe-%E5%85%85%E9%9B%BB%E5%99%A8-1-%E5%85%AC%E5%B0%BA","brand":"Apple","category":"Apple 生態","cheaperPlatform":"coupang","coupangPacks":1,"coupangPer":1383.0,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":1383.0,"coupangUrl":"https://www.tw.coupang.com/products/499795261046792?itemId=600586059743238&vendorItemId=600586059677696","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":21.0,"expiryDate":null,"flavor":"MagSafe 充電器 原廠・2 公尺 白色","freshness":null,"grams":null,"history":[{"runDate":"2026-12-15","coupangPer":1411.0,"momoPer":1511.0,"pchomePer":1790.0,"refPer":1511.0,"discountPct":6.6,"verified":false},{"runDate":"2026-12-16","coupangPer":1411.0,"momoPer":1511.0,"pchomePer":1790.0,"refPer":1511.0,"discountPct":6.6,"verified":false},{"runDate":"2026-12-17","coupangPer":1411.0,"momoPer":1511.0,"pchomePer":1790.0,"refPer":1511.0,"discountPct":6.6,"verified":false},{"runDate":"2026-12-18","coupangPer":1383.0,"momoPer":1740.0,"pchomePer":1790.0,"refPer":1740.0,"discountPct":20.5,"verified":true},{"runDate":"2026-12-19","coupangPer":1383.0,"momoPer":1750.0,"pchomePer":1790.0,"refPer":1750.0,"discountPct":21.0,"verified":true}],"inStock":true,"lastVerified":"2026-12-19 22:02","momoInStock":null,"momoMatch":"同規格公司貨","momoPacks":1,"momoPer":1750.0,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":1750.0,"momoUrl":"https://www.momoshop.com.tw/product/13933010","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":true,"pchomeMatch":"同規格","pchomePacks":1,"pchomePer":1790.0,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":1790.0,"pchomeUrl":"https://24h.pchome.com.tw/prod/DYAJD2-A900J8EMG","pchomeVerified":true,"pchomeVerifiedAt":"2026-12-19 22:02","pendingReasons":["酷澎價未核實（遇反爬封鎖，沿用估算）","momo對照價未核實（遇反爬封鎖）","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）"],"popular":true,"popularityScore":null,"priceAnomalyNote":null,"refPer":1750.0,"refPlatform":"momo","reversePct":-26.5,"sourceAligned":false,"sourceNote":"酷澎 公司貨／保固不明／平台自營；momo 公司貨／原廠1年保固／賣家類型不明","specConfirmed":true,"specNote":"特價1383無限時/領券為一般價；低官網(1790-1383)/1790=22.7%；便宜方已複核","thresholdPct":10.0,"title":"Apple 2025 MagSafe 充電器 2m 台灣公司貨 白色","verifyNote":null,"wowTotal":null},{"skuId":"sku-002-d8be0e13","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":7490.0,"appleOfficialUrl":"https://www.apple.com/tw/shop/buy-airpods/airpods-pro-3","brand":"Apple","category":"Apple 生態","cheaperPlatform":"coupang","coupangPacks":1,"coupangPer":6250.0,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":6250.0,"coupangUrl":"https://www.tw.coupang.com/products/595388956377089?itemId=595388956327937&vendorItemId=595388956377088","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":16.6,"expiryDate":null,"flavor":"AirPods Pro 3 標準版 白色","freshness":null,"grams":null,"history":[{"runDate":"2026-12-17","coupangPer":6180.0,"momoPer":6811.0,"pchomePer":5609.0,"refPer":5609.0,"discountPct":-10.2,"verified":false},{"runDate":"2026-12-18","coupangPer":6180.0,"momoPer":6811.0,"pchomePer":5609.0,"refPer":5609.0,"discountPct":-10.2,"verified":false},{"runDate":"2026-12-19","coupangPer":6250.0,"momoPer":7490.0,"pchomePer":7490.0,"refPer":7490.0,"discountPct":16.6,"verified":true}],"inStock":true,"lastVerified":"2026-12-19 22:02","momoInStock":null,"momoMatch":"同規格；限時折後6811還原7490","momoPacks":1,"momoPer":7490.0,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":7490.0,"momoUrl":"https://www.momoshop.com.tw/product/14773132","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":false,"pchomeMatch":"同規格；6599限時優惠還原7490","pchomePacks":1,"pchomePer":null,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":null,"pchomeUrl":"https://24h.pchome.com.tw/prod/DYAJCH-1900JLHPE","pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（遇反爬封鎖，沿用估算）","momo對照價未核實（遇反爬封鎖）","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）"],"popular":true,"popularityScore":null,"priceAnomalyNote":null,"refPer":7490.0,"refPlatform":"momo","reversePct":-19.8,"sourceAligned":false,"sourceNote":"酷澎 公司貨／12個月保固／平台自營；momo 貨源不明／原廠1年保固／賣家類型不明","specConfirmed":true,"specNote":"低官網(7490-6250)/7490=16.6%；便宜方已複核","thresholdPct":10.0,"title":"Apple 2025 AirPods Pro 3 白色","verifyNote":null,"wowTotal":null},{"skuId":"sku-003-9f80b488","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":1290.0,"appleOfficialUrl":"https://www.apple.com/tw/shop/product/mgd74ta/a/magsafe-%E5%85%85%E9%9B%BB%E5%99%A8-1-%E5%85%AC%E5%B0%BA","brand":"Apple","category":"Apple 生態","cheaperPlatform":"coupang","coupangPacks":1,"coupangPer":988.0,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":988.0,"coupangUrl":"https://www.tw.coupang.com/products/499795261095949?itemId=600586059694080&vendorItemId=600586055483396","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":23.4,"expiryDate":null,"flavor":"MagSafe 充電器 原廠・1 公尺 白色","freshness":null,"grams":null,"history":[{"runDate":"2026-12-15","coupangPer":899.0,"momoPer":1111.0,"pchomePer":999.0,"refPer":999.0,"discountPct":10.0,"verified":false},{"runDate":"2026-12-16","coupangPer":899.0,"momoPer":1111.0,"pchomePer":999.0,"refPer":999.0,"discountPct":10.0,"verified":false},{"runDate":"2026-12-17","coupangPer":988.0,"momoPer":1290.0,"pchomePer":999.0,"refPer":999.0,"discountPct":1.1,"verified":true},{"runDate":"2026-12-18","coupangPer":988.0,"momoPer":1290.0,"pchomePer":999.0,"refPer":999.0,"discountPct":1.1,"verified":true},{"runDate":"2026-12-19","coupangPer":988.0,"momoPer":1290.0,"pchomePer":999.0,"refPer":999.0,"discountPct":1.1,"verified":true}],"inStock":true,"lastVerified":"2026-12-19 22:02","momoInStock":null,"momoMatch":"同規格；限時折後1111還原一般價1290","momoPacks":1,"momoPer":1290.0,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":1290.0,"momoUrl":"https://www.momoshop.com.tw/product/14994055","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":false,"pchomeMatch":"同規格","pchomePacks":1,"pchomePer":null,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":null,"pchomeUrl":"https://24h.pchome.com.tw/prod/DYAJD2-1900JI7G4","pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（遇反爬封鎖，沿用估算）","momo對照價未核實（遇反爬封鎖）","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）"],"popular":true,"popularityScore":null,"priceAnomalyNote":null,"refPer":1290.0,"refPlatform":"momo","reversePct":-30.6,"sourceAligned":false,"sourceNote":"酷澎 公司貨／保固不明／平台自營；PChome 貨源不明／保固不明／平台自營","specConfirmed":true,"specNote":"規格對齊；酷澎公司貨平台自營，momo保固原廠1年、貨源/賣家未標示，PChome貨源/保固未標示；低官網(1290-988)/1290=23.4%；便宜方已複核","thresholdPct":10.0,"title":"Apple 台灣公司貨 2025 MagSafe 充電器 1m 白色","verifyNote":null,"wowTotal":null},{"skuId":"sku-008-8db26251","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":null,"appleOfficialUrl":null,"brand":"樂事","category":"洋芋片","cheaperPlatform":"coupang","coupangPacks":12,"coupangPer":12.17,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":146.0,"coupangUrl":"https://www.tw.coupang.com/products/164178610323458?itemId=263068739125262&vendorItemId=263068739125257","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":38.9,"expiryDate":null,"flavor":"香烤肋排","freshness":null,"grams":34,"history":[{"runDate":"2026-12-15","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-16","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-17","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-18","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-19","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false}],"inStock":true,"lastVerified":null,"momoInStock":null,"momoMatch":"同品牌同規格","momoPacks":12,"momoPer":19.92,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":239.0,"momoUrl":"https://www.momoshop.com.tw/product/7411238","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":null,"pchomeMatch":null,"pchomePacks":null,"pchomePer":null,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":null,"pchomeUrl":null,"pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（遇反爬封鎖，沿用估算）","momo對照價未核實（遇反爬封鎖）","規格待確認","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）","熱門度不足（尚無評論數／評分資料，需任一平台評論 ≥300 且評分 ≥4.5）"],"popular":false,"popularityScore":null,"priceAnomalyNote":null,"refPer":19.92,"refPlatform":"momo","reversePct":-63.7,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／保固不明／賣家類型不明；momo 貨源不明／保固不明／賣家類型不明","specConfirmed":false,"specNote":"34g/包 × 12 包；對照：同品牌同規格","thresholdPct":15.0,"title":"Lay's 樂事 波樂香烤肋排 洋芋片 34g 12包","verifyNote":null,"wowTotal":null},{"skuId":"sku-009-1acdcc50","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":null,"appleOfficialUrl":null,"brand":"樂事","category":"洋芋片","cheaperPlatform":"coupang","coupangPacks":12,"coupangPer":12.17,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":146.0,"coupangUrl":"https://www.tw.coupang.com/products/163902474108936?itemId=182290869092361&vendorItemId=258829803536391","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":38.9,"expiryDate":null,"flavor":"香酥雞腿","freshness":null,"grams":34,"history":[{"runDate":"2026-12-15","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-16","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-17","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-18","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-19","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false}],"inStock":true,"lastVerified":null,"momoInStock":null,"momoMatch":"同品牌同規格","momoPacks":12,"momoPer":19.92,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":239.0,"momoUrl":"https://www.momoshop.com.tw/product/7411238","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":null,"pchomeMatch":null,"pchomePacks":null,"pchomePer":null,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":null,"pchomeUrl":null,"pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（遇反爬封鎖，沿用估算）","momo對照價未核實（遇反爬封鎖）","規格待確認","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）","熱門度不足（尚無評論數／評分資料，需任一平台評論 ≥300 且評分 ≥4.5）"],"popular":false,"popularityScore":null,"priceAnomalyNote":null,"refPer":19.92,"refPlatform":"momo","reversePct":-63.7,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／保固不明／賣家類型不明；momo 貨源不明／保固不明／賣家類型不明","specConfirmed":false,"specNote":"34g/包 × 12 包；對照：同品牌同規格","thresholdPct":15.0,"title":"Lay's 樂事 洋芋片 香酥雞腿口味 34g 12包","verifyNote":null,"wowTotal":null},{"skuId":"sku-010-bf32b747","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":null,"appleOfficialUrl":null,"brand":"樂事","category":"洋芋片","cheaperPlatform":"coupang","coupangPacks":12,"coupangPer":12.17,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":146.0,"coupangUrl":"https://www.tw.coupang.com/products/276150433579009?itemId=283757714046982&vendorItemId=283755688181765","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":38.9,"expiryDate":null,"flavor":"瑞士香濃起司","freshness":null,"grams":34,"history":[{"runDate":"2026-12-15","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-16","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-17","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-18","coupangPer":17.42,"momoPer":null,"pchomePer":null,"refPer":null,"discountPct":null,"verified":true},{"runDate":"2026-12-19","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false}],"inStock":true,"lastVerified":null,"momoInStock":null,"momoMatch":"同品牌同規格","momoPacks":12,"momoPer":19.92,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":239.0,"momoUrl":"https://www.momoshop.com.tw/product/7411238","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":null,"pchomeMatch":null,"pchomePacks":null,"pchomePer":null,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":null,"pchomeUrl":null,"pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（彙整估算）","momo對照價未核實（估算）","規格待確認","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）","熱門度不足（尚無評論數／評分資料，需任一平台評論 ≥300 且評分 ≥4.5）"],"popular":false,"popularityScore":null,"priceAnomalyNote":null,"refPer":19.92,"refPlatform":"momo","reversePct":-63.7,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／保固不明／賣家類型不明；momo 貨源不明／保固不明／賣家類型不明","specConfirmed":false,"specNote":"34g/包 × 12 包；對照：同品牌同規格","thresholdPct":15.0,"title":"Lay's 樂事 洋芋片 瑞士香濃起司 34g 12包","verifyNote":null,"wowTotal":null},{"skuId":"sku-011-11891167","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":null,"appleOfficialUrl":null,"brand":"樂事","category":"洋芋片","cheaperPlatform":"coupang","coupangPacks":12,"coupangPer":12.17,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":146.0,"coupangUrl":"https://www.tw.coupang.com/products/151139534192641?itemId=256307080708123&vendorItemId=256307948912659","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":38.9,"expiryDate":null,"flavor":"美國經典原味","freshness":null,"grams":34,"history":[{"runDate":"2026-12-15","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-16","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-17","coupangPer":17.42,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":12.6,"verified":true},{"runDate":"2026-12-18","coupangPer":17.42,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":12.6,"verified":true},{"runDate":"2026-12-19","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false}],"inStock":true,"lastVerified":null,"momoInStock":null,"momoMatch":"同口味","momoPacks":12,"momoPer":19.92,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":239.0,"momoUrl":"https://www.momoshop.com.tw/product/4910034","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":null,"pchomeMatch":null,"pchomePacks":null,"pchomePer":null,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":null,"pchomeUrl":null,"pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（彙整估算）","momo對照價未核實（估算）","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）","熱門度不足（尚無評論數／評分資料，需任一平台評論 ≥300 且評分 ≥4.5）"],"popular":false,"popularityScore":null,"priceAnomalyNote":null,"refPer":19.92,"refPlatform":"momo","reversePct":-63.7,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／保固不明／賣家類型不明；momo 貨源不明／保固不明／賣家類型不明","specConfirmed":true,"specNote":"34g/包 × 12 包；對照：同口味","thresholdPct":15.0,"title":"Lay's 樂事 洋芋片 美國經典原味 34g 12包","verifyNote":null,"wowTotal":null},{"skuId":"sku-012-59772b09","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":null,"appleOfficialUrl":null,"brand":"可口","category":"餅乾","cheaperPlatform":"pchome","coupangPacks":5,"coupangPer":21.0,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":105.0,"coupangUrl":"https://www.tw.coupang.com/products/253019367112705?itemId=527335329546249&vendorItemId=527335329611783","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"other-cheaper","discountPct":-61.5,"expiryDate":null,"flavor":"小瓜呆脆笛酥 草莓","freshness":null,"grams":54,"history":[{"runDate":"2026-12-15","coupangPer":19.75,"momoPer":36.0,"pchomePer":13.0,"refPer":13.0,"discountPct":-51.9,"verified":false},{"runDate":"2026-12-16","coupangPer":19.75,"momoPer":36.0,"pchomePer":13.0,"refPer":13.0,"discountPct":-51.9,"verified":false},{"runDate":"2026-12-17","coupangPer":21.0,"momoPer":36.0,"pchomePer":13.0,"refPer":13.0,"discountPct":-61.5,"verified":false},{"runDate":"2026-12-18","coupangPer":21.0,"momoPer":36.0,"pchomePer":13.0,"refPer":13.0,"discountPct":-61.5,"verified":false},{"runDate":"2026-12-19","coupangPer":21.0,"momoPer":36.0,"pchomePer":13.0,"refPer":13.0,"discountPct":-61.5,"verified":false}],"inStock":true,"lastVerified":null,"momoInStock":null,"momoMatch":"同口味","momoPacks":3,"momoPer":36.0,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":108.0,"momoUrl":"https://www.momoshop.com.tw/product/13884112","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":null,"pchomeMatch":"同口味","pchomePacks":3,"pchomePer":13.0,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":39.0,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBAEFD-A900IIMLL","pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（彙整估算）","PChome對照價未核實（估算）","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）","熱門度不足（尚無評論數／評分資料，需任一平台評論 ≥300 且評分 ≥4.5）"],"popular":false,"popularityScore":null,"priceAnomalyNote":null,"refPer":13.0,"refPlatform":"pchome","reversePct":38.1,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／保固不明／賣家類型不明；PChome 貨源不明／保固不明／賣家類型不明","specConfirmed":true,"specNote":"54g/包 × 5 包；對照：同口味","thresholdPct":10.0,"title":"可口 小瓜呆脆笛酥 草莓口味 54g 5盒","verifyNote":null,"wowTotal":null},{"skuId":"sku-013-a7e31cfc","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":null,"appleOfficialUrl":null,"brand":"樂事","category":"洋芋片","cheaperPlatform":"coupang","coupangPacks":12,"coupangPer":12.5,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":150.0,"coupangUrl":"https://www.tw.coupang.com/products/258831653240844?itemId=283756749373449&vendorItemId=283757714046991","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":37.2,"expiryDate":null,"flavor":"神戶牛排","freshness":null,"grams":34,"history":[{"runDate":"2026-12-15","coupangPer":12.5,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":37.2,"verified":false},{"runDate":"2026-12-16","coupangPer":12.5,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":37.2,"verified":false},{"runDate":"2026-12-17","coupangPer":12.5,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":37.2,"verified":false},{"runDate":"2026-12-18","coupangPer":12.5,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":37.2,"verified":false},{"runDate":"2026-12-19","coupangPer":12.5,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":37.2,"verified":false}],"inStock":true,"lastVerified":null,"momoInStock":null,"momoMatch":"同品牌同規格","momoPacks":12,"momoPer":19.92,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":239.0,"momoUrl":"https://www.momoshop.com.tw/product/7411238","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":null,"pchomeMatch":null,"pchomePacks":null,"pchomePer":null,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":null,"pchomeUrl":null,"pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（彙整估算）","momo對照價未核實（估算）","規格待確認","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）","熱門度不足（尚無評論數／評分資料，需任一平台評論 ≥300 且評分 ≥4.5）"],"popular":false,"popularityScore":null,"priceAnomalyNote":null,"refPer":19.92,"refPlatform":"momo","reversePct":-59.4,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／保固不明／賣家類型不明；momo 貨源不明／保固不明／賣家類型不明","specConfirmed":false,"specNote":"34g/包 × 12 包；對照：同品牌同規格","thresholdPct":15.0,"title":"Lay's 樂事 洋芋片 神戶牛排口味 34g 12包","verifyNote":null,"wowTotal":null},{"skuId":"sku-014-3410ebd5","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":null,"appleOfficialUrl":null,"brand":"Anker","category":"充電配件","cheaperPlatform":"coupang","coupangPacks":1,"coupangPer":174.0,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":174.0,"coupangUrl":"https://www.tw.coupang.com/products/699028597489730?itemId=699028597424198&vendorItemId=699028597506097","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":35.3,"expiryDate":null,"flavor":"240W Type-C 充電線 240W 1.8m 黑色","freshness":null,"grams":null,"history":[{"runDate":"2026-12-15","coupangPer":174.0,"momoPer":1330.0,"pchomePer":null,"refPer":1330.0,"discountPct":86.9,"verified":false},{"runDate":"2026-12-16","coupangPer":174.0,"momoPer":1330.0,"pchomePer":null,"refPer":1330.0,"discountPct":86.9,"verified":false},{"runDate":"2026-12-17","coupangPer":269.0,"momoPer":269.0,"pchomePer":null,"refPer":269.0,"discountPct":0.0,"verified":true},{"runDate":"2026-12-18","coupangPer":269.0,"momoPer":269.0,"pchomePer":null,"refPer":269.0,"discountPct":0.0,"verified":true},{"runDate":"2026-12-19","coupangPer":174.0,"momoPer":269.0,"pchomePer":null,"refPer":269.0,"discountPct":35.3,"verified":false}],"inStock":true,"lastVerified":"2026-12-19 22:02","momoInStock":null,"momoMatch":"同型號同規格同色","momoPacks":1,"momoPer":269.0,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":269.0,"momoUrl":"https://www.momoshop.com.tw/product/14571154","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":false,"pchomeMatch":"同型號同規格同色","pchomePacks":1,"pchomePer":null,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":null,"pchomeUrl":"https://24h.pchome.com.tw/prod/DCACQS-A900HQJLM","pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（遇反爬封鎖，沿用估算）","momo對照價未核實（遇反爬封鎖）","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）","熱門度不足（尚無評論數／評分資料，需任一平台評論 ≥300 且評分 ≥4.5）"],"popular":false,"popularityScore":null,"priceAnomalyNote":null,"refPer":269.0,"refPlatform":"momo","reversePct":-54.6,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／保固不明／賣家類型不明；momo 貨源不明／保固不明／賣家類型不明","specConfirmed":true,"specNote":"240W Type-C 充電線 240W 1.8m 黑色；對照：同型號同規格同色","thresholdPct":15.0,"title":"ANKER 240W Type-C-Type-C 耐髒充電線 A8060 1.8m 墨黑色 1個","verifyNote":null,"wowTotal":null},{"skuId":"sku-015-7596f8be","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":null,"appleOfficialUrl":null,"brand":"波的多","category":"洋芋片","cheaperPlatform":"coupang","coupangPacks":20,"coupangPer":10.95,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":219.0,"coupangUrl":"https://www.tw.coupang.com/products/283840832569356?itemId=271041293139985&vendorItemId=271042345943045","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":34.2,"expiryDate":null,"flavor":"黑胡椒牛排","freshness":null,"grams":34,"history":[{"runDate":"2026-12-15","coupangPer":12.1,"momoPer":16.63,"pchomePer":null,"refPer":16.63,"discountPct":27.2,"verified":false},{"runDate":"2026-12-16","coupangPer":12.1,"momoPer":16.63,"pchomePer":null,"refPer":16.63,"discountPct":27.2,"verified":false},{"runDate":"2026-12-17","coupangPer":12.1,"momoPer":16.63,"pchomePer":null,"refPer":16.63,"discountPct":27.2,"verified":false},{"runDate":"2026-12-18","coupangPer":18.0,"momoPer":null,"pchomePer":null,"refPer":null,"discountPct":null,"verified":true},{"runDate":"2026-12-19","coupangPer":10.95,"momoPer":16.63,"pchomePer":null,"refPer":16.63,"discountPct":34.2,"verified":false}],"inStock":true,"lastVerified":null,"momoInStock":null,"momoMatch":"同品牌同規格","momoPacks":30,"momoPer":16.63,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":499.0,"momoUrl":"https://www.momoshop.com.tw/product/14181935","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":null,"pchomeMatch":null,"pchomePacks":null,"pchomePer":null,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":null,"pchomeUrl":null,"pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（遇反爬封鎖，沿用估算）","momo對照價未核實（遇反爬封鎖）","規格待確認","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）","熱門度不足（尚無評論數／評分資料，需任一平台評論 ≥300 且評分 ≥4.5）"],"popular":false,"popularityScore":null,"priceAnomalyNote":null,"refPer":16.63,"refPlatform":"momo","reversePct":-51.9,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／保固不明／賣家類型不明；momo 貨源不明／保固不明／賣家類型不明","specConfirmed":false,"specNote":"34g/包 × 20 包；對照：同品牌同規格","thresholdPct":15.0,"title":"華元 波的多洋芋片 黑胡椒牛排口味 34g 20包","verifyNote":null,"wowTotal":null},{"skuId":"sku-016-152f17c1","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":null,"appleOfficialUrl":null,"brand":"明治","category":"餅乾","cheaperPlatform":"coupang","coupangPacks":4,"coupangPer":21.0,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":84.0,"coupangUrl":"https://www.tw.coupang.com/products/294273295564810?itemId=286006540468229&vendorItemId=286005571600384","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":32.3,"expiryDate":null,"flavor":"餅乾 奶油","freshness":null,"grams":136,"history":[{"runDate":"2026-12-15","coupangPer":20.5,"momoPer":31.0,"pchomePer":59.0,"refPer":31.0,"discountPct":33.9,"verified":false},{"runDate":"2026-12-16","coupangPer":20.5,"momoPer":31.0,"pchomePer":59.0,"refPer":31.0,"discountPct":33.9,"verified":false},{"runDate":"2026-12-17","coupangPer":16.0,"momoPer":31.0,"pchomePer":59.0,"refPer":31.0,"discountPct":48.4,"verified":false},{"runDate":"2026-12-18","coupangPer":24.0,"momoPer":33.0,"pchomePer":59.0,"refPer":33.0,"discountPct":27.3,"verified":true},{"runDate":"2026-12-19","coupangPer":21.0,"momoPer":31.0,"pchomePer":59.0,"refPer":31.0,"discountPct":32.3,"verified":false}],"inStock":true,"lastVerified":"2026-12-19 22:02","momoInStock":null,"momoMatch":"同口味","momoPacks":5,"momoPer":31.0,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":155.0,"momoUrl":"https://www.momoshop.com.tw/product/15878641","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":true,"pchomeMatch":"同口味","pchomePacks":1,"pchomePer":59.0,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":59.0,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBACD6-A900BJ5SB","pchomeVerified":true,"pchomeVerifiedAt":"2026-12-19 22:02","pendingReasons":["酷澎價未核實（遇反爬封鎖，沿用估算）","momo對照價未核實（遇反爬封鎖）","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）","熱門度不足（尚無評論數／評分資料，需任一平台評論 ≥300 且評分 ≥4.5）"],"popular":false,"popularityScore":null,"priceAnomalyNote":null,"refPer":31.0,"refPlatform":"momo","reversePct":-47.6,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／保固不明／賣家類型不明；momo 貨源不明／保固不明／賣家類型不明","specConfirmed":true,"specNote":"136g/包 × 4 包；對照：同口味","thresholdPct":10.0,"title":"Kid-O 三明治餅乾 136g 4袋 奶油","verifyNote":null,"wowTotal":null},{"skuId":"sku-017-3c828e9d","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":null,"appleOfficialUrl":null,"brand":"明治","category":"餅乾","cheaperPlatform":"coupang","coupangPacks":6,"coupangPer":21.0,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":126.0,"coupangUrl":"https://www.tw.coupang.com/products/294273295564810?itemId=291073284849678&vendorItemId=291073284849673","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":32.3,"expiryDate":null,"flavor":"餅乾 草莓","freshness":null,"grams":136,"history":[{"runDate":"2026-12-15","coupangPer":21.0,"momoPer":31.0,"pchomePer":59.0,"refPer":31.0,"discountPct":32.3,"verified":false},{"runDate":"2026-12-16","coupangPer":21.0,"momoPer":31.0,"pchomePer":59.0,"refPer":31.0,"discountPct":32.3,"verified":false},{"runDate":"2026-12-17","coupangPer":21.6,"momoPer":31.0,"pchomePer":39.0,"refPer":31.0,"discountPct":30.3,"verified":false},{"runDate":"2026-12-18","coupangPer":21.0,"momoPer":31.0,"pchomePer":39.0,"refPer":31.0,"discountPct":32.3,"verified":false},{"runDate":"2026-12-19","coupangPer":21.0,"momoPer":31.0,"pchomePer":39.0,"refPer":31.0,"discountPct":32.3,"verified":false}],"inStock":true,"lastVerified":"2026-12-19 22:02","momoInStock":null,"momoMatch":"同口味","momoPacks":5,"momoPer":31.0,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":155.0,"momoUrl":"https://www.momoshop.com.tw/product/15878641","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":true,"pchomeMatch":"同口味","pchomePacks":1,"pchomePer":39.0,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":39.0,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBAEGZ-A900H98PV","pchomeVerified":true,"pchomeVerifiedAt":"2026-12-19 22:02","pendingReasons":["酷澎價未核實（遇反爬封鎖，沿用估算）","momo對照價未核實（遇反爬封鎖）","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）","熱門度不足（尚無評論數／評分資料，需任一平台評論 ≥300 且評分 ≥4.5）"],"popular":false,"popularityScore":null,"priceAnomalyNote":null,"refPer":31.0,"refPlatform":"momo","reversePct":-47.6,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／保固不明／賣家類型不明；momo 貨源不明／保固不明／賣家類型不明","specConfirmed":true,"specNote":"136g/包 × 6 包；對照：同口味","thresholdPct":10.0,"title":"Kid-O 三明治餅乾 136g 6袋 草莓","verifyNote":null,"wowTotal":null},{"skuId":"sku-018-4e553081","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":null,"appleOfficialUrl":null,"brand":"孔雀","category":"餅乾","cheaperPlatform":"coupang","coupangPacks":12,"coupangPer":16.58,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":199.0,"coupangUrl":"https://www.tw.coupang.com/products/276585340977155?itemId=319341878820870&vendorItemId=268996309909504","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":30.2,"expiryDate":null,"flavor":"餅乾","freshness":null,"grams":75,"history":[{"runDate":"2026-12-15","coupangPer":16.58,"momoPer":24.67,"pchomePer":23.75,"refPer":23.75,"discountPct":30.2,"verified":false},{"runDate":"2026-12-16","coupangPer":16.58,"momoPer":24.67,"pchomePer":23.75,"refPer":23.75,"discountPct":30.2,"verified":false},{"runDate":"2026-12-17","coupangPer":16.58,"momoPer":24.67,"pchomePer":23.75,"refPer":23.75,"discountPct":30.2,"verified":false},{"runDate":"2026-12-18","coupangPer":23.75,"momoPer":24.67,"pchomePer":23.75,"refPer":23.75,"discountPct":0.0,"verified":true},{"runDate":"2026-12-19","coupangPer":16.58,"momoPer":24.67,"pchomePer":23.75,"refPer":23.75,"discountPct":30.2,"verified":false}],"inStock":true,"lastVerified":null,"momoInStock":null,"momoMatch":"同品牌同規格","momoPacks":12,"momoPer":24.67,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":296.0,"momoUrl":"https://www.momoshop.com.tw/product/10258459","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":null,"pchomeMatch":"同品牌同規格","pchomePacks":12,"pchomePer":23.75,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":285.0,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBAC0H-A900HPEZ6","pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（彙整估算）","PChome對照價未核實（估算）","規格待確認","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）","熱門度不足（尚無評論數／評分資料，需任一平台評論 ≥300 且評分 ≥4.5）"],"popular":false,"popularityScore":null,"priceAnomalyNote":null,"refPer":23.75,"refPlatform":"pchome","reversePct":-43.2,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／保固不明／賣家類型不明；PChome 貨源不明／保固不明／賣家類型不明","specConfirmed":false,"specNote":"75g/包 × 12 包；對照：同品牌同規格","thresholdPct":10.0,"title":"乖乖 孔雀餅乾 75g 12包","verifyNote":null,"wowTotal":null},{"skuId":"sku-020-5718a48d","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":8900,"appleOfficialUrl":"https://www.apple.com/tw/shop/buy-watch/apple-watch-se","brand":"Apple","category":"Apple 生態","cheaperPlatform":"coupang","coupangPacks":1,"coupangPer":7489.0,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":7489.0,"coupangUrl":"https://www.tw.coupang.com/products/722704340467780?itemId=722705640636416&vendorItemId=722705636507713","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":15.9,"expiryDate":null,"flavor":"Apple Watch SE 3 GPS 44mm 午夜色 S/M","freshness":null,"grams":null,"history":[{"runDate":"2026-12-15","coupangPer":7910.0,"momoPer":8900.0,"pchomePer":8277.0,"refPer":8277.0,"discountPct":4.4,"verified":false},{"runDate":"2026-12-16","coupangPer":7910.0,"momoPer":8900.0,"pchomePer":8277.0,"refPer":8277.0,"discountPct":4.4,"verified":false},{"runDate":"2026-12-17","coupangPer":7389.0,"momoPer":8900.0,"pchomePer":8277.0,"refPer":8277.0,"discountPct":10.7,"verified":false},{"runDate":"2026-12-18","coupangPer":7489.0,"momoPer":8900.0,"pchomePer":8900.0,"refPer":8900.0,"discountPct":15.9,"verified":true},{"runDate":"2026-12-19","coupangPer":7489.0,"momoPer":8900.0,"pchomePer":null,"refPer":8900.0,"discountPct":15.9,"verified":true}],"inStock":true,"lastVerified":null,"momoInStock":null,"momoMatch":"同系列，顏色/錶帶待對齊","momoPacks":1,"momoPer":8900.0,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":8900.0,"momoUrl":"https://www.momoshop.com.tw/product/15727711","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":null,"pchomeMatch":null,"pchomePacks":null,"pchomePer":null,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":null,"pchomeUrl":null,"pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（遇反爬封鎖，沿用估算）","momo對照價未核實（遇反爬封鎖）","規格待確認","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）"],"popular":true,"popularityScore":null,"priceAnomalyNote":null,"refPer":8900.0,"refPlatform":"momo","reversePct":-18.8,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／12個月保固／平台自營；momo 貨源不明／原廠1年保固／賣家類型不明","specConfirmed":false,"specNote":"特價7489低官網15.9%但貨源/賣家未對齊，待核實","thresholdPct":10.0,"title":"Apple Watch SE3 44mm GPS 午夜色 S/M","verifyNote":null,"wowTotal":null},{"skuId":"sku-021-1eac4af5","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":null,"appleOfficialUrl":null,"brand":"Apple","category":"iPad","cheaperPlatform":"coupang","coupangPacks":1,"coupangPer":20125.0,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":20125.0,"coupangUrl":"https://www.tw.coupang.com/products/668684489998340?itemId=668684481511531&vendorItemId=760660291862547","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":15.8,"expiryDate":null,"flavor":"iPad Air M4 11吋 128GB Wi-Fi 紫色","freshness":null,"grams":null,"history":[{"runDate":"2026-12-15","coupangPer":20125.0,"momoPer":null,"pchomePer":23900.0,"refPer":23900.0,"discountPct":15.8,"verified":false},{"runDate":"2026-12-16","coupangPer":20125.0,"momoPer":null,"pchomePer":23900.0,"refPer":23900.0,"discountPct":15.8,"verified":false},{"runDate":"2026-12-17","coupangPer":20125.0,"momoPer":null,"pchomePer":null,"refPer":null,"discountPct":null,"verified":false},{"runDate":"2026-12-18","coupangPer":20125.0,"momoPer":null,"pchomePer":23900.0,"refPer":23900.0,"discountPct":15.8,"verified":false},{"runDate":"2026-12-19","coupangPer":20125.0,"momoPer":null,"pchomePer":23900.0,"refPer":23900.0,"discountPct":15.8,"verified":false}],"inStock":true,"lastVerified":null,"momoInStock":null,"momoMatch":null,"momoPacks":null,"momoPer":null,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":null,"momoUrl":null,"momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":null,"pchomeMatch":"同型號同規格（顏色未標示）","pchomePacks":1,"pchomePer":23900.0,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":23900.0,"pchomeUrl":"https://24h.pchome.com.tw/prod/DYAJF2-1900K7A2W","pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（彙整估算）","PChome對照價未核實（估算）","規格待確認","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）"],"popular":true,"popularityScore":null,"priceAnomalyNote":null,"refPer":23900.0,"refPlatform":"pchome","reversePct":-18.8,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／保固不明／賣家類型不明；PChome 貨源不明／保固不明／賣家類型不明","specConfirmed":false,"specNote":"iPad Air M4 11吋 128GB Wi-Fi 紫色；對照：同型號同規格（顏色未標示）","thresholdPct":10.0,"title":"Apple iPad Air M4 11吋 紫色 128GB Wi-Fi","verifyNote":null,"wowTotal":null},{"skuId":"sku-022-565bbe47","aggregatorTotal":null,"appleDealEligible":false,"appleDealPlatform":null,"appleOfficialPct":null,"appleOfficialTotal":null,"appleOfficialUrl":null,"brand":"Apple","category":"Apple 生態","cheaperPlatform":"coupang","coupangPacks":1,"coupangPer":23800.0,"coupangRating":null,"coupangReviewCount":null,"coupangSalesRank":null,"coupangTotal":23800.0,"coupangUrl":"https://www.tw.coupang.com/products/722704344563732?itemId=722705275699275&vendorItemId=722705275830330","coupangVerified":false,"coupangVerifiedAt":null,"dealEligible":false,"direction":"coupang-cheaper","discountPct":10.2,"expiryDate":null,"flavor":"Apple Watch Ultra 4 GPS+行動網路 49mm 鈦金屬・高山錶環 勃根地紅","freshness":null,"grams":null,"history":[{"runDate":"2026-12-15","coupangPer":25300.0,"momoPer":26505.0,"pchomePer":25947.0,"refPer":25947.0,"discountPct":2.5,"verified":false},{"runDate":"2026-12-16","coupangPer":25800.0,"momoPer":26505.0,"pchomePer":25947.0,"refPer":25947.0,"discountPct":0.6,"verified":false},{"runDate":"2026-12-17","coupangPer":23800.0,"momoPer":26505.0,"pchomePer":25947.0,"refPer":25947.0,"discountPct":8.3,"verified":false},{"runDate":"2026-12-18","coupangPer":23900.0,"momoPer":27900.0,"pchomePer":null,"refPer":27900.0,"discountPct":14.3,"verified":true},{"runDate":"2026-12-19","coupangPer":23800.0,"momoPer":26505.0,"pchomePer":null,"refPer":26505.0,"discountPct":10.2,"verified":false}],"inStock":true,"lastVerified":null,"momoInStock":null,"momoMatch":"同型號同規格（顏色未標示）","momoPacks":1,"momoPer":26505.0,"momoRating":null,"momoReviewCount":null,"momoSalesRank":null,"momoTotal":26505.0,"momoUrl":"https://www.momoshop.com.tw/product/15700671","momoVerified":false,"momoVerifiedAt":null,"packCheckNote":null,"packageDimensions":null,"pchomeInStock":null,"pchomeMatch":null,"pchomePacks":null,"pchomePer":null,"pchomeRating":null,"pchomeReviewCount":null,"pchomeSalesRank":null,"pchomeTotal":null,"pchomeUrl":null,"pchomeVerified":false,"pchomeVerifiedAt":null,"pendingReasons":["酷澎價未核實（彙整估算）","momo對照價未核實（估算）","規格待確認","貨源待確認（貨源（公司貨/平輸）、保固、賣家類型未核實）"],"popular":true,"popularityScore":null,"priceAnomalyNote":null,"refPer":26505.0,"refPlatform":"momo","reversePct":-11.4,"sourceAligned":false,"sourceNote":"酷澎 貨源不明／保固不明／賣家類型不明；momo 貨源不明／保固不明／賣家類型不明","specConfirmed":false,"specNote":"Apple Watch Ultra 4 GPS+行動網路 49mm 鈦金屬・高山錶環 勃根地紅；對照：同型號同規格（顏色未標示）","thresholdPct":10.0,"title":"Apple 2026 Apple Watch Ultra 4 黑色 49mm GPS + Cellular 鈦金屬錶殼 勃根地紅色高山錶環 L","verifyNote":null,"wowTotal":null}],"claw":[],"deals":[],"reverse":[]};
-var TABS = [{"key":"全部","cats":null,"count":22},{"key":"零食","cats":["洋芋片","餅乾"],"count":14},{"key":"電腦周邊","cats":["電腦周邊"],"count":0},{"key":"充電","cats":["充電配件"],"count":1},{"key":"筆電","cats":["筆電"],"count":0},{"key":"Apple","cats":["iPhone","iPad","Mac","Apple 生態"],"count":7}];
-var PLAT = {coupang:"酷澎", momo:"momo", pchome:"PChome"};
-var KNOWN = ["樂事","波的多","卡迪那","湖池屋","品客","卡樂比","Chip Star","華元","孔雀","乖乖","義美","可口","旺旺","77","奧利奧","麗滋","掬水軒","中祥","福義軒","喜年來","麗芝士","好麗友","樂天","明治","格力高","麥維他","茱蒂絲","老楊","盛香珍","萊佳","百樂順","Gery","Kid-O","皇冠","可樂果","滿天星","寶咔咔","聯華食品","雀巢","琣伯莉","Walkers","好時","Milka","農心","海太","三立","不二家","櫻桃爺爺","六月初一","龜田","三幸","岡田屋","KAKA","青澤","健司"];
+var BOARD = {"mode":"leaderboard","summary":{"run_date":"2026-12-19","run_timestamp":"2026-12-19 22:44","total_items":22,"hot_gap_count":17,"good_gap_count":2,"reverse_count":1,"live_market_count":16,"live_coupang_count":0,"blocked_count":38,"max_gap_pct":79.2,"top_item_label":"義美 小泡芙 香濃牛奶"},"tabs":[{"key":"全部","cats":null,"count":22},{"key":"零食","cats":["洋芋片","餅乾"],"count":14},{"key":"電腦周邊","cats":["電腦周邊"],"count":0},{"key":"充電","cats":["充電配件"],"count":1},{"key":"筆電","cats":["筆電"],"count":0},{"key":"Apple","cats":["iPhone","iPad","Mac","Apple 生態"],"count":7}],"items":[{"skuId":"sku-005-3b8b03a2","title":"義美 小泡芙 香濃牛奶 57g 12包","brand":"義美","flavor":"小泡芙 香濃牛奶","category":"餅乾","isSnack":true,"grams":57,"gPerNtd":6.33,"clawScore":64,"tier":"hot","gapPct":79.2,"savePer":34.33,"saveTotal":412.0,"coupangPer":9.0,"coupangTotal":108.0,"coupangPacks":12,"coupangUrl":"https://www.tw.coupang.com/products/280112700309507?itemId=222204503490560&vendorItemId=753454708195387","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":43.33,"marketUrl":"https://24h.pchome.com.tw/prod/DBACVN-A900K0MK1","marketTitle":"義美 小泡芙(藍莓/香焙咖啡)57g*12包/組","marketLive":true,"pchomePer":43.33,"pchomeTotal":520.0,"pchomePacks":12,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBACVN-A900K0MK1","pchomeLive":true,"pchomeOos":false,"momoPer":null,"momoTotal":null,"momoPacks":1,"momoUrl":null,"momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":22.25,"momoPer":null,"pchomePer":43.33,"refPer":43.33,"discountPct":48.6,"verified":false},{"runDate":"2026-12-16","coupangPer":22.25,"momoPer":null,"pchomePer":43.33,"refPer":43.33,"discountPct":48.6,"verified":false},{"runDate":"2026-12-17","coupangPer":21.0,"momoPer":null,"pchomePer":43.33,"refPer":43.33,"discountPct":51.5,"verified":false},{"runDate":"2026-12-18","coupangPer":30.0,"momoPer":null,"pchomePer":52.5,"refPer":52.5,"discountPct":42.9,"verified":true},{"runDate":"2026-12-19","coupangPer":9.0,"momoPer":null,"pchomePer":43.33,"refPer":43.33,"discountPct":79.2,"verified":false}]},{"skuId":"sku-016-152f17c1","title":"Kid-O 三明治餅乾 136g 4袋 奶油","brand":"明治","flavor":"餅乾 奶油","category":"餅乾","isSnack":true,"grams":136,"gPerNtd":6.48,"clawScore":70,"tier":"hot","gapPct":64.4,"savePer":38.0,"saveTotal":152.0,"coupangPer":21.0,"coupangTotal":84.0,"coupangPacks":4,"coupangUrl":"https://www.tw.coupang.com/products/294273295564810?itemId=286006540468229&vendorItemId=286005571600384","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":59.0,"marketUrl":"https://24h.pchome.com.tw/prod/DBACD6-A900BJ5SB","marketTitle":"KID-O 日清三明治餅乾-奶油口味 136g","marketLive":true,"pchomePer":59.0,"pchomeTotal":59.0,"pchomePacks":1,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBACD6-A900BJ5SB","pchomeLive":true,"pchomeOos":false,"momoPer":31.0,"momoTotal":155.0,"momoPacks":5,"momoUrl":"https://www.momoshop.com.tw/product/15878641","momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":20.5,"momoPer":31.0,"pchomePer":59.0,"refPer":31.0,"discountPct":33.9,"verified":false},{"runDate":"2026-12-16","coupangPer":20.5,"momoPer":31.0,"pchomePer":59.0,"refPer":31.0,"discountPct":33.9,"verified":false},{"runDate":"2026-12-17","coupangPer":16.0,"momoPer":31.0,"pchomePer":59.0,"refPer":31.0,"discountPct":48.4,"verified":false},{"runDate":"2026-12-18","coupangPer":24.0,"momoPer":33.0,"pchomePer":59.0,"refPer":33.0,"discountPct":27.3,"verified":true},{"runDate":"2026-12-19","coupangPer":21.0,"momoPer":31.0,"pchomePer":59.0,"refPer":59.0,"discountPct":64.4,"verified":false}]},{"skuId":"sku-014-3410ebd5","title":"ANKER 240W Type-C-Type-C 耐髒充電線 A8060 1.8m 墨黑色 1個","brand":"Anker","flavor":"240W Type-C 充電線 240W 1.8m 黑色","category":"充電配件","isSnack":false,"grams":null,"gPerNtd":null,"clawScore":null,"tier":"hot","gapPct":58.5,"savePer":245.0,"saveTotal":245.0,"coupangPer":174.0,"coupangTotal":174.0,"coupangPacks":1,"coupangUrl":"https://www.tw.coupang.com/products/699028597489730?itemId=699028597424198&vendorItemId=699028597506097","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":419.0,"marketUrl":"https://24h.pchome.com.tw/prod/DCACQS-A900HQJLM","marketTitle":"Anker 授權直營 A82E2 超軟充電線 Type-C 240W 1.8m(黑白/Type-C充電線/安卓/iPhone17/16/筆電/Switch)","marketLive":true,"pchomePer":419.0,"pchomeTotal":419.0,"pchomePacks":1,"pchomeUrl":"https://24h.pchome.com.tw/prod/DCACQS-A900HQJLM","pchomeLive":true,"pchomeOos":false,"momoPer":269.0,"momoTotal":269.0,"momoPacks":1,"momoUrl":"https://www.momoshop.com.tw/product/14571154","momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":174.0,"momoPer":1330.0,"pchomePer":null,"refPer":1330.0,"discountPct":86.9,"verified":false},{"runDate":"2026-12-16","coupangPer":174.0,"momoPer":1330.0,"pchomePer":null,"refPer":1330.0,"discountPct":86.9,"verified":false},{"runDate":"2026-12-17","coupangPer":269.0,"momoPer":269.0,"pchomePer":null,"refPer":269.0,"discountPct":0.0,"verified":true},{"runDate":"2026-12-18","coupangPer":269.0,"momoPer":269.0,"pchomePer":null,"refPer":269.0,"discountPct":0.0,"verified":true},{"runDate":"2026-12-19","coupangPer":174.0,"momoPer":269.0,"pchomePer":419.0,"refPer":419.0,"discountPct":58.5,"verified":false}]},{"skuId":"sku-006-104e2f8c","title":"義美 小泡芙 香焙咖啡 57g 4包","brand":"義美","flavor":"小泡芙 香焙咖啡","category":"餅乾","isSnack":true,"grams":57,"gPerNtd":2.56,"clawScore":44,"tier":"hot","gapPct":48.6,"savePer":21.08,"saveTotal":84.0,"coupangPer":22.25,"coupangTotal":89.0,"coupangPacks":4,"coupangUrl":"https://www.tw.coupang.com/products/659158646685705?itemId=681303229743113&vendorItemId=681303225532513","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":43.33,"marketUrl":"https://24h.pchome.com.tw/prod/DBACVN-A900K0MK1","marketTitle":"義美 小泡芙(藍莓/香焙咖啡)57g*12包/組","marketLive":true,"pchomePer":43.33,"pchomeTotal":520.0,"pchomePacks":12,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBACVN-A900K0MK1","pchomeLive":true,"pchomeOos":false,"momoPer":null,"momoTotal":null,"momoPacks":1,"momoUrl":null,"momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-17","coupangPer":22.25,"momoPer":null,"pchomePer":43.33,"refPer":43.33,"discountPct":48.6,"verified":false},{"runDate":"2026-12-18","coupangPer":22.25,"momoPer":null,"pchomePer":43.33,"refPer":43.33,"discountPct":48.6,"verified":false},{"runDate":"2026-12-19","coupangPer":22.25,"momoPer":null,"pchomePer":43.33,"refPer":43.33,"discountPct":48.6,"verified":false}]},{"skuId":"sku-017-3c828e9d","title":"Kid-O 三明治餅乾 136g 6袋 草莓","brand":"明治","flavor":"餅乾 草莓","category":"餅乾","isSnack":true,"grams":136,"gPerNtd":6.48,"clawScore":70,"tier":"hot","gapPct":46.2,"savePer":18.0,"saveTotal":108.0,"coupangPer":21.0,"coupangTotal":126.0,"coupangPacks":6,"coupangUrl":"https://www.tw.coupang.com/products/294273295564810?itemId=291073284849678&vendorItemId=291073284849673","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":39.0,"marketUrl":"https://24h.pchome.com.tw/prod/DBAEGZ-A900H98PV","marketTitle":"Kid-O 三明治餅乾-草莓(136g)","marketLive":true,"pchomePer":39.0,"pchomeTotal":39.0,"pchomePacks":1,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBAEGZ-A900H98PV","pchomeLive":true,"pchomeOos":false,"momoPer":31.0,"momoTotal":155.0,"momoPacks":5,"momoUrl":"https://www.momoshop.com.tw/product/15878641","momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":21.0,"momoPer":31.0,"pchomePer":59.0,"refPer":31.0,"discountPct":32.3,"verified":false},{"runDate":"2026-12-16","coupangPer":21.0,"momoPer":31.0,"pchomePer":59.0,"refPer":31.0,"discountPct":32.3,"verified":false},{"runDate":"2026-12-17","coupangPer":21.6,"momoPer":31.0,"pchomePer":39.0,"refPer":31.0,"discountPct":30.3,"verified":false},{"runDate":"2026-12-18","coupangPer":21.0,"momoPer":31.0,"pchomePer":39.0,"refPer":31.0,"discountPct":32.3,"verified":false},{"runDate":"2026-12-19","coupangPer":21.0,"momoPer":31.0,"pchomePer":39.0,"refPer":39.0,"discountPct":46.2,"verified":false}]},{"skuId":"sku-008-8db26251","title":"Lay's 樂事 波樂香烤肋排 洋芋片 34g 12包","brand":"樂事","flavor":"香烤肋排","category":"洋芋片","isSnack":true,"grams":34,"gPerNtd":2.79,"clawScore":62,"tier":"hot","gapPct":38.9,"savePer":7.75,"saveTotal":93.0,"coupangPer":12.17,"coupangTotal":146.0,"coupangPacks":12,"coupangUrl":"https://www.tw.coupang.com/products/164178610323458?itemId=263068739125262&vendorItemId=263068739125257","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":19.92,"marketUrl":"https://24h.pchome.com.tw/prod/DBAC02-A900HERMG","marketTitle":"Lay's 樂事 樂事&波樂&大波浪洋芋片系列12包/箱裝(原味/海苔/香濃起司/青檸/厚牛/肋排/雞腿/東京照燒/椒香嫩雞)","marketLive":true,"pchomePer":19.92,"pchomeTotal":239.0,"pchomePacks":12,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBAC02-A900HERMG","pchomeLive":true,"pchomeOos":false,"momoPer":19.92,"momoTotal":239.0,"momoPacks":12,"momoUrl":"https://www.momoshop.com.tw/product/7411238","momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-16","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-17","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-18","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-19","coupangPer":12.17,"momoPer":19.92,"pchomePer":19.92,"refPer":19.92,"discountPct":38.9,"verified":false}]},{"skuId":"sku-009-1acdcc50","title":"Lay's 樂事 洋芋片 香酥雞腿口味 34g 12包","brand":"樂事","flavor":"香酥雞腿","category":"洋芋片","isSnack":true,"grams":34,"gPerNtd":2.79,"clawScore":62,"tier":"hot","gapPct":38.9,"savePer":7.75,"saveTotal":93.0,"coupangPer":12.17,"coupangTotal":146.0,"coupangPacks":12,"coupangUrl":"https://www.tw.coupang.com/products/163902474108936?itemId=182290869092361&vendorItemId=258829803536391","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":19.92,"marketUrl":"https://24h.pchome.com.tw/prod/DBAC02-A900HERMG","marketTitle":"Lay's 樂事 樂事&波樂&大波浪洋芋片系列12包/箱裝(原味/海苔/香濃起司/青檸/厚牛/肋排/雞腿/東京照燒/椒香嫩雞)","marketLive":true,"pchomePer":19.92,"pchomeTotal":239.0,"pchomePacks":12,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBAC02-A900HERMG","pchomeLive":true,"pchomeOos":false,"momoPer":19.92,"momoTotal":239.0,"momoPacks":12,"momoUrl":"https://www.momoshop.com.tw/product/7411238","momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-16","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-17","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-18","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-19","coupangPer":12.17,"momoPer":19.92,"pchomePer":19.92,"refPer":19.92,"discountPct":38.9,"verified":false}]},{"skuId":"sku-010-bf32b747","title":"Lay's 樂事 洋芋片 瑞士香濃起司 34g 12包","brand":"樂事","flavor":"瑞士香濃起司","category":"洋芋片","isSnack":true,"grams":34,"gPerNtd":2.79,"clawScore":62,"tier":"hot","gapPct":38.9,"savePer":7.75,"saveTotal":93.0,"coupangPer":12.17,"coupangTotal":146.0,"coupangPacks":12,"coupangUrl":"https://www.tw.coupang.com/products/276150433579009?itemId=283757714046982&vendorItemId=283755688181765","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"momo","marketSourceLabel":"momo","marketPer":19.92,"marketUrl":"https://www.momoshop.com.tw/product/7411238","marketTitle":null,"marketLive":false,"pchomePer":null,"pchomeTotal":null,"pchomePacks":1,"pchomeUrl":null,"pchomeLive":false,"pchomeOos":false,"momoPer":19.92,"momoTotal":239.0,"momoPacks":12,"momoUrl":"https://www.momoshop.com.tw/product/7411238","momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-16","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-17","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-18","coupangPer":17.42,"momoPer":null,"pchomePer":null,"refPer":null,"discountPct":null,"verified":true},{"runDate":"2026-12-19","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false}]},{"skuId":"sku-011-11891167","title":"Lay's 樂事 洋芋片 美國經典原味 34g 12包","brand":"樂事","flavor":"美國經典原味","category":"洋芋片","isSnack":true,"grams":34,"gPerNtd":2.79,"clawScore":62,"tier":"hot","gapPct":38.9,"savePer":7.75,"saveTotal":93.0,"coupangPer":12.17,"coupangTotal":146.0,"coupangPacks":12,"coupangUrl":"https://www.tw.coupang.com/products/151139534192641?itemId=256307080708123&vendorItemId=256307948912659","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"momo","marketSourceLabel":"momo","marketPer":19.92,"marketUrl":"https://www.momoshop.com.tw/product/4910034","marketTitle":null,"marketLive":false,"pchomePer":null,"pchomeTotal":null,"pchomePacks":1,"pchomeUrl":null,"pchomeLive":false,"pchomeOos":false,"momoPer":19.92,"momoTotal":239.0,"momoPacks":12,"momoUrl":"https://www.momoshop.com.tw/product/4910034","momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-16","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false},{"runDate":"2026-12-17","coupangPer":17.42,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":12.6,"verified":true},{"runDate":"2026-12-18","coupangPer":17.42,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":12.6,"verified":true},{"runDate":"2026-12-19","coupangPer":12.17,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":38.9,"verified":false}]},{"skuId":"sku-013-a7e31cfc","title":"Lay's 樂事 洋芋片 神戶牛排口味 34g 12包","brand":"樂事","flavor":"神戶牛排","category":"洋芋片","isSnack":true,"grams":34,"gPerNtd":2.72,"clawScore":61,"tier":"hot","gapPct":37.2,"savePer":7.42,"saveTotal":89.0,"coupangPer":12.5,"coupangTotal":150.0,"coupangPacks":12,"coupangUrl":"https://www.tw.coupang.com/products/258831653240844?itemId=283756749373449&vendorItemId=283757714046991","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"momo","marketSourceLabel":"momo","marketPer":19.92,"marketUrl":"https://www.momoshop.com.tw/product/7411238","marketTitle":null,"marketLive":false,"pchomePer":null,"pchomeTotal":null,"pchomePacks":1,"pchomeUrl":null,"pchomeLive":false,"pchomeOos":false,"momoPer":19.92,"momoTotal":239.0,"momoPacks":12,"momoUrl":"https://www.momoshop.com.tw/product/7411238","momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":12.5,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":37.2,"verified":false},{"runDate":"2026-12-16","coupangPer":12.5,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":37.2,"verified":false},{"runDate":"2026-12-17","coupangPer":12.5,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":37.2,"verified":false},{"runDate":"2026-12-18","coupangPer":12.5,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":37.2,"verified":false},{"runDate":"2026-12-19","coupangPer":12.5,"momoPer":19.92,"pchomePer":null,"refPer":19.92,"discountPct":37.2,"verified":false}]},{"skuId":"sku-007-ce92d862","title":"可樂果 mini蒜小辣 50g 20包","brand":"可樂果","flavor":"mini蒜小辣","category":"餅乾","isSnack":true,"grams":50,"gPerNtd":3.56,"clawScore":73,"tier":"hot","gapPct":35.5,"savePer":7.73,"saveTotal":155.0,"coupangPer":14.05,"coupangTotal":281.0,"coupangPacks":20,"coupangUrl":"https://www.tw.coupang.com/products/658521792036878?itemId=658521833914429&vendorItemId=658521833914415","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":21.78,"marketUrl":"https://24h.pchome.com.tw/prod/DBARHH-A900HO0DH","marketTitle":"【可樂果+卡迪那】可樂果MiNi濃蒜口味+卡迪那小德薯濃厚茄汁口味 MiNi經典美味雙享組774g 共18包","marketLive":true,"pchomePer":21.78,"pchomeTotal":392.0,"pchomePacks":18,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBARHH-A900HO0DH","pchomeLive":true,"pchomeOos":false,"momoPer":null,"momoTotal":null,"momoPacks":1,"momoUrl":null,"momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":14.05,"momoPer":null,"pchomePer":25.0,"refPer":25.0,"discountPct":43.8,"verified":false},{"runDate":"2026-12-16","coupangPer":14.05,"momoPer":null,"pchomePer":25.0,"refPer":25.0,"discountPct":43.8,"verified":false},{"runDate":"2026-12-17","coupangPer":14.05,"momoPer":null,"pchomePer":25.0,"refPer":25.0,"discountPct":43.8,"verified":false},{"runDate":"2026-12-18","coupangPer":19.05,"momoPer":25.0,"pchomePer":25.0,"refPer":25.0,"discountPct":23.8,"verified":true},{"runDate":"2026-12-19","coupangPer":14.05,"momoPer":null,"pchomePer":21.78,"refPer":21.78,"discountPct":35.5,"verified":false}]},{"skuId":"sku-015-7596f8be","title":"華元 波的多洋芋片 黑胡椒牛排口味 34g 20包","brand":"波的多","flavor":"黑胡椒牛排","category":"洋芋片","isSnack":true,"grams":34,"gPerNtd":3.11,"clawScore":64,"tier":"hot","gapPct":34.2,"savePer":5.68,"saveTotal":114.0,"coupangPer":10.95,"coupangTotal":219.0,"coupangPacks":20,"coupangUrl":"https://www.tw.coupang.com/products/283840832569356?itemId=271041293139985&vendorItemId=271042345943045","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"momo","marketSourceLabel":"momo","marketPer":16.63,"marketUrl":"https://www.momoshop.com.tw/product/14181935","marketTitle":null,"marketLive":false,"pchomePer":null,"pchomeTotal":null,"pchomePacks":1,"pchomeUrl":null,"pchomeLive":false,"pchomeOos":false,"momoPer":16.63,"momoTotal":499.0,"momoPacks":30,"momoUrl":"https://www.momoshop.com.tw/product/14181935","momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":12.1,"momoPer":16.63,"pchomePer":null,"refPer":16.63,"discountPct":27.2,"verified":false},{"runDate":"2026-12-16","coupangPer":12.1,"momoPer":16.63,"pchomePer":null,"refPer":16.63,"discountPct":27.2,"verified":false},{"runDate":"2026-12-17","coupangPer":12.1,"momoPer":16.63,"pchomePer":null,"refPer":16.63,"discountPct":27.2,"verified":false},{"runDate":"2026-12-18","coupangPer":18.0,"momoPer":null,"pchomePer":null,"refPer":null,"discountPct":null,"verified":true},{"runDate":"2026-12-19","coupangPer":10.95,"momoPer":16.63,"pchomePer":null,"refPer":16.63,"discountPct":34.2,"verified":false}]},{"skuId":"sku-018-4e553081","title":"乖乖 孔雀餅乾 75g 12包","brand":"孔雀","flavor":"餅乾","category":"餅乾","isSnack":true,"grams":75,"gPerNtd":4.52,"clawScore":60,"tier":"hot","gapPct":30.2,"savePer":7.17,"saveTotal":86.0,"coupangPer":16.58,"coupangTotal":199.0,"coupangPacks":12,"coupangUrl":"https://www.tw.coupang.com/products/276585340977155?itemId=319341878820870&vendorItemId=268996309909504","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":23.75,"marketUrl":"https://24h.pchome.com.tw/prod/DBAC0H-A900HPEZ6","marketTitle":"小孔雀餅乾-原味75g(12包/箱)","marketLive":true,"pchomePer":23.75,"pchomeTotal":285.0,"pchomePacks":12,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBAC0H-A900HPEZ6","pchomeLive":true,"pchomeOos":false,"momoPer":24.67,"momoTotal":296.0,"momoPacks":12,"momoUrl":"https://www.momoshop.com.tw/product/10258459","momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":16.58,"momoPer":24.67,"pchomePer":23.75,"refPer":23.75,"discountPct":30.2,"verified":false},{"runDate":"2026-12-16","coupangPer":16.58,"momoPer":24.67,"pchomePer":23.75,"refPer":23.75,"discountPct":30.2,"verified":false},{"runDate":"2026-12-17","coupangPer":16.58,"momoPer":24.67,"pchomePer":23.75,"refPer":23.75,"discountPct":30.2,"verified":false},{"runDate":"2026-12-18","coupangPer":23.75,"momoPer":24.67,"pchomePer":23.75,"refPer":23.75,"discountPct":0.0,"verified":true},{"runDate":"2026-12-19","coupangPer":16.58,"momoPer":24.67,"pchomePer":23.75,"refPer":23.75,"discountPct":30.2,"verified":false}]},{"skuId":"sku-022-565bbe47","title":"Apple 2026 Apple Watch Ultra 4 黑色 49mm GPS + Cellular 鈦金屬錶殼 勃根地紅色高山錶環 L","brand":"Apple","flavor":"Apple Watch Ultra 4 GPS+行動網路 49mm 鈦金屬・高山錶環 勃根地紅","category":"Apple 生態","isSnack":false,"grams":null,"gPerNtd":null,"clawScore":null,"tier":"hot","gapPct":23.0,"savePer":7100.0,"saveTotal":7100.0,"coupangPer":23800.0,"coupangTotal":23800.0,"coupangPacks":1,"coupangUrl":"https://www.tw.coupang.com/products/722704344563732?itemId=722705275699275&vendorItemId=722705275830330","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":30900.0,"marketUrl":"https://24h.pchome.com.tw/prod/DYAJC6-A900KMTC0","marketTitle":"Apple 蘋果 Watch Ultra 4 GPS + LTE 49mm 原色鈦金屬錶殼搭配原色鈦金屬米蘭式錶環","marketLive":true,"pchomePer":30900.0,"pchomeTotal":30900.0,"pchomePacks":1,"pchomeUrl":"https://24h.pchome.com.tw/prod/DYAJC6-A900KMTC0","pchomeLive":true,"pchomeOos":false,"momoPer":26505.0,"momoTotal":26505.0,"momoPacks":1,"momoUrl":"https://www.momoshop.com.tw/product/15700671","momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":25300.0,"momoPer":26505.0,"pchomePer":25947.0,"refPer":25947.0,"discountPct":2.5,"verified":false},{"runDate":"2026-12-16","coupangPer":25800.0,"momoPer":26505.0,"pchomePer":25947.0,"refPer":25947.0,"discountPct":0.6,"verified":false},{"runDate":"2026-12-17","coupangPer":23800.0,"momoPer":26505.0,"pchomePer":25947.0,"refPer":25947.0,"discountPct":8.3,"verified":false},{"runDate":"2026-12-18","coupangPer":23900.0,"momoPer":27900.0,"pchomePer":null,"refPer":27900.0,"discountPct":14.3,"verified":true},{"runDate":"2026-12-19","coupangPer":23800.0,"momoPer":26505.0,"pchomePer":30900.0,"refPer":30900.0,"discountPct":23.0,"verified":false}]},{"skuId":"sku-001-34ac1469","title":"Apple 2025 MagSafe 充電器 2m 台灣公司貨 白色","brand":"Apple","flavor":"MagSafe 充電器 原廠・2 公尺 白色","category":"Apple 生態","isSnack":false,"grams":null,"gPerNtd":null,"clawScore":null,"tier":"hot","gapPct":22.7,"savePer":407.0,"saveTotal":407.0,"coupangPer":1383.0,"coupangTotal":1383.0,"coupangPacks":1,"coupangUrl":"https://www.tw.coupang.com/products/499795261046792?itemId=600586059743238&vendorItemId=600586059677696","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":1790.0,"marketUrl":"https://24h.pchome.com.tw/prod/DYAJD2-A900J8EMG","marketTitle":"MagSafe 充電器 (2 公尺)","marketLive":true,"pchomePer":1790.0,"pchomeTotal":1790.0,"pchomePacks":1,"pchomeUrl":"https://24h.pchome.com.tw/prod/DYAJD2-A900J8EMG","pchomeLive":true,"pchomeOos":false,"momoPer":1750.0,"momoTotal":1750.0,"momoPacks":1,"momoUrl":"https://www.momoshop.com.tw/product/13933010","momoLive":false,"applePer":1790.0,"appleUrl":"https://www.apple.com/tw/shop/product/mgdm4ta/a/magsafe-%E5%85%85%E9%9B%BB%E5%99%A8-2-%E5%85%AC%E5%B0%BA","appleLive":true,"appleGapPct":22.7,"history":[{"runDate":"2026-12-15","coupangPer":1411.0,"momoPer":1511.0,"pchomePer":1790.0,"refPer":1511.0,"discountPct":6.6,"verified":false},{"runDate":"2026-12-16","coupangPer":1411.0,"momoPer":1511.0,"pchomePer":1790.0,"refPer":1511.0,"discountPct":6.6,"verified":false},{"runDate":"2026-12-17","coupangPer":1411.0,"momoPer":1511.0,"pchomePer":1790.0,"refPer":1511.0,"discountPct":6.6,"verified":false},{"runDate":"2026-12-18","coupangPer":1383.0,"momoPer":1740.0,"pchomePer":1790.0,"refPer":1740.0,"discountPct":20.5,"verified":true},{"runDate":"2026-12-19","coupangPer":1383.0,"momoPer":1750.0,"pchomePer":1790.0,"refPer":1750.0,"discountPct":21.0,"verified":true}]},{"skuId":"sku-004-34f3c5d1","title":"glico PRETZ 百力滋 沙拉脆棒 8包117.6g×2袋","brand":"glico","flavor":"PRETZ沙拉","category":"餅乾","isSnack":true,"grams":14.7,"gPerNtd":1.28,"clawScore":25,"tier":"hot","gapPct":22.7,"savePer":3.38,"saveTotal":54.0,"coupangPer":11.5,"coupangTotal":184.0,"coupangPacks":16,"coupangUrl":"https://www.tw.coupang.com/products/296837391007747?itemId=296838548668419&vendorItemId=296838548668416","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":14.88,"marketUrl":"https://24h.pchome.com.tw/prod/DBAEF0-A900I3E3M","marketTitle":"Glico 格力高 PRETZ百力滋 餅乾棒-8袋入(番茄野菜/野菜沙拉)","marketLive":true,"pchomePer":14.88,"pchomeTotal":119.0,"pchomePacks":8,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBAEF0-A900I3E3M","pchomeLive":true,"pchomeOos":false,"momoPer":null,"momoTotal":null,"momoPacks":1,"momoUrl":null,"momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-19","coupangPer":11.5,"momoPer":null,"pchomePer":null,"refPer":null,"discountPct":null,"verified":true}]},{"skuId":"sku-019-5de5c21e","title":"Apple MacBook Pro 14吋 M5 晶片 太空黑色 M5 Pro 15核心CPU 16核心GPU 24GB 1TB 中文(注音)","brand":"Apple","flavor":"MacBook Pro 14吋 M5 Pro 24GB 記憶體・1TB SSD 太空黑","category":"Mac","isSnack":false,"grams":null,"gPerNtd":null,"clawScore":null,"tier":"hot","gapPct":20.6,"savePer":20200.0,"saveTotal":20200.0,"coupangPer":77700.0,"coupangTotal":77700.0,"coupangPacks":1,"coupangUrl":"https://www.tw.coupang.com/products/626251391615085?itemId=674052620304409&vendorItemId=674052620271627","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":97900.0,"marketUrl":"https://24h.pchome.com.tw/prod/DYAJFE-A900KMY6I","marketTitle":"MacBook Pro 14 M5 Pro 晶片 PROLED XDR display 15核心 CPU、16核心 GPU、24GB 統一記憶體、1TB SSD","marketLive":false,"pchomePer":97900.0,"pchomeTotal":97900.0,"pchomePacks":1,"pchomeUrl":"https://24h.pchome.com.tw/prod/DYAJFE-A900KMY6I","pchomeLive":false,"pchomeOos":true,"momoPer":null,"momoTotal":null,"momoPacks":1,"momoUrl":null,"momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":79700.0,"momoPer":null,"pchomePer":90900.0,"refPer":90900.0,"discountPct":12.3,"verified":false},{"runDate":"2026-12-16","coupangPer":79700.0,"momoPer":null,"pchomePer":97900.0,"refPer":97900.0,"discountPct":18.6,"verified":false},{"runDate":"2026-12-17","coupangPer":81911.0,"momoPer":null,"pchomePer":97900.0,"refPer":97900.0,"discountPct":16.3,"verified":true},{"runDate":"2026-12-18","coupangPer":80999.0,"momoPer":84900.0,"pchomePer":97900.0,"refPer":84900.0,"discountPct":4.6,"verified":true},{"runDate":"2026-12-19","coupangPer":77700.0,"momoPer":null,"pchomePer":97900.0,"refPer":97900.0,"discountPct":20.6,"verified":false}]},{"skuId":"sku-020-5718a48d","title":"Apple Watch SE3 44mm GPS 午夜色 S/M","brand":"Apple","flavor":"Apple Watch SE 3 GPS 44mm 午夜色 S/M","category":"Apple 生態","isSnack":false,"grams":null,"gPerNtd":null,"clawScore":null,"tier":"good","gapPct":15.9,"savePer":1411.0,"saveTotal":1411.0,"coupangPer":7489.0,"coupangTotal":7489.0,"coupangPacks":1,"coupangUrl":"https://www.tw.coupang.com/products/722704340467780?itemId=722705640636416&vendorItemId=722705636507713","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"momo","marketSourceLabel":"momo","marketPer":8900.0,"marketUrl":"https://www.momoshop.com.tw/product/15727711","marketTitle":null,"marketLive":false,"pchomePer":null,"pchomeTotal":null,"pchomePacks":1,"pchomeUrl":null,"pchomeLive":false,"pchomeOos":false,"momoPer":8900.0,"momoTotal":8900.0,"momoPacks":1,"momoUrl":"https://www.momoshop.com.tw/product/15727711","momoLive":false,"applePer":8900.0,"appleUrl":"https://www.apple.com/tw/shop/buy-watch/apple-watch-se","appleLive":false,"appleGapPct":15.9,"history":[{"runDate":"2026-12-15","coupangPer":7910.0,"momoPer":8900.0,"pchomePer":8277.0,"refPer":8277.0,"discountPct":4.4,"verified":false},{"runDate":"2026-12-16","coupangPer":7910.0,"momoPer":8900.0,"pchomePer":8277.0,"refPer":8277.0,"discountPct":4.4,"verified":false},{"runDate":"2026-12-17","coupangPer":7389.0,"momoPer":8900.0,"pchomePer":8277.0,"refPer":8277.0,"discountPct":10.7,"verified":false},{"runDate":"2026-12-18","coupangPer":7489.0,"momoPer":8900.0,"pchomePer":8900.0,"refPer":8900.0,"discountPct":15.9,"verified":true},{"runDate":"2026-12-19","coupangPer":7489.0,"momoPer":8900.0,"pchomePer":null,"refPer":8900.0,"discountPct":15.9,"verified":true}]},{"skuId":"sku-021-1eac4af5","title":"Apple iPad Air M4 11吋 紫色 128GB Wi-Fi","brand":"Apple","flavor":"iPad Air M4 11吋 128GB Wi-Fi 紫色","category":"iPad","isSnack":false,"grams":null,"gPerNtd":null,"clawScore":null,"tier":"good","gapPct":15.8,"savePer":3775.0,"saveTotal":3775.0,"coupangPer":20125.0,"coupangTotal":20125.0,"coupangPacks":1,"coupangUrl":"https://www.tw.coupang.com/products/668684489998340?itemId=668684481511531&vendorItemId=760660291862547","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":23900.0,"marketUrl":"https://24h.pchome.com.tw/prod/DYAJF2-1900K7A2W","marketTitle":"Apple 蘋果 iPad Air 11吋 M4 128G WiFi","marketLive":true,"pchomePer":23900.0,"pchomeTotal":23900.0,"pchomePacks":1,"pchomeUrl":"https://24h.pchome.com.tw/prod/DYAJF2-1900K7A2W","pchomeLive":true,"pchomeOos":false,"momoPer":null,"momoTotal":null,"momoPacks":1,"momoUrl":null,"momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":20125.0,"momoPer":null,"pchomePer":23900.0,"refPer":23900.0,"discountPct":15.8,"verified":false},{"runDate":"2026-12-16","coupangPer":20125.0,"momoPer":null,"pchomePer":23900.0,"refPer":23900.0,"discountPct":15.8,"verified":false},{"runDate":"2026-12-17","coupangPer":20125.0,"momoPer":null,"pchomePer":null,"refPer":null,"discountPct":null,"verified":false},{"runDate":"2026-12-18","coupangPer":20125.0,"momoPer":null,"pchomePer":23900.0,"refPer":23900.0,"discountPct":15.8,"verified":false},{"runDate":"2026-12-19","coupangPer":20125.0,"momoPer":null,"pchomePer":23900.0,"refPer":23900.0,"discountPct":15.8,"verified":false}]},{"skuId":"sku-002-d8be0e13","title":"Apple 2025 AirPods Pro 3 白色","brand":"Apple","flavor":"AirPods Pro 3 標準版 白色","category":"Apple 生態","isSnack":false,"grams":null,"gPerNtd":null,"clawScore":null,"tier":"close","gapPct":5.3,"savePer":349.0,"saveTotal":349.0,"coupangPer":6250.0,"coupangTotal":6250.0,"coupangPacks":1,"coupangUrl":"https://www.tw.coupang.com/products/595388956377089?itemId=595388956327937&vendorItemId=595388956377088","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":6599.0,"marketUrl":"https://24h.pchome.com.tw/prod/DYAJCH-1900JLHPE","marketTitle":"Apple 蘋果 AirPods Pro 3","marketLive":true,"pchomePer":6599.0,"pchomeTotal":6599.0,"pchomePacks":1,"pchomeUrl":"https://24h.pchome.com.tw/prod/DYAJCH-1900JLHPE","pchomeLive":true,"pchomeOos":false,"momoPer":7490.0,"momoTotal":7490.0,"momoPacks":1,"momoUrl":"https://www.momoshop.com.tw/product/14773132","momoLive":false,"applePer":7490.0,"appleUrl":"https://www.apple.com/tw/shop/buy-airpods/airpods-pro-3","appleLive":true,"appleGapPct":16.6,"history":[{"runDate":"2026-12-17","coupangPer":6180.0,"momoPer":6811.0,"pchomePer":5609.0,"refPer":5609.0,"discountPct":-10.2,"verified":false},{"runDate":"2026-12-18","coupangPer":6180.0,"momoPer":6811.0,"pchomePer":5609.0,"refPer":5609.0,"discountPct":-10.2,"verified":false},{"runDate":"2026-12-19","coupangPer":6250.0,"momoPer":7490.0,"pchomePer":7490.0,"refPer":7490.0,"discountPct":16.6,"verified":true}]},{"skuId":"sku-003-9f80b488","title":"Apple 台灣公司貨 2025 MagSafe 充電器 1m 白色","brand":"Apple","flavor":"MagSafe 充電器 原廠・1 公尺 白色","category":"Apple 生態","isSnack":false,"grams":null,"gPerNtd":null,"clawScore":null,"tier":"close","gapPct":1.1,"savePer":11.0,"saveTotal":11.0,"coupangPer":988.0,"coupangTotal":988.0,"coupangPacks":1,"coupangUrl":"https://www.tw.coupang.com/products/499795261095949?itemId=600586059694080&vendorItemId=600586055483396","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":999.0,"marketUrl":"https://24h.pchome.com.tw/prod/DYAJD2-1900JI7G4","marketTitle":"Apple 蘋果 MagSafe 充電器 (1 公尺)","marketLive":true,"pchomePer":999.0,"pchomeTotal":999.0,"pchomePacks":1,"pchomeUrl":"https://24h.pchome.com.tw/prod/DYAJD2-1900JI7G4","pchomeLive":true,"pchomeOos":false,"momoPer":1290.0,"momoTotal":1290.0,"momoPacks":1,"momoUrl":"https://www.momoshop.com.tw/product/14994055","momoLive":false,"applePer":1290.0,"appleUrl":"https://www.apple.com/tw/shop/product/mgd74ta/a/magsafe-%E5%85%85%E9%9B%BB%E5%99%A8-1-%E5%85%AC%E5%B0%BA","appleLive":true,"appleGapPct":23.4,"history":[{"runDate":"2026-12-15","coupangPer":899.0,"momoPer":1111.0,"pchomePer":999.0,"refPer":999.0,"discountPct":10.0,"verified":false},{"runDate":"2026-12-16","coupangPer":899.0,"momoPer":1111.0,"pchomePer":999.0,"refPer":999.0,"discountPct":10.0,"verified":false},{"runDate":"2026-12-17","coupangPer":988.0,"momoPer":1290.0,"pchomePer":999.0,"refPer":999.0,"discountPct":1.1,"verified":true},{"runDate":"2026-12-18","coupangPer":988.0,"momoPer":1290.0,"pchomePer":999.0,"refPer":999.0,"discountPct":1.1,"verified":true},{"runDate":"2026-12-19","coupangPer":988.0,"momoPer":1290.0,"pchomePer":999.0,"refPer":999.0,"discountPct":1.1,"verified":true}]},{"skuId":"sku-012-59772b09","title":"可口 小瓜呆脆笛酥 草莓口味 54g 5盒","brand":"可口","flavor":"小瓜呆脆笛酥 草莓","category":"餅乾","isSnack":true,"grams":54,"gPerNtd":2.57,"clawScore":44,"tier":"reverse","gapPct":-61.5,"savePer":-8.0,"saveTotal":-40.0,"coupangPer":21.0,"coupangTotal":105.0,"coupangPacks":5,"coupangUrl":"https://www.tw.coupang.com/products/253019367112705?itemId=527335329546249&vendorItemId=527335329611783","coupangLive":false,"coupangBlocked":true,"coupangOos":false,"marketSource":"pchome","marketSourceLabel":"PChome 24h","marketPer":13.0,"marketUrl":"https://24h.pchome.com.tw/prod/DBAEFD-A900IIMLL","marketTitle":"可口奶滋 小瓜呆脆笛酥 3入/盒 54g(巧克力/草莓)","marketLive":true,"pchomePer":13.0,"pchomeTotal":39.0,"pchomePacks":3,"pchomeUrl":"https://24h.pchome.com.tw/prod/DBAEFD-A900IIMLL","pchomeLive":true,"pchomeOos":false,"momoPer":36.0,"momoTotal":108.0,"momoPacks":3,"momoUrl":"https://www.momoshop.com.tw/product/13884112","momoLive":false,"applePer":null,"appleUrl":null,"appleLive":false,"appleGapPct":null,"history":[{"runDate":"2026-12-15","coupangPer":19.75,"momoPer":36.0,"pchomePer":13.0,"refPer":13.0,"discountPct":-51.9,"verified":false},{"runDate":"2026-12-16","coupangPer":19.75,"momoPer":36.0,"pchomePer":13.0,"refPer":13.0,"discountPct":-51.9,"verified":false},{"runDate":"2026-12-17","coupangPer":21.0,"momoPer":36.0,"pchomePer":13.0,"refPer":13.0,"discountPct":-61.5,"verified":false},{"runDate":"2026-12-18","coupangPer":21.0,"momoPer":36.0,"pchomePer":13.0,"refPer":13.0,"discountPct":-61.5,"verified":false},{"runDate":"2026-12-19","coupangPer":21.0,"momoPer":36.0,"pchomePer":13.0,"refPer":13.0,"discountPct":-61.5,"verified":false}]}]};
 var currentTab = "全部";
+var currentSort = "gap";
+var searchQuery = "";
 
-function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(ch){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch];});}
+function esc(s){
+  return String(s==null?"":s).replace(/[&<>"']/g,function(ch){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch];
+  });
+}
 function money(v){
   if(v==null) return "—";
-  var s = (v%1===0)? v.toFixed(0) : v.toFixed(2).replace(/0$/,"");
+  var s = (v%1===0) ? v.toFixed(0) : v.toFixed(2).replace(/0$/,"");
   var parts = s.split(".");
   parts[0] = Number(parts[0]).toLocaleString("en-US");
   return "NT$" + parts.join(".");
 }
-function pct(v){return Math.abs(v).toFixed(1).replace(/\.0$/,"") + "%";}
-function isSnack(c){return c.category==="洋芋片"||c.category==="餅乾";}
-function catLabel(c){return c.category==="餅乾" ? "餅乾・零食" : c.category;}
-function subtypeOf(c){
-  if(c.category!=="餅乾") return null;
-  var t = c.brand+" "+c.flavor+" "+c.title;
-  if(/可樂果|滿天星|寶咔咔|波塔庫米|聯華食品/.test(t)||c.brand==="卡迪那") return "聯華零食";
-  if(/消化餅/.test(t)) return "消化餅";
-  if(/威化|哈斯餅/.test(t)) return "威化餅";
-  if(/蝦餅/.test(t)) return "蝦餅";
-  if(/米餅|米果|仙貝|雪餅|米米脆|米小餅|柿種/.test(t)) return "米餅/米果";
-  if(/蛋捲/.test(t)) return "蛋捲";
-  if(/蘇打餅/.test(t)) return "蘇打餅";
-  if(/夾心/.test(t)) return "夾心餅乾";
-  if(/燕麥/.test(t)) return "燕麥餅";
-  if(/蔬菜|蔬果/.test(t)) return "蔬菜餅";
-  if(/起司|芝士|帕瑪森|帕馬森/.test(t)) return "起司餅";
-  if(/手工/.test(t)) return "手工餅乾";
-  if(/巧克力|可可/.test(t)) return "巧克力餅乾";
-  return "其他餅乾";
+function badgeFor(r){
+  if(r.gapPct==null) return {cls:"info", text:"無市價對照"};
+  if(r.gapPct>=20) return {cls:"hot", text:"🔥 比市價省 " + r.gapPct.toFixed(1).replace(/\.0$/,"") + "%"};
+  if(r.gapPct>=10) return {cls:"good", text:"比市價省 " + r.gapPct.toFixed(1).replace(/\.0$/,"") + "%"};
+  if(r.gapPct>=0) return {cls:"close", text:"省 " + r.gapPct.toFixed(1).replace(/\.0$/,"") + "%"};
+  return {cls:"reverse", text:"市面便宜 " + Math.abs(r.gapPct).toFixed(1).replace(/\.0$/,"") + "%"};
 }
-function clawScore(c){
-  if(!isSnack(c)||c.coupangPer==null||c.grams==null) return null;
-  var per=c.coupangPer, grams=c.grams;
-  function clamp01(v){return Math.min(1,Math.max(0,v));}
-  var dim = c.packageDimensions && c.packageDimensions.match(/(\d+(?:\.\d+)?)\s*[x×*]\s*(\d+(?:\.\d+)?)\s*[x×*]\s*(\d+(?:\.\d+)?)/);
-  var st = subtypeOf(c);
-  var puff = (c.category==="洋芋片"||st==="蝦餅"||["可樂果","滿天星","寶咔咔"].indexOf(c.brand)>=0) ? 18
-    : (st==="米餅/米果"||st==="威化餅"||st==="蛋捲") ? 10
-    : (st==="蘇打餅"||st==="消化餅") ? 4 : 6;
-  var vol = dim ? Number(dim[1])*Number(dim[2])*Number(dim[3]) : grams*puff;
-  return Math.round(clamp01(vol/1200)*40 + (KNOWN.indexOf(c.brand)>=0?20:6)
-    + clamp01((grams/per)/5)*20 + clamp01((25-per)/25)*20);
-}
-function sortRows(list){
-  return list.slice().sort(function(a,b){
-    var ac=clawScore(a), bc=clawScore(b);
-    if(ac!=null||bc!=null){
-      if(ac==null) return 1;
-      if(bc==null) return -1;
-      if(bc!==ac) return bc-ac;
-    } else {
-      var as=isSnack(a), bs=isSnack(b);
-      if(as!==bs) return as?-1:1;
-    }
-    return ((b.gapPct||0)-(a.gapPct||0));
-  });
-}
-DATA.candidates.forEach(function(c){c.gapPct=Math.max(c.discountPct||-1,c.reversePct||-1);});
-DATA.deals.forEach(function(c){c.gapPct=Math.max(c.discountPct||-1,c.reversePct||-1);});
-
-function priceCell(c, key, label){
-  var per=c[key+"Per"], total=c[key+"Total"], packs=c[key+"Packs"], url=c[key+"Url"];
-  var verified=c[key+"Verified"], verifiedAt=c[key+"VerifiedAt"];
-  var oos = key==="coupang" ? !c.inStock : c[key+"InStock"]===false;
-  var note = key==="coupang" ? null : c[key+"Match"];
-  var snack=isSnack(c);
-  var inner = '<span class="plat">'+esc(label)+(c.refPlatform===key?" ★":"")+(per!=null&&url?' <span aria-hidden="true">↗</span>':"")+"</span>";
-  inner += '<span class="amt">'+(oos?"缺貨":per!=null?(snack?money(per)+"/包":money(per)):(key==="coupang"?"待核實":"無同規格"))+"</span>";
-  if(oos) inner += '<span class="sub">商品頁缺貨，不列入對照</span>';
-  if(snack&&per!=null&&total!=null&&packs!=null) inner += '<span class="sub">整組 '+money(total)+" · "+packs+" 包</span>";
-  if(note) inner += '<span class="sub">'+esc(note)+"</span>";
+function cellHtml(label, per, total, packs, url, live, oos, isSnack, isWin, isMarket){
+  var cls = "cell" + (isWin ? " win" : "") + (per!=null && !live ? " est" : "");
+  var plat = esc(label) + (isMarket ? " ★" : "") + (url && per!=null ? " ↗" : "");
+  var amt = oos && per==null ? "缺貨" : (per!=null ? (isSnack ? money(per)+"/包" : money(per)) : "—");
+  var sub = "";
+  if(isSnack && total!=null && packs>1) sub += '<span class="sub">整組 '+money(total)+' · '+packs+'包</span>';
   if(per!=null){
-    if(verified) inner += '<span class="sub ok">✓ 商品頁核實 '+esc(verifiedAt||"")+"</span>";
-    else if(verifiedAt) inner += '<span class="sub">核實已過期 '+esc(verifiedAt)+"</span>";
-    else inner += '<span class="sub">估算 · 未核實</span>';
+    sub += live ? '<span class="sub ok">🟢 即時抓取</span>' : '<span class="sub">🟡 參考價</span>';
+  } else if(oos){
+    sub += '<span class="sub">賣場缺貨</span>';
   }
-  var cls = "cell"+(c.cheaperPlatform===key?" win":"")+((per!=null&&!verified)?" est":"");
-  if(per!=null&&url&&!oos){
-    return '<a class="'+cls+'" href="'+esc(url)+'" target="_blank" rel="noopener" aria-label="'+esc(label)+" 商品頁，"+(snack?"每包 "+money(per):"整件 "+money(per))+"，"+(verified?"商品頁核實 "+esc(verifiedAt||""):verifiedAt?"核實已過期":"估算未核實")+'">'+inner+"</a>";
+  var body = '<span class="plat">'+plat+'</span><span class="amt">'+amt+'</span>'+sub;
+  if(url && per!=null){
+    return '<a class="'+cls+'" href="'+esc(url)+'" target="_blank" rel="noopener">'+body+'</a>';
   }
-  return '<div class="'+cls+'">'+inner+"</div>";
+  return '<div class="'+cls+'">'+body+'</div>';
 }
-
-function historyHtml(c){
-  var byDay={};
-  (c.history||[]).forEach(function(p){
-    var ex=byDay[p.runDate];
-    if(!ex||p.verified||!ex.verified) byDay[p.runDate]=p;
+function sparkHtml(r){
+  var pts = (r.history||[]).filter(function(p){return p.coupangPer!=null;}).slice(-30);
+  if(pts.length < 2) return "";
+  var vals = pts.map(function(p){return p.coupangPer;});
+  var min = Math.min.apply(null, vals), max = Math.max.apply(null, vals);
+  var rng = Math.max(max - min, 0.1), w = 200, h = 36;
+  var coords = pts.map(function(p, i){
+    var x = (i/(pts.length-1))*(w-8)+4;
+    var y = h - 4 - ((p.coupangPer - min)/rng)*(h-8);
+    return {x:x, y:y, p:p};
   });
-  var all=Object.keys(byDay).sort().map(function(k){return byDay[k];});
-  var points=all.slice(-30);
-  if(!points.length) return '<p class="meta">近 30 天價格走勢：尚無價格歷史（核實後開始累積）</p>';
-  var verified=points.filter(function(p){return p.verified;});
-  var basis=verified.length?verified:points;
-  var lowest=Math.min.apply(null,basis.map(function(p){return p.coupangPer;}));
-  var allVerified=all.filter(function(p){return p.verified;});
-  var histLow=allVerified.length?Math.min.apply(null,allVerified.map(function(p){return p.coupangPer;})):null;
-  var latest=points[points.length-1];
-  var isLowest=latest.verified&&latest.coupangPer<=lowest;
-  var max=Math.max.apply(null,points.map(function(p){return p.coupangPer;}));
-  var min=Math.min.apply(null,points.map(function(p){return p.coupangPer;}));
-  var range=Math.max(max-min,0.1), w=260, h=44;
-  var coords=points.map(function(p,i){
-    return {x:points.length===1?w/2:(i/(points.length-1))*(w-8)+4,
-            y:h-4-((p.coupangPer-min)/range)*(h-10), p:p};
+  var svg = '<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="近 30 天酷澎價格走勢">'
+    + '<polyline fill="none" stroke="var(--accent)" stroke-width="2" points="'
+    + coords.map(function(c){return c.x.toFixed(1)+","+c.y.toFixed(1);}).join(" ") + '"/>';
+  coords.forEach(function(c){
+    svg += '<circle cx="'+c.x.toFixed(1)+'" cy="'+c.y.toFixed(1)+'" r="2.5" fill="'+(c.p.verified?"var(--save)":"var(--dim)")+'">'
+      + '<title>'+esc(c.p.runDate)+' 酷澎 '+money(c.p.coupangPer)+'</title></circle>';
   });
-  var svg='<svg viewBox="0 0 '+w+" "+h+'" role="img" aria-label="'+esc(c.brand+" "+c.flavor)+" 價格走勢，"+points[0].runDate+" "+money(points[0].coupangPer)+" 到 "+latest.runDate+" "+money(latest.coupangPer)+"，最低 "+money(lowest)+'">';
-  if(points.length>1) svg+='<polyline points="'+coords.map(function(o){return o.x+","+o.y;}).join(" ")+'" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>';
-  coords.forEach(function(o){
-    svg+='<circle cx="'+o.x+'" cy="'+o.y+'" r="'+(o.p.verified?3:2)+'" fill="'+(o.p.verified?"var(--save)":"var(--dim)")+'" opacity="'+(o.p.verified?1:0.55)+'"><title>'+o.p.runDate+" 酷澎 "+money(o.p.coupangPer)+(o.p.refPer!=null?"，對照 "+money(o.p.refPer):"")+(o.p.verified?"（核實）":"（彙整估算）")+"</title></circle>";
-  });
-  svg+="</svg>";
-  var head="近 30 天價格走勢（"+points.length+" 天，酷澎"+(isSnack(c)?"每包價":"整件價")+"）"
-    +(histLow!=null?" · 核實歷史最低 "+money(histLow)+" · 近30天核實最低 "+money(lowest)+"（彙整估算不計入）"
-                    :" · 彙整估算最低 "+money(lowest)+"（尚無核實歷史）")
-    +(isLowest?" · 今日核實價為核實歷史最低":"");
-  var foot=points[0].runDate+" "+money(points[0].coupangPer)+" → "+latest.runDate+" "+money(latest.coupangPer)
-    +(latest.refPer!=null?"；對照價 "+money(latest.refPer):"")
-    +"；近 30 天"+(verified.length?"核實":"彙整")+"最低 "+money(lowest)+"（綠點＝當日核實價，灰點＝彙整估算）";
-  return '<div class="history"><p class="meta" style="font-weight:800">'+head+"</p>"+svg+'<p class="meta">'+foot+"</p></div>";
+  svg += "</svg>";
+  return '<div class="spark">'+svg+'<span class="meta" style="margin:0">近 '+pts.length+' 天酷澎最低 '+money(min)+'（'+esc(pts[0].runDate)+' → '+esc(pts[pts.length-1].runDate)+'）</span></div>';
 }
+function cardHtml(r, rank){
+  var b = badgeFor(r);
+  var chips = '<span class="chip navy">'+esc(r.category)+'</span>';
+  if(r.marketLive) chips += '<span class="chip live">🟢 市價今日即時抓取（'+esc(r.marketSourceLabel)+'）</span>';
+  else if(r.marketSourceLabel) chips += '<span class="chip est">🟡 市價參考（'+esc(r.marketSourceLabel)+'）</span>';
+  if(r.coupangLive) chips += '<span class="chip live">🟢 酷澎即時核實</span>';
+  else chips += '<span class="chip est">🟡 酷澎參考價（點連結確認）</span>';
+  if(r.gPerNtd!=null) chips += '<span class="chip purple">'+r.gPerNtd.toFixed(2)+' g/NT$'+(r.clawScore!=null?' · 娃娃機 '+r.clawScore+'分':'')+'</span>';
+  if(r.appleGapPct!=null && r.applePer!=null) chips += '<span class="chip">低於 Apple 官網 '+r.appleGapPct.toFixed(1).replace(/\.0$/,"")+'%</span>';
 
-function cardHtml(c, rank, kind){
-  var snack=isSnack(c);
-  var reverse=c.direction==="other-cheaper"&&(c.reversePct||0)>0;
-  var refLabel=c.refPlatform?PLAT[c.refPlatform]:"其他平台";
-  var badge, badgeCls;
-  if(kind==="deal"&&c.appleDealEligible&&!(c.dealEligible&&(c.discountPct||-1)>=c.thresholdPct)){
-    badge="低於 Apple 官網 "+pct(c.appleOfficialPct||0); badgeCls="deal";
-  } else if(kind==="reverse"){
-    badge=refLabel+"便宜 "+pct(c.reversePct||0); badgeCls="reverse";
-  } else if(kind==="deal"){
-    badge="酷澎便宜 "+pct(c.discountPct||0); badgeCls="deal";
-  } else {
-    badge=(reverse?refLabel+"便宜 "+pct(c.reversePct||0):"酷澎便宜 "+pct(c.discountPct||0))+" · 待核實";
-    badgeCls="pending";
-  }
-  var h='<li class="card'+(kind==="pending"?" dimmed":"")+'"><div class="card-in">';
-  h+='<div class="tile" aria-hidden="true">'+esc(c.brand.slice(0,1))+"</div>";
-  h+='<div class="card-body">';
-  h+='<div class="card-top"><h3>'+(rank!=null?'<span class="rank">'+rank+"</span>":"")+esc(c.brand+" "+c.flavor)+'</h3>'
-    +'<span class="badge '+badgeCls+'">'+esc(badge)+"</span></div>";
-  if(!c.inStock){
-    h+='<p class="coupang-line">酷澎 缺貨 <span class="dim">· 門檻便宜 '+c.thresholdPct+"% 以上</span></p>";
-  } else if(snack){
-    h+='<p class="coupang-line">酷澎整組 '+money(c.coupangTotal)+' <span class="dim">· '+c.coupangPacks+" 包 · "
-      +(c.grams!=null?c.grams+"g/包":"克數未標示")+" · 每包 "+money(c.coupangPer)+" · 門檻便宜 "+c.thresholdPct+"% 以上</span></p>";
-  } else {
-    h+='<p class="coupang-line">酷澎 '+money(c.coupangTotal)+' <span class="dim">· 整件總價 · 門檻便宜 '+c.thresholdPct+"% 以上</span></p>";
-  }
-  h+='<div class="chips">';
-  h+='<span class="chip navy">'+esc(catLabel(c))+"</span>";
-  var st=subtypeOf(c);
-  if(st) h+='<span class="chip sun">'+esc(st)+"</span>";
-  var claw=clawScore(c);
-  if(claw!=null) h+='<span class="chip purple">娃娃機適合度 '+claw+" 分 · "+(c.grams/c.coupangPer).toFixed(2)+" g/NT$</span>";
-  if(c.direction==="coupang-cheaper") h+='<span class="chip green">'+(kind==="pending"?"估算酷澎較便宜":"酷澎較便宜")+"</span>";
-  else if(reverse) h+='<span class="chip blue">'+(kind==="pending"?"估算":"")+esc(refLabel)+"較便宜"+(kind==="reverse"?" · 反向特價":"")+"</span>";
-  else if(c.direction==="equal") h+='<span class="chip">兩邊同價</span>';
-  if(c.coupangVerified) h+='<span class="chip green">酷澎核實 '+esc(c.coupangVerifiedAt||"")+"</span>";
-  else h+='<span class="chip dashed">酷澎'+(c.coupangVerifiedAt?"核實已過期":"估算未核實")+"</span>";
-  if(kind!=="pending") h+='<span class="chip green">雙邊核實 · 規格已確認</span>';
-  else h+='<span class="chip warn">待核實候選</span>';
-  h+="</div>";
-  if(kind==="pending"&&c.pendingReasons&&c.pendingReasons.length){
-    h+='<p class="meta warn">尚未上榜：'+esc(c.pendingReasons.join("；"))+"</p>";
-  }
-  if(c.priceAnomalyNote) h+='<p class="meta warn">'+esc(c.priceAnomalyNote)+"</p>";
-  else if(c.coupangVerified&&c.aggregatorTotal!=null)
-    h+='<p class="meta warn">彙整站標'+(snack?"整組":"")+" "+money(c.aggregatorTotal)+"，與商品頁不一致，已用核實價計算</p>";
-  if(c.packCheckNote) h+='<p class="meta warn">'+esc(c.packCheckNote)+"</p>";
-  if(c.verifyNote) h+='<p class="meta">'+esc(c.verifyNote)+"</p>";
-  h+='<div class="prices">'+priceCell(c,"coupang","酷澎")+priceCell(c,"momo","momo")+priceCell(c,"pchome","PChome")+"</div>";
-  if(c.specNote) h+='<p class="meta">對照規格：'+esc(c.specNote)+(c.refPlatform?(c.specConfirmed?"（規格已確認）":"（規格待確認，不上榜）"):"")+"</p>";
-  if(snack) h+='<p class="meta">單包尺寸 '+esc(c.packageDimensions||"未標示")+" · 效期 "+esc(c.expiryDate||"未標示")+(claw==null?" · 娃娃機適合度待克數標示":"")+"</p>";
-  var popParts=[];
-  [["酷澎",c.coupangReviewCount,c.coupangRating,c.coupangSalesRank],
-   ["momo",c.momoReviewCount,c.momoRating,c.momoSalesRank],
-   ["PChome",c.pchomeReviewCount,c.pchomeRating,c.pchomeSalesRank]].forEach(function(a){
-    var bits=[];
-    if(a[1]!=null) bits.push("評論 "+Number(a[1]).toLocaleString("en-US"));
-    if(a[2]!=null) bits.push("評分 "+a[2]);
-    if(a[3]!=null) bits.push("熱銷排行第 "+a[3]+" 名");
-    if(bits.length) popParts.push(a[0]+" "+bits.join("・"));
-  });
-  var appleAuto=["iPhone","iPad","Mac","Apple 生態"].indexOf(c.category)>=0;
-  h+='<p class="meta">熱門度 '+(c.popularityScore!=null?c.popularityScore+" 分":"—")
-    +(appleAuto?"（Apple 最新一代視為熱門）":c.popular?"（已達熱門門檻）":"（未達熱門門檻）")
-    +(popParts.length?"；"+esc(popParts.join("；")):"；評論數／評分／排行未標示")+"</p>";
-  if(c.sourceNote){
-    h+='<p class="meta">貨源：'+esc(c.sourceNote)
-      +(c.appleDealEligible?"（三平台貨源未完全對齊；本款依 Apple 官網基準上榜）"
-        :c.refPlatform?(c.sourceAligned?"（貨源已對齊）":"（貨源未對齊，不上榜）"):"")+"</p>";
-  }
-  if(c.appleOfficialTotal!=null){
-    var lowPrice=(c.appleDealPlatform&&c[c.appleDealPlatform+"Per"]!=null)?c[c.appleDealPlatform+"Per"]:Math.round(c.appleOfficialTotal*(1-(c.appleOfficialPct||0)/100));
-    h+='<p class="meta" style="font-weight:800">Apple 官網價 '+money(c.appleOfficialTotal)
-      +(c.appleOfficialPct!=null&&c.appleDealPlatform
-        ?"；"+esc(PLAT[c.appleDealPlatform]||c.appleDealPlatform)+"低於官網 "+pct(c.appleOfficialPct)
-          +"（（"+money(c.appleOfficialTotal)+" − "+money(lowPrice)+"）÷ "+money(c.appleOfficialTotal)+"）"
-          +(c.appleDealEligible?"，達低於官網 15% 上榜":"")
-        :"")
-      +(c.appleOfficialUrl?' <a href="'+esc(c.appleOfficialUrl)+'" target="_blank" rel="noopener">官網頁 ↗</a>':"")
-      +"</p>";
-  }
-  if(c.coupangPer!=null&&c.refPer!=null&&c.refPlatform){
-    var unit=snack?"/包":"";
-    if(c.refPer<c.coupangPer&&c.reversePct!=null){
-      h+='<p class="meta formula blue">價差算式：（酷澎 '+money(c.coupangPer)+unit+" − "+esc(refLabel)+" "+money(c.refPer)+unit+"）÷ 酷澎 "+money(c.coupangPer)+" = "+pct(c.reversePct)+"（"+esc(refLabel)+"便宜）</p>";
-    } else if(c.discountPct!=null&&c.discountPct>0){
-      h+='<p class="meta formula save">價差算式：（'+esc(refLabel)+" "+money(c.refPer)+unit+" − 酷澎 "+money(c.coupangPer)+unit+"）÷ "+esc(refLabel)+" "+money(c.refPer)+" = "+pct(c.discountPct)+"（酷澎便宜）</p>";
-    } else {
-      h+='<p class="meta formula">價差算式：酷澎 '+money(c.coupangPer)+unit+" 與 "+esc(refLabel)+" "+money(c.refPer)+unit+" 同價，價差 0%</p>";
-    }
-  }
-  h+='<p class="meta">最後核實時間 '+(c.lastVerified?esc(c.lastVerified):"尚未核實（估算價）")+"</p>";
-  if(c.wowTotal!=null) h+='<p class="meta">WOW 會員價 '+money(c.wowTotal)+"（參考，不作上榜依據；上榜用一般售價）</p>";
-  if(c.refPlatform){
-    h+='<p class="meta">對照基準：'+esc(refLabel)+" "+(snack?"每包 ":"")+money(c.refPer)+"（有同規格者中較便宜）"
-      +(kind==="pending"?"；便宜幅度待雙邊核實與貨源／熱門度確認，不宣稱特價":"；雙邊當日核實")
-      +"</p>";
-  }
-  var buyKey=reverse?c.refPlatform:"coupang";
-  var buyUrl=c[buyKey+"Url"], buyTotal=c[buyKey+"Total"], buyPacks=c[buyKey+"Packs"];
-  if(buyUrl){
-    h+='<a class="buy'+(reverse?" blue":"")+'" href="'+esc(buyUrl)+'" target="_blank" rel="noopener">去'
-      +esc(PLAT[buyKey])+"購買 · "+(snack?"整組 "+money(buyTotal)+(buyPacks!=null?"（"+buyPacks+" 包）":""):money(buyTotal))
-      +(kind==="pending"?" · 待核實候選，不宣稱特價":"")
-      +' <span aria-hidden="true">↗</span></a>';
-  }
-  h+=historyHtml(c);
-  h+="</div></div></li>";
-  return h;
-}
+  var coupangWins = r.gapPct!=null && r.gapPct>0;
+  var cells = ""
+    + cellHtml("酷澎", r.coupangPer, r.coupangTotal, r.coupangPacks, r.coupangUrl, r.coupangLive, r.coupangOos, r.isSnack, coupangWins, false)
+    + cellHtml("PChome 24h", r.pchomePer, r.pchomeTotal, r.pchomePacks, r.pchomeUrl, r.pchomeLive, r.pchomeOos, r.isSnack, r.marketSource==="pchome" && !coupangWins && r.gapPct<0, r.marketSource==="pchome")
+    + cellHtml("momo", r.momoPer, r.momoTotal, r.momoPacks, r.momoUrl, r.momoLive, false, r.isSnack, r.marketSource==="momo" && !coupangWins && r.gapPct<0, r.marketSource==="momo")
+    + cellHtml("Apple 官網", r.applePer, r.applePer, 1, r.appleUrl, r.appleLive, false, false, false, r.marketSource==="apple");
 
+  var saveLine = "";
+  if(r.saveTotal!=null && r.saveTotal>0){
+    saveLine = '<p class="meta">估算省下：<b>'+money(r.saveTotal)+'</b>'+(r.isSnack && r.coupangPacks>1 ? '（每包省 '+money(r.savePer)+' × '+r.coupangPacks+' 包）' : '')+' · 對照市價基準：<b>'+esc(r.marketSourceLabel)+' '+money(r.marketPer)+(r.isSnack?'/包':'')+'</b></p>';
+  } else if(r.saveTotal!=null && r.saveTotal<0){
+    saveLine = '<p class="meta">市面較便宜：<b>'+esc(r.marketSourceLabel)+'</b> 每單位便宜 '+money(Math.abs(r.savePer))+'</p>';
+  }
 
-function clawHtml(c, rank){
-  var g = (c.grams/c.coupangPer).toFixed(2);
-  return '<li><a class="claw-row" href="'+esc(c.coupangUrl)+'" target="_blank" rel="noopener" aria-label="'+esc(c.brand+" "+c.flavor)+' 酷澎商品頁，每包 '+money(c.coupangPer)+'，'+g+' g/NT$">'
-    +'<span class="rank">'+rank+'</span>'
-    +'<span class="claw-main"><span class="claw-name">'+esc(c.brand+" "+c.flavor)+'</span>'
-    +'<span class="claw-meta" style="display:block">'+c.grams+'g/包 · 每包 '+money(c.coupangPer)+' · 整組 '+money(c.coupangTotal)+'（'+c.coupangPacks+' 包） · 效期 '+esc(c.expiryDate||"未標示")+' · 酷澎核實 '+esc(c.coupangVerifiedAt||"")+'</span></span>'
-    +'<span class="claw-g">'+g+'<small>g/NT$</small></span></a></li>';
-}
+  var btns = "";
+  if(r.coupangUrl) btns += '<a class="btn primary" href="'+esc(r.coupangUrl)+'" target="_blank" rel="noopener">看酷澎即時價 ↗</a>';
+  if(r.marketUrl) btns += '<a class="btn secondary" href="'+esc(r.marketUrl)+'" target="_blank" rel="noopener">看 '+esc(r.marketSourceLabel)+' ↗</a>';
 
-function inTab(c){
-  var tab=TABS.filter(function(t){return t.key===currentTab;})[0];
-  return !tab.cats||tab.cats.indexOf(c.category)>=0;
+  return '<li class="card">'
+    + '<div class="card-top"><div class="card-title"><h2><span class="rank">#'+rank+'</span>'+esc(r.brand+' '+r.flavor)+'</h2></div>'
+    + '<span class="badge '+b.cls+'">'+esc(b.text)+'</span></div>'
+    + '<div class="chips">'+chips+'</div>'
+    + '<div class="prices">'+cells+'</div>'
+    + saveLine
+    + sparkHtml(r)
+    + '<div class="actions">'+btns+'</div>'
+    + '</li>';
 }
 function render(){
-  var tabsHtml=TABS.map(function(t){
-    return '<button type="button" role="tab" aria-selected="'+(t.key===currentTab)+'" data-tab="'+esc(t.key)+'">'
-      +esc(t.key)+" "+t.count+"</button>";
+  document.getElementById("tabs").innerHTML = BOARD.tabs.map(function(t){
+    return '<button type="button" role="tab" aria-selected="'+(t.key===currentTab)+'" data-tab="'+esc(t.key)+'">'+esc(t.key)+' '+t.count+'</button>';
   }).join("");
-  document.getElementById("tabs").innerHTML=tabsHtml;
-  Array.prototype.forEach.call(document.querySelectorAll("#tabs button"),function(btn){
-    btn.addEventListener("click",function(){currentTab=btn.getAttribute("data-tab");render();});
+  Array.prototype.forEach.call(document.querySelectorAll("#tabs button"), function(btn){
+    btn.addEventListener("click", function(){ currentTab = btn.getAttribute("data-tab"); render(); });
   });
-  var deals=sortRows(DATA.deals.filter(inTab));
-  var reverse=sortRows(DATA.reverse.filter(inTab));
-  var pending=sortRows(DATA.candidates.filter(inTab));
-  document.getElementById("deal-count").textContent="雙邊核實 · "+deals.length+" 款";
-  document.getElementById("reverse-count").textContent="雙邊核實 · "+reverse.length+" 款";
-  document.getElementById("pending-count").textContent="今日未核實／未上榜 "+pending.length+" 款 · 點開看還差哪邊沒核實";
-  document.getElementById("deals").innerHTML=deals.length
-    ? '<ul class="cards">'+deals.map(function(c,i){return cardHtml(c,i+1,"deal");}).join("")+"</ul>"
-    : '<div class="empty"><p><b>'+esc(currentTab==="全部"?"目前":currentTab)+"沒有雙邊核實達門檻的特價</b></p>"
-      +'<p class="dim">估算達門檻但尚未雙邊核實（或規格／貨源未對齊、熱門度不足）的品項收在下方待核實摺疊區，不宣稱特價。</p></div>';
-  document.getElementById("reverse").innerHTML=reverse.length
-    ? '<ul class="cards">'+reverse.map(function(c,i){return cardHtml(c,i+1,"reverse");}).join("")+"</ul>"
-    : '<div class="empty"><p><b>'+esc(currentTab==="全部"?"本次":currentTab)+"沒有達門檻的反向特價（0 款）</b></p>"
-      +'<p class="dim">未發現 momo／PChome 比酷澎便宜達門檻、且雙邊有貨、規格與貨源對齊、熱門度達標的品項；估算反向便宜者列待核實候選。</p></div>';
-  var clawRows=(DATA.claw||[]).filter(inTab);
-  document.getElementById("claw-wrap").style.display=clawRows.length?"":"none";
-  document.getElementById("claw").innerHTML=clawRows.length
-    ? '<ul class="claw-list">'+clawRows.map(function(c,i){return clawHtml(c,i+1);}).join("")+"</ul>" : "";
-  document.getElementById("pending").innerHTML=pending.length
-    ? '<ul class="cards">'+pending.map(function(c){return cardHtml(c,null,"pending");}).join("")+"</ul>"
-    : '<div class="empty"><p class="dim">'+esc(currentTab)+"目前沒有待核實候選。</p></div>";
+
+  var tab = BOARD.tabs.filter(function(t){return t.key===currentTab;})[0];
+  var q = searchQuery.trim().toLowerCase();
+  var list = BOARD.items.filter(function(r){
+    if(tab && tab.cats && tab.cats.indexOf(r.category)<0) return false;
+    if(q && (r.title+" "+r.brand+" "+r.flavor+" "+r.category).toLowerCase().indexOf(q)<0) return false;
+    return true;
+  });
+
+  list = list.slice().sort(function(a,b){
+    if(currentSort==="save") return (b.saveTotal||-999999) - (a.saveTotal||-999999);
+    if(currentSort==="cp") return (b.gPerNtd||-1) - (a.gPerNtd||-1);
+    return (b.gapPct!=null?b.gapPct:-9999) - (a.gapPct!=null?a.gapPct:-9999);
+  });
+
+  document.getElementById("list").innerHTML = list.length
+    ? '<ul class="cards">' + list.map(function(r,i){return cardHtml(r, i+1);}).join("") + '</ul>'
+    : '<div class="empty">目前沒有符合篩選條件的商品。</div>';
 }
+Array.prototype.forEach.call(document.querySelectorAll("#sort-bar button"), function(btn){
+  btn.addEventListener("click", function(){
+    currentSort = btn.getAttribute("data-sort");
+    Array.prototype.forEach.call(document.querySelectorAll("#sort-bar button"), function(b){
+      b.setAttribute("aria-pressed", String(b===btn));
+    });
+    render();
+  });
+});
+document.getElementById("search").addEventListener("input", function(e){
+  searchQuery = e.target.value || "";
+  render();
+});
 render();
 </script>
 </body>

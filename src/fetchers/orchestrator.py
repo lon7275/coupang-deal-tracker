@@ -13,6 +13,7 @@ from src.fetchers.coupang import CoupangFetcher
 from src.fetchers.manual_import import load_manual_quotes
 from src.fetchers.momo import MomoFetcher
 from src.fetchers.pchome import PChomeFetcher
+from src.fetchers.pchome_search import PChomeSearchFetcher
 from src.models import PlatformName, PlatformQuote, WatchItem
 
 _PLATFORM_ORDER: tuple[PlatformName, ...] = ("coupang", "momo", "pchome", "apple")
@@ -26,6 +27,7 @@ def fetch_all_quotes(
     delay_seconds: float = 0.3,
     timeout: float = 12.0,
     session: requests.Session | None = None,
+    enable_pchome_search_fallback: bool = True,
 ) -> dict[str, dict[str, PlatformQuote]]:
     sess = session or requests.Session()
     fetchers = {
@@ -34,6 +36,7 @@ def fetch_all_quotes(
         "pchome": PChomeFetcher(sess, timeout),
         "apple": AppleOfficialFetcher(sess, timeout),
     }
+    pchome_search = PChomeSearchFetcher(sess, timeout)
 
     manual_map: dict[tuple[str, str], PlatformQuote] = {}
     if manual_quotes_path is not None and manual_quotes_path.is_file():
@@ -57,6 +60,14 @@ def fetch_all_quotes(
                 continue
 
             quote = fetchers[platform].fetch(item)
+            if (
+                platform == "pchome"
+                and enable_pchome_search_fallback
+                and quote.status in ("oos", "skipped", "not_found")
+            ):
+                fallback = pchome_search.search_market_quote(item)
+                if fallback.status == "ok":
+                    quote = fallback
             if override and quote.status in _OVERRIDE_STATUSES:
                 quote = override
             item_quotes[platform] = quote
