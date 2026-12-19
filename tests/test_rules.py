@@ -198,7 +198,7 @@ def test_exclusions_and_claw_ranking() -> None:
 def test_golden_snapshot_22_items_replay() -> None:
     """Replaying the 22 seed items with golden quotes reproduces exact 3 deals / 1 claw / 18 candidates."""
     golden = json.loads(Path("data/golden_snapshot.json").read_text(encoding="utf-8"))["data"]
-    items = load_watchlist()
+    items = load_watchlist()[:22]
     golden_flat = golden["deals"] + golden["reverse"] + golden["claw"] + golden["candidates"]
     assert len(items) == len(golden_flat) == 22
 

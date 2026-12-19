@@ -253,10 +253,11 @@ def evaluate_leaderboard(
             }
         )
 
-    # Default sort: verified Coupang basis (live or history_verified) ranked first by gap %,
-    # unverified estimates ranked after so unverified aggregator outliers never hijack #1.
+    # Default sort: items with Coupang price first (verified basis before unverified estimates),
+    # then newly added market-watch items sorted by live market price availability.
     rows.sort(
         key=lambda r: (
+            r["coupangPer"] is not None,
             r["coupangSourceKind"] != "unverified",
             r["gapPct"] is not None,
             r["gapPct"] if r["gapPct"] is not None else -9999.0,
