@@ -119,3 +119,38 @@ def test_leaderboard_ranks_by_gap_and_renders_all_items(tmp_path: Path) -> None:
     assert "熱門商品市價價差排行" in rendered
     assert "var BOARD = {" in rendered
     assert "{{" not in rendered
+
+
+def test_leaderboard_prefers_last_verified_history_over_unverified_seed() -> None:
+    """Unverified aggregator outlier (e.g. NT$9/pack = 108) must NOT override verified history (NT$30/pack = 360)."""
+    item = WatchItem(
+        sku_id="p1",
+        title="義美 小泡芙 香濃牛奶 57g 12包",
+        brand="義美",
+        flavor="小泡芙 香濃牛奶",
+        category="餅乾",
+        threshold_pct=10,
+        coupang_packs=12,
+        grams=57,
+        seed_coupang_total=108,  # corrupted unverified estimate
+    )
+    history = {
+        "p1": [
+            {"runDate": "2026-12-18", "coupangPer": 30.0, "verified": True},
+            {"runDate": "2026-12-19", "coupangPer": 9.0, "verified": False},
+        ]
+    }
+    quotes = {
+        "p1": {
+            "coupang": PlatformQuote("p1", "coupang", "blocked", "2026-12-19T22:00:00+08:00", verified=False),
+            "pchome": PlatformQuote("p1", "pchome", "ok", "2026-12-19T22:00:00+08:00", total_price=520, packs=12, in_stock=True, verified=True),
+        }
+    }
+    board = evaluate_leaderboard([item], quotes, history, "2026-12-19", "2026-12-19 22:55")
+    row = board["items"][0]
+    assert row["coupangSourceKind"] == "history_verified"
+    assert row["coupangRefDate"] == "2026-12-18"
+    assert row["coupangPer"] == 30.0
+    assert row["coupangTotal"] == 360.0
+    # (43.33 - 30) / 43.33 = 30.8%, NOT fake 79.2%
+    assert row["gapPct"] == 30.8

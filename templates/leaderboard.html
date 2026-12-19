@@ -89,6 +89,8 @@ ul.cards{list-style:none;margin:0;padding:0;display:grid;gap:12px}
   border:1px solid var(--border);font-variant-numeric:tabular-nums;
 }
 .chip.live{background:color-mix(in srgb,var(--save) 16%,transparent);color:var(--save);border-color:color-mix(in srgb,var(--save) 40%,transparent)}
+.chip.hist{background:color-mix(in srgb,var(--blue) 14%,transparent);color:var(--blue);border-color:color-mix(in srgb,var(--blue) 38%,transparent)}
+.chip.warn{background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);border-style:dashed;border-color:var(--accent)}
 .chip.est{border-style:dashed}
 .chip.purple{background:var(--purple);color:#fff;border-color:var(--purple)}
 .chip.navy{background:var(--navy);color:var(--sun);border-color:var(--navy)}
@@ -223,8 +225,9 @@ function cardHtml(r, rank){
   var chips = '<span class="chip navy">'+esc(r.category)+'</span>';
   if(r.marketLive) chips += '<span class="chip live">🟢 市價今日即時抓取（'+esc(r.marketSourceLabel)+'）</span>';
   else if(r.marketSourceLabel) chips += '<span class="chip est">🟡 市價參考（'+esc(r.marketSourceLabel)+'）</span>';
-  if(r.coupangLive) chips += '<span class="chip live">🟢 酷澎即時核實</span>';
-  else chips += '<span class="chip est">🟡 酷澎參考價（點連結確認）</span>';
+  if(r.coupangSourceKind==="live") chips += '<span class="chip live">🟢 酷澎今日核實</span>';
+  else if(r.coupangSourceKind==="history_verified") chips += '<span class="chip hist">🔵 酷澎歷史核實（'+esc(r.coupangRefDate||"")+'）</span>';
+  else chips += '<span class="chip warn">⚠️ 酷澎未核實估算（僅供參考，請點連結確認）</span>';
   if(r.gPerNtd!=null) chips += '<span class="chip purple">'+r.gPerNtd.toFixed(2)+' g/NT$'+(r.clawScore!=null?' · 娃娃機 '+r.clawScore+'分':'')+'</span>';
   if(r.appleGapPct!=null && r.applePer!=null) chips += '<span class="chip">低於 Apple 官網 '+r.appleGapPct.toFixed(1).replace(/\.0$/,"")+'%</span>';
 
@@ -273,6 +276,9 @@ function render(){
   });
 
   list = list.slice().sort(function(a,b){
+    var av = a.coupangSourceKind!=="unverified" ? 1 : 0;
+    var bv = b.coupangSourceKind!=="unverified" ? 1 : 0;
+    if(av!==bv) return bv - av;
     if(currentSort==="save") return (b.saveTotal||-999999) - (a.saveTotal||-999999);
     if(currentSort==="cp") return (b.gPerNtd||-1) - (a.gPerNtd||-1);
     return (b.gapPct!=null?b.gapPct:-9999) - (a.gapPct!=null?a.gapPct:-9999);

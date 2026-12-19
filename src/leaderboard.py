@@ -64,6 +64,19 @@ def _unit(
     return None, None, fallback_packs or 1, False, is_oos
 
 
+def _last_verified_coupang(
+    history: list[dict[str, Any]],
+    fallback_packs: int,
+) -> tuple[float, float, int, str] | None:
+    """Return (unit_price, total_price, packs, run_date) from most recent verified history point."""
+    for pt in reversed(history):
+        if pt.get("verified") and pt.get("coupangPer") is not None:
+            per = float(pt["coupangPer"])
+            packs = fallback_packs if fallback_packs > 0 else 1
+            return per, round(per * packs, 2), packs, str(pt.get("runDate") or "")
+    return None
+
+
 def evaluate_leaderboard(
     items: list[WatchItem],
     quotes_by_sku: dict[str, dict[str, PlatformQuote]],
@@ -79,6 +92,7 @@ def evaluate_leaderboard(
 
     for item in items:
         qd = quotes_by_sku.get(item.sku_id, {})
+        hist = list(history_by_sku.get(item.sku_id, []))[-30:]
         cq = qd.get("coupang")
         pq = qd.get("pchome")
         mq = qd.get("momo")
@@ -86,9 +100,33 @@ def evaluate_leaderboard(
 
         blocked_count += sum(1 for q in qd.values() if q.status == "blocked")
 
-        c_per, c_total, c_packs, c_live, c_oos = _unit(
-            cq, item.seed_coupang_total, item.coupang_packs, allow_oos=False
-        )
+        # Coupang price priority:
+        # 1. Today's live verified quote
+        # 2. Most recent verified historical quote (prevents unverified aggregator outliers)
+        # 3. Seed estimate (explicitly flagged unverified)
+        c_oos = cq is not None and (cq.in_stock is False or cq.status == "oos")
+        c_packs = item.coupang_packs or 1
+        c_source_kind = "unverified"
+        c_ref_date: str | None = None
+
+        if cq is not None and cq.verified and cq.total_price is not None and not c_oos:
+            c_packs = cq.packs if cq.packs and cq.packs > 0 else c_packs
+            c_total: float | None = float(cq.total_price)
+            c_per: float | None = round(c_total / c_packs, 2)
+            c_live = True
+            c_source_kind = "live"
+            c_ref_date = run_date
+        else:
+            hist_ver = _last_verified_coupang(hist, c_packs)
+            if hist_ver is not None:
+                c_per, c_total, c_packs, c_ref_date = hist_ver
+                c_live = False
+                c_source_kind = "history_verified"
+            else:
+                c_per, c_total, c_packs, c_live, _ = _unit(
+                    cq, item.seed_coupang_total, item.coupang_packs, allow_oos=False
+                )
+                c_source_kind = "unverified"
         p_per, p_total, p_packs, p_live, p_oos = _unit(
             pq, item.seed_pchome_total, item.pchome_packs, allow_oos=False
         )
@@ -186,6 +224,8 @@ def evaluate_leaderboard(
                 "coupangPacks": c_packs,
                 "coupangUrl": (cq.url if cq and cq.url else item.coupang_url),
                 "coupangLive": c_live,
+                "coupangSourceKind": c_source_kind,  # live | history_verified | unverified
+                "coupangRefDate": c_ref_date,
                 "coupangBlocked": bool(cq and cq.status == "blocked"),
                 "coupangOos": c_oos,
                 "marketSource": market_source,
@@ -213,9 +253,11 @@ def evaluate_leaderboard(
             }
         )
 
-    # Default sort: highest market price gap % first (None at the bottom)
+    # Default sort: verified Coupang basis (live or history_verified) ranked first by gap %,
+    # unverified estimates ranked after so unverified aggregator outliers never hijack #1.
     rows.sort(
         key=lambda r: (
+            r["coupangSourceKind"] != "unverified",
             r["gapPct"] is not None,
             r["gapPct"] if r["gapPct"] is not None else -9999.0,
             r["saveTotal"] if r["saveTotal"] is not None else -9999.0,
