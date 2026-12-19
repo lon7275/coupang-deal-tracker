@@ -267,6 +267,22 @@ def test_export_manual_template(tmp_path: Path) -> None:
     assert platforms == {"coupang", "momo", "pchome"}
 
 
+def test_manual_template_round_trip_loads_with_note_field(tmp_path: Path) -> None:
+    item = _item()
+    out = tmp_path / "template.json"
+    export_manual_template([item], out)
+    data = json.loads(out.read_text(encoding="utf-8"))
+    for quote in data["quotes"]:
+        quote["total_price"] = 1234
+        quote["fetched_at"] = "2026-12-19T10:00:00+08:00"
+    out.write_text(json.dumps(data), encoding="utf-8")
+    quotes = load_manual_quotes(out)
+    assert len(quotes) == 3
+    coupang_q = next(q for q in quotes if q.platform == "coupang")
+    assert coupang_q.total_price == 1234
+    assert coupang_q.verified is True
+
+
 # --- Orchestrator ---
 
 
@@ -391,4 +407,51 @@ def test_orchestrator_target_sku_skips_others() -> None:
                 delay_seconds=0,
             )
     assert result["sku-b"]["coupang"].status == "skipped"
+    assert inst.fetch.call_count == 1
+
+
+def test_orchestrator_manual_applies_when_sku_not_targeted(tmp_path: Path) -> None:
+    item_a = _item(sku_id="sku-a")
+    item_b = _item(sku_id="sku-b")
+    manual = tmp_path / "manual.json"
+    manual.write_text(
+        json.dumps(
+            {
+                "quotes": [
+                    {
+                        "sku_id": "sku-b",
+                        "platform": "coupang",
+                        "status": "ok",
+                        "fetched_at": "2026-12-19T10:00:00+08:00",
+                        "total_price": 2222,
+                        "packs": 1,
+                        "in_stock": True,
+                        "verified": True,
+                    }
+                ]
+            }
+        ),
+        encoding="utf-8",
+    )
+    with patch("src.fetchers.orchestrator.CoupangFetcher") as coupang_cls:
+        inst = MagicMock()
+        inst.fetch.return_value = MagicMock(status="ok")
+        coupang_cls.return_value = inst
+        with patch("src.fetchers.orchestrator.MomoFetcher") as m, patch(
+            "src.fetchers.orchestrator.PChomeFetcher"
+        ) as p, patch("src.fetchers.orchestrator.AppleOfficialFetcher") as a:
+            for cls in (m, p, a):
+                mock = MagicMock()
+                mock.fetch.return_value = MagicMock(status="ok")
+                cls.return_value = mock
+            result = fetch_all_quotes(
+                [item_a, item_b],
+                target_sku_ids={"sku-a"},
+                manual_quotes_path=manual,
+                delay_seconds=0,
+            )
+    b_coupang = result["sku-b"]["coupang"]
+    assert b_coupang.status == "ok"
+    assert b_coupang.total_price == 2222
+    assert b_coupang.verified is True
     assert inst.fetch.call_count == 1

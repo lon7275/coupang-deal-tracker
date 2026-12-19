@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from dataclasses import fields
 from pathlib import Path
 from typing import Any
 
@@ -10,6 +11,7 @@ from src.fetchers import now_taipei_iso
 from src.models import PlatformName, PlatformQuote, WatchItem
 
 _REQUIRED_FIELDS = ("sku_id", "platform", "total_price", "in_stock", "verified")
+_QUOTE_FIELD_NAMES = frozenset(f.name for f in fields(PlatformQuote))
 
 
 def load_manual_quotes(path: Path) -> list[PlatformQuote]:
@@ -28,9 +30,7 @@ def load_manual_quotes(path: Path) -> list[PlatformQuote]:
         if not isinstance(entry, dict):
             raise ValueError(f"Entry {idx} is not an object")
         _validate_manual_entry(entry, idx)
-        payload = dict(entry)
-        payload.setdefault("status", "ok" if entry.get("in_stock") else "oos")
-        payload.setdefault("fetched_at", now_taipei_iso())
+        payload = _quote_payload_from_entry(entry)
         quotes.append(PlatformQuote.from_dict(payload))
     return quotes
 
@@ -82,6 +82,13 @@ def export_manual_template(items: list[WatchItem], path: Path) -> None:
         json.dumps(doc, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+
+
+def _quote_payload_from_entry(entry: dict[str, Any]) -> dict[str, Any]:
+    payload = {k: v for k, v in entry.items() if k in _QUOTE_FIELD_NAMES}
+    payload.setdefault("status", "ok" if entry.get("in_stock") else "oos")
+    payload.setdefault("fetched_at", now_taipei_iso())
+    return payload
 
 
 def _validate_manual_entry(entry: dict[str, Any], idx: int) -> None:

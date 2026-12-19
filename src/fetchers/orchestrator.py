@@ -48,12 +48,15 @@ def fetch_all_quotes(
         targeted = target_sku_ids is None or item.sku_id in target_sku_ids
 
         for platform in _PLATFORM_ORDER:
+            override = manual_map.get((item.sku_id, platform))
             if not targeted:
-                item_quotes[platform] = _skipped_quote(item, platform)
+                if override:
+                    item_quotes[platform] = override
+                else:
+                    item_quotes[platform] = _skipped_quote(item, platform)
                 continue
 
             quote = fetchers[platform].fetch(item)
-            override = manual_map.get((item.sku_id, platform))
             if override and quote.status in _OVERRIDE_STATUSES:
                 quote = override
             item_quotes[platform] = quote
