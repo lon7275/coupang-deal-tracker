@@ -127,9 +127,17 @@ def evaluate_leaderboard(
                     cq, item.seed_coupang_total, item.coupang_packs, allow_oos=False
                 )
                 c_source_kind = "unverified"
-        p_per, p_total, p_packs, p_live, p_oos = _unit(
-            pq, item.seed_pchome_total, item.pchome_packs, allow_oos=False
+        # PChome product API often reports Qty 0 even when a locked SKU still
+        # has a usable regular price. Keep that verified price as today's live
+        # market quote instead of falling back to the seed.
+        p_keep_price = (
+            pq is not None and pq.verified and pq.total_price is not None
         )
+        p_per, p_total, p_packs, p_live, p_oos = _unit(
+            pq, item.seed_pchome_total, item.pchome_packs, allow_oos=p_keep_price
+        )
+        if p_keep_price:
+            p_oos = False
         m_per, m_total, m_packs, m_live, m_oos = _unit(
             mq, item.seed_momo_total, item.momo_packs, allow_oos=False
         )

@@ -154,3 +154,43 @@ def test_leaderboard_prefers_last_verified_history_over_unverified_seed() -> Non
     assert row["coupangTotal"] == 360.0
     # (43.33 - 30) / 43.33 = 30.8%, NOT fake 79.2%
     assert row["gapPct"] == 30.8
+
+
+def test_leaderboard_uses_verified_pchome_price_when_qty_zero() -> None:
+    """Qty 0 with a locked-SKU regular price must stay a live market quote."""
+    item = WatchItem(
+        sku_id="sku-052-dbbae2d2",
+        title="Apple 蘋果 iPad Pro M5 11吋 256G LTE",
+        brand="Apple",
+        flavor="iPad Pro M5 11吋 256GB LTE",
+        category="iPad",
+        threshold_pct=10,
+        pchome_url="https://24h.pchome.com.tw/prod/DYAJBU-1900K7S8Y",
+        pchome_packs=1,
+        seed_pchome_total=45900,
+        seed_coupang_total=None,
+    )
+    quotes = {
+        "sku-052-dbbae2d2": {
+            "pchome": PlatformQuote(
+                "sku-052-dbbae2d2",
+                "pchome",
+                "oos",
+                "2026-12-20T19:00:00+08:00",
+                url="https://24h.pchome.com.tw/prod/DYAJBU-1900K7S8Y",
+                total_price=46900,
+                packs=1,
+                in_stock=False,
+                verified=True,
+                raw_title="Apple iPad Pro M5 11吋 256G LTE",
+            ),
+        }
+    }
+    board = evaluate_leaderboard([item], quotes, {}, "2026-12-20", "2026-12-20 19:10")
+    row = board["items"][0]
+    assert row["pchomeTotal"] == 46900.0
+    assert row["pchomeLive"] is True
+    assert row["pchomeOos"] is False
+    assert row["marketLive"] is True
+    assert row["marketPer"] == 46900.0
+    assert board["summary"]["live_market_count"] == 1
