@@ -11,21 +11,24 @@ param(
 
 $ErrorActionPreference = "Stop"
 $RepoRoot = Split-Path -Parent $PSScriptRoot
-$PythonExe = (Get-Command python).Source
 $LogDir = Join-Path $RepoRoot "logs"
 New-Item -ItemType Directory -Force -Path $LogDir | Out-Null
 $LogFile = Join-Path $LogDir "daily.log"
+$Runner = Join-Path $PSScriptRoot "run_scheduled.ps1"
 
-$ScriptArgs = "scripts\run_daily.py --strict"
-if ($Publish) {
-    $ScriptArgs += " --publish"
+if (-not (Test-Path $Runner)) {
+    throw "Missing scheduled runner: $Runner"
 }
 
-$Cmd = "`"$PythonExe`" $ScriptArgs >> `"$LogFile`" 2>&1"
-$Action = New-ScheduledTaskAction -Execute "cmd.exe" -Argument "/c $Cmd" -WorkingDirectory $RepoRoot
+$PublishArg = if ($Publish) { " -Publish" } else { "" }
+$Action = New-ScheduledTaskAction `
+    -Execute "powershell.exe" `
+    -Argument "-NoProfile -ExecutionPolicy Bypass -File `"$Runner`"$PublishArg" `
+    -WorkingDirectory $RepoRoot
 $Trigger = New-ScheduledTaskTrigger -Daily -At $RunTime
 $Settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
 
 Register-ScheduledTask -TaskName $TaskName -Action $Action -Trigger $Trigger -Settings $Settings -Force | Out-Null
 Write-Host "Registered scheduled task '$TaskName' daily at $RunTime (Publish=$Publish)."
+Write-Host "Runner: $Runner"
 Write-Host "Logs: $LogFile"
