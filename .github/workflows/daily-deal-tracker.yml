@@ -1,0 +1,54 @@
+name: Daily deal tracker
+
+on:
+  schedule:
+    - cron: "45 9 * * *"
+      timezone: "Asia/Taipei"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-deal-tracker
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Run daily pipeline
+        env:
+          TZ: Asia/Taipei
+        run: python scripts/run_daily.py --strict
+
+      - name: Commit docs and portable history
+        env:
+          TZ: Asia/Taipei
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/ data/price_history.json
+          if git diff --cached --quiet; then
+            echo "No docs or history changes to commit."
+            exit 0
+          fi
+          stamp="$(date +"%Y-%m-%d %H:%M")"
+          git commit -m "chore(data): daily snapshot ${stamp}"
+          git push origin HEAD:main
