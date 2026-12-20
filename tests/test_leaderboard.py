@@ -119,6 +119,9 @@ def test_leaderboard_ranks_by_gap_and_renders_all_items(tmp_path: Path) -> None:
     assert "熱門商品市價價差排行" in rendered
     assert "var BOARD = {" in rendered
     assert "{{" not in rendered
+    assert "只顯示酷澎比市面" in rendered
+    assert "function isCheaper(r)" in rendered
+    assert "列出 2 款酷澎比較便宜" in rendered
 
 
 def test_leaderboard_prefers_last_verified_history_over_unverified_seed() -> None:

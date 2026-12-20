@@ -339,16 +339,19 @@ def render_leaderboard_html(
         f"酷澎 vs 市面即時價格（PChome 24h／Apple 官網／momo）熱門商品價差排行榜："
         f"共 {s['total_items']} 款、大價差（≥20%）{s['hot_gap_count']} 款{top_str}。"
     )
+    cheaper_count = sum(
+        1 for r in board.get("items") or [] if r.get("gapPct") is not None and r["gapPct"] > 0
+    )
     snapshot_line = (
         f"每日自動更新 · {s['run_timestamp']}（Asia/Taipei）· "
-        f"追蹤 {s['total_items']} 款熱門商品 · 今日市價即時抓取 {s['live_market_count']} 款"
+        f"追蹤 {s['total_items']} 款熱門商品 · 列出 {cheaper_count} 款酷澎比較便宜"
     )
 
     counts_html = "\n      ".join(
         [
             f'<span class="hot">大價差 ≥20%：{s["hot_gap_count"]} 款</span>',
             f'<span>有價差 10–19%：{s["good_gap_count"]} 款</span>',
-            f'<span>市面更便宜：{s["reverse_count"]} 款</span>',
+            f'<span>列出酷澎比較便宜：{cheaper_count} 款</span>',
             f'<span>市價即時抓取：{s["live_market_count"]}/{s["total_items"]} 款</span>',
             f'<span>酷澎即時核實：{s["live_coupang_count"]}/{s["total_items"]} 款</span>',
         ]

@@ -135,7 +135,7 @@ footer{margin-top:30px;font-size:12.5px;color:var(--dim);line-height:1.7}
 
 <main class="wrap">
   <div class="notice">
-    <b>排序方式</b>：直接依「酷澎 vs 市面即時價格（PChome 24h 單品／即時搜尋在架價、Apple 官網、momo）」價差 % 由高到低排列，不隱藏商品。標記 <b>🟢 即時抓取</b> 為今日線上實抓價格；標記 <b>🟡 參考價</b> 為遇平台反爬封鎖時沿用最近紀錄，下單前請點擊按鈕確認即時結帳價。
+    <b>列出條件</b>：只顯示酷澎比市面（PChome 24h、Apple 官網、momo）更便宜的商品，並依價差 % 由高到低排列。沒有酷澎價、同價、或市面更便宜的商品不列出。標記 <b>🟢 即時抓取</b> 為今日線上實抓價格；標記 <b>🟡 參考價</b> 為遇平台反爬封鎖時沿用最近紀錄，下單前請點擊按鈕確認即時結帳價。
   </div>
 
   <div class="controls">
@@ -145,7 +145,6 @@ footer{margin-top:30px;font-size:12.5px;color:var(--dim);line-height:1.7}
         <button type="button" data-sort="gap" aria-pressed="true">價差 % 高→低</button>
         <button type="button" data-sort="save" aria-pressed="false">省最多 NT$</button>
         <button type="button" data-sort="cp" aria-pressed="false">零食 g/NT$</button>
-        <button type="button" id="toggle-priced" aria-pressed="false">只看已有酷澎價</button>
       </div>
       <input class="search" id="search" type="search" placeholder="搜尋品牌或品名…">
     </div>
@@ -162,8 +161,14 @@ footer{margin-top:30px;font-size:12.5px;color:var(--dim);line-height:1.7}
 var BOARD = {{BOARD_JSON}};
 var currentTab = "全部";
 var currentSort = "gap";
-var onlyWithCoupang = false;
 var searchQuery = "";
+
+function isCheaper(r){
+  return r.gapPct!=null && r.gapPct>0;
+}
+function cheaperItems(){
+  return BOARD.items.filter(isCheaper);
+}
 
 function esc(s){
   return String(s==null?"":s).replace(/[&<>"']/g,function(ch){
@@ -264,8 +269,10 @@ function cardHtml(r, rank){
     + '</li>';
 }
 function render(){
+  var cheaper = cheaperItems();
   document.getElementById("tabs").innerHTML = BOARD.tabs.map(function(t){
-    return '<button type="button" role="tab" aria-selected="'+(t.key===currentTab)+'" data-tab="'+esc(t.key)+'">'+esc(t.key)+' '+t.count+'</button>';
+    var count = cheaper.filter(function(r){return !t.cats || t.cats.indexOf(r.category)>=0;}).length;
+    return '<button type="button" role="tab" aria-selected="'+(t.key===currentTab)+'" data-tab="'+esc(t.key)+'">'+esc(t.key)+' '+count+'</button>';
   }).join("");
   Array.prototype.forEach.call(document.querySelectorAll("#tabs button"), function(btn){
     btn.addEventListener("click", function(){ currentTab = btn.getAttribute("data-tab"); render(); });
@@ -273,9 +280,8 @@ function render(){
 
   var tab = BOARD.tabs.filter(function(t){return t.key===currentTab;})[0];
   var q = searchQuery.trim().toLowerCase();
-  var list = BOARD.items.filter(function(r){
+  var list = cheaper.filter(function(r){
     if(tab && tab.cats && tab.cats.indexOf(r.category)<0) return false;
-    if(onlyWithCoupang && r.coupangPer==null) return false;
     if(q && (r.title+" "+r.brand+" "+r.flavor+" "+r.category).toLowerCase().indexOf(q)<0) return false;
     return true;
   });
@@ -304,11 +310,6 @@ Array.prototype.forEach.call(document.querySelectorAll("#sort-bar button[data-so
     });
     render();
   });
-});
-document.getElementById("toggle-priced").addEventListener("click", function(){
-  onlyWithCoupang = !onlyWithCoupang;
-  this.setAttribute("aria-pressed", String(onlyWithCoupang));
-  render();
 });
 document.getElementById("search").addEventListener("input", function(e){
   searchQuery = e.target.value || "";
