@@ -243,3 +243,64 @@ class PriceStorage:
                 "SELECT summary_json FROM run_logs ORDER BY run_date DESC LIMIT 1"
             ).fetchone()
         return json.loads(row["summary_json"]) if row else None
+
+    def has_history(self) -> bool:
+        """Return True when daily_history already contains at least one point."""
+        with self._connect() as conn:
+            row = conn.execute("SELECT 1 FROM daily_history LIMIT 1").fetchone()
+        return row is not None
+
+    def export_history_by_sku(self, limit: int = 30) -> dict[str, list[dict[str, Any]]]:
+        """Return up to `limit` most recent points per SKU, oldest -> newest."""
+        with self._connect() as conn:
+            sku_rows = conn.execute(
+                "SELECT DISTINCT sku_id FROM daily_history ORDER BY sku_id"
+            ).fetchall()
+        return {row["sku_id"]: self.get_history(row["sku_id"], limit=limit) for row in sku_rows}
+
+    def get_last_verified_quotes(self) -> list[dict[str, Any]]:
+        """Return the newest verified quote for each SKU/platform pair."""
+        with self._connect() as conn:
+            rows = conn.execute(
+                """
+                SELECT q.*
+                FROM quotes q
+                INNER JOIN (
+                    SELECT sku_id, platform, MAX(run_date) AS run_date
+                    FROM quotes
+                    WHERE verified = 1
+                    GROUP BY sku_id, platform
+                ) latest
+                    ON q.sku_id = latest.sku_id
+                    AND q.platform = latest.platform
+                    AND q.run_date = latest.run_date
+                WHERE q.verified = 1
+                ORDER BY q.sku_id, q.platform
+                """
+            ).fetchall()
+        quotes: list[dict[str, Any]] = []
+        for row in rows:
+            quotes.append(
+                {
+                    "runDate": row["run_date"],
+                    "sku_id": row["sku_id"],
+                    "platform": row["platform"],
+                    "status": row["status"],
+                    "fetched_at": row["fetched_at"],
+                    "url": row["url"],
+                    "total_price": row["total_price"],
+                    "packs": row["packs"],
+                    "in_stock": None if row["in_stock"] is None else bool(row["in_stock"]),
+                    "verified": True,
+                    "rating": row["rating"],
+                    "review_count": row["review_count"],
+                    "sales_rank": row["sales_rank"],
+                    "expiry_date": row["expiry_date"],
+                    "wow_total": row["wow_total"],
+                    "seller_type": row["seller_type"],
+                    "warranty_note": row["warranty_note"],
+                    "raw_title": row["raw_title"],
+                    "error": row["error"],
+                }
+            )
+        return quotes

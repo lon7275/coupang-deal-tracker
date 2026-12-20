@@ -6,6 +6,7 @@
 - `config/watchlist.json`：追蹤商品種子主檔與類別門檻
 - `src/models.py`：共用資料契約（`WatchItem`、`PlatformQuote`、`HistoryPoint`、`RunSummary`、`DailyPayload`）
 - `src/storage.py`：本機 SQLite 歷史庫（防降級覆蓋保護）
+- `data/price_history.json`：可提交的 30 日價格歷史與最近核實報價；雲端 runner 在沒有 `prices.db` 時由此還原
 - `src/fetchers/`：各平台抓價模組與人工核實匯入
 - `src/rules.py`：比價規則引擎、娃娃機適合度與排除判定
 - `src/render.py`＋`templates/index.html`：靜態公開網頁建置

@@ -66,6 +66,46 @@ def test_storage_history_ordering_and_no_downgrade(tmp_path: Path) -> None:
     assert history[-1]["verified"] is True
 
 
+def test_storage_exports_history_and_last_verified_quotes(tmp_path: Path) -> None:
+    store = PriceStorage(tmp_path / "prices.db")
+    store.save_history_point(
+        "sku-001",
+        HistoryPoint("2026-12-18", 1000, 1290, 1290, 1290, 22.5, True),
+    )
+    store.save_quote(
+        "2026-12-18",
+        PlatformQuote(
+            sku_id="sku-001",
+            platform="coupang",
+            status="ok",
+            fetched_at="2026-12-18T10:00:00+08:00",
+            total_price=1000,
+            packs=1,
+            in_stock=True,
+            verified=True,
+        ),
+    )
+    store.save_quote(
+        "2026-12-19",
+        PlatformQuote(
+            sku_id="sku-001",
+            platform="coupang",
+            status="blocked",
+            fetched_at="2026-12-19T10:00:00+08:00",
+            verified=False,
+            error="HTTP 403",
+        ),
+    )
+
+    exported = store.export_history_by_sku(limit=30)
+    assert exported["sku-001"][0]["runDate"] == "2026-12-18"
+    last_verified = store.get_last_verified_quotes()
+    assert len(last_verified) == 1
+    assert last_verified[0]["runDate"] == "2026-12-18"
+    assert last_verified[0]["total_price"] == 1000
+    assert store.has_history() is True
+
+
 def test_storage_run_summary(tmp_path: Path) -> None:
     store = PriceStorage(tmp_path / "prices.db")
     summary = RunSummary(

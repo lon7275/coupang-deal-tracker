@@ -18,44 +18,11 @@ from src.fetchers.manual_import import export_manual_template
 from src.fetchers.orchestrator import fetch_all_quotes
 from src.leaderboard import evaluate_leaderboard, render_leaderboard_html
 from src.models import HistoryPoint, PlatformQuote, RunSummary
+from src.portable_history import restore_history_if_needed, write_portable_history
 from src.render import render_html
 from src.rules import evaluate_daily, select_verification_targets
 from src.storage import PriceStorage
 from src.watchlist import load_watchlist, load_watchlist_config
-
-
-def bootstrap_history_from_golden(storage: PriceStorage, golden_path: Path) -> int:
-    """Seed SQLite daily_history from golden_snapshot.json if DB has no history yet."""
-    if not golden_path.is_file():
-        return 0
-    items = load_watchlist()
-    if any(storage.get_history(it.sku_id, limit=1) for it in items):
-        return 0
-
-    raw = json.loads(golden_path.read_text(encoding="utf-8")).get("data", {})
-    golden_flat = (
-        raw.get("deals", [])
-        + raw.get("reverse", [])
-        + raw.get("claw", [])
-        + raw.get("candidates", [])
-    )
-    inserted = 0
-    for item, g in zip(items, golden_flat):
-        for pt in g.get("history", []):
-            storage.save_history_point(
-                item.sku_id,
-                HistoryPoint(
-                    runDate=pt["runDate"],
-                    coupangPer=pt.get("coupangPer"),
-                    momoPer=pt.get("momoPer"),
-                    pchomePer=pt.get("pchomePer"),
-                    refPer=pt.get("refPer"),
-                    discountPct=pt.get("discountPct"),
-                    verified=bool(pt.get("verified", False)),
-                ),
-            )
-            inserted += 1
-    return inserted
 
 
 def run_pipeline(
@@ -65,6 +32,9 @@ def run_pipeline(
     output_json: Path = ROOT / "docs" / "data.json",
     report_path: Path = ROOT / "data" / "last_run_report.json",
     manual_quotes_path: Path | None = ROOT / "data" / "manual_quotes.json",
+    history_path: Path = ROOT / "data" / "price_history.json",
+    docs_json_path: Path | None = None,
+    golden_path: Path = ROOT / "data" / "golden_snapshot.json",
     export_template_path: Path | None = None,
     mode: str = "leaderboard",
     fetch_all: bool = True,
@@ -81,7 +51,13 @@ def run_pipeline(
     cfg = load_watchlist_config()
     items = load_watchlist()
     storage = PriceStorage(db_path)
-    bootstrapped = bootstrap_history_from_golden(storage, ROOT / "data" / "golden_snapshot.json")
+    bootstrapped, history_source = restore_history_if_needed(
+        storage,
+        portable_path=history_path,
+        docs_json_path=docs_json_path or output_json,
+        golden_path=golden_path,
+        items=items,
+    )
 
     if export_template_path is not None:
         export_manual_template(items, export_template_path)
@@ -231,10 +207,13 @@ def run_pipeline(
         "run_date": run_date,
         "run_timestamp": run_timestamp,
         "bootstrapped_history_points": bootstrapped,
+        "history_source": history_source,
         "skipped_overwrite": skipped_overwrite,
         "output_html": str(output_html),
         "summary": summary_dict,
     }
+    write_portable_history(history_path, storage, updated_at=run_timestamp)
+    report["history_path"] = str(history_path)
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     return report
@@ -242,7 +221,11 @@ def run_pipeline(
 
 def publish_docs_to_git(run_timestamp: str) -> bool:
     """Stage docs/ and push to origin main if there are changes."""
-    subprocess.run(["git", "add", "docs/index.html", "docs/data.json", "docs/.nojekyll"], cwd=ROOT, check=True)
+    subprocess.run(
+        ["git", "add", "docs/index.html", "docs/data.json", "docs/.nojekyll", "data/price_history.json"],
+        cwd=ROOT,
+        check=True,
+    )
     diff = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT)
     if diff.returncode == 0:
         return False
