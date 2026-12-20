@@ -143,7 +143,14 @@ class PChomeFetcher(PlatformFetcher):
             if regular is not None:
                 base.total_price = regular
 
-            base.status = "ok" if base.in_stock else "oos"
+            # Qty 0 is common on the product API even when a regular price exists.
+            # Keep the locked SKU and its price; stock is reported separately.
+            if regular is not None and regular > 0:
+                base.status = "ok" if base.in_stock else "oos"
+            else:
+                base.status = "oos" if not base.in_stock else "error"
+                if base.status == "error":
+                    base.error = "PChome product API returned no usable regular price"
             return base
         except requests.RequestException as exc:
             base.status = "error"

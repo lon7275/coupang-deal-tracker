@@ -101,6 +101,7 @@ def test_pchome_fetcher_oos() -> None:
     assert q.status == "oos"
     assert q.in_stock is False
     assert q.verified is True
+    assert q.total_price == 99
 
 
 def test_pchome_fetcher_malformed_jsonp() -> None:

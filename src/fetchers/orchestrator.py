@@ -20,6 +20,23 @@ _PLATFORM_ORDER: tuple[PlatformName, ...] = ("coupang", "momo", "pchome", "apple
 _OVERRIDE_STATUSES = frozenset({"blocked", "error", "skipped"})
 
 
+def pchome_quote_has_usable_price(quote: PlatformQuote) -> bool:
+    """True when the locked PChome SKU returned a regular selling price."""
+    return quote.total_price is not None and float(quote.total_price) > 0
+
+
+def should_fallback_pchome_search(item: WatchItem, quote: PlatformQuote) -> bool:
+    """Search only when the locked URL is missing, gone, or has no usable price.
+
+    Qty 0 with a regular price is not a reason to replace the locked SKU.
+    """
+    if pchome_quote_has_usable_price(quote) and quote.status in ("ok", "oos"):
+        return False
+    if not item.pchome_url or quote.status in ("skipped", "not_found"):
+        return True
+    return not pchome_quote_has_usable_price(quote)
+
+
 def fetch_all_quotes(
     items: list[WatchItem],
     target_sku_ids: set[str] | None = None,
@@ -63,7 +80,7 @@ def fetch_all_quotes(
             if (
                 platform == "pchome"
                 and enable_pchome_search_fallback
-                and quote.status in ("oos", "skipped", "not_found")
+                and should_fallback_pchome_search(item, quote)
             ):
                 fallback = pchome_search.search_market_quote(item)
                 if fallback.status == "ok":
