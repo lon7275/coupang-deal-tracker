@@ -1,13 +1,13 @@
 {
   "mode": "leaderboard",
   "summary": {
-    "run_date": "2026-12-19",
-    "run_timestamp": "2026-12-19 23:24",
+    "run_date": "2026-12-20",
+    "run_timestamp": "2026-12-20 19:10",
     "total_items": 68,
-    "hot_gap_count": 11,
-    "good_gap_count": 6,
-    "reverse_count": 3,
-    "live_market_count": 60,
+    "hot_gap_count": 12,
+    "good_gap_count": 5,
+    "reverse_count": 2,
+    "live_market_count": 64,
     "live_coupang_count": 1,
     "blocked_count": 83,
     "max_gap_pct": 49.2,
@@ -80,7 +80,7 @@
       "coupangUrl": "https://www.tw.coupang.com/products/294273295564810?itemId=286006540468229&vendorItemId=286005571600384",
       "coupangLive": true,
       "coupangSourceKind": "live",
-      "coupangRefDate": "2026-12-19",
+      "coupangRefDate": "2026-12-20",
       "coupangBlocked": false,
       "coupangOos": false,
       "marketSource": "pchome",
@@ -149,6 +149,15 @@
           "refPer": 59.0,
           "discountPct": 49.2,
           "verified": true
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 30.0,
+          "momoPer": 31.0,
+          "pchomePer": 59.0,
+          "refPer": 59.0,
+          "discountPct": 49.2,
+          "verified": true
         }
       ]
     },
@@ -179,7 +188,7 @@
       "marketSourceLabel": "PChome 24h",
       "marketPer": 419.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DCACQS-A900HQJLM",
-      "marketTitle": "Anker 授權直營 A82E2 超軟充電線 Type-C 240W 1.8m(黑白/Type-C充電線/安卓/iPhone17/16/筆電/Switch)",
+      "marketTitle": "Anker  240W Type-C 超軟充電線-1.8m",
       "marketLive": true,
       "pchomePer": 419.0,
       "pchomeTotal": 419.0,
@@ -241,6 +250,15 @@
           "refPer": 419.0,
           "discountPct": 35.8,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 269.0,
+          "momoPer": 269.0,
+          "pchomePer": 419.0,
+          "refPer": 419.0,
+          "discountPct": 35.8,
+          "verified": false
         }
       ]
     },
@@ -271,7 +289,7 @@
       "marketSourceLabel": "PChome 24h",
       "marketPer": 43.33,
       "marketUrl": "https://24h.pchome.com.tw/prod/DBACVN-A900K0MK1",
-      "marketTitle": "義美 小泡芙(藍莓/香焙咖啡)57g*12包/組",
+      "marketTitle": "【義美】小泡芙(藍莓/香焙咖啡)57g*12包/組",
       "marketLive": true,
       "pchomePer": 43.33,
       "pchomeTotal": 520.0,
@@ -332,6 +350,116 @@
           "pchomePer": 43.33,
           "refPer": 43.33,
           "discountPct": 30.8,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 30.0,
+          "momoPer": null,
+          "pchomePer": 43.33,
+          "refPer": 43.33,
+          "discountPct": 30.8,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "skuId": "sku-007-ce92d862",
+      "title": "可樂果 mini蒜小辣 50g 20包",
+      "brand": "可樂果",
+      "flavor": "mini蒜小辣",
+      "category": "餅乾",
+      "isSnack": true,
+      "grams": 50,
+      "gPerNtd": 2.62,
+      "clawScore": 65,
+      "tier": "hot",
+      "gapPct": 23.8,
+      "savePer": 5.95,
+      "saveTotal": 119.0,
+      "coupangPer": 19.05,
+      "coupangTotal": 381.0,
+      "coupangPacks": 20,
+      "coupangUrl": "https://www.tw.coupang.com/products/658521792036878?itemId=658521833914429&vendorItemId=658521833914415",
+      "coupangLive": false,
+      "coupangSourceKind": "history_verified",
+      "coupangRefDate": "2026-12-18",
+      "coupangBlocked": true,
+      "coupangOos": false,
+      "marketSource": "pchome",
+      "marketSourceLabel": "PChome 24h",
+      "marketPer": 25.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DBAC23-A900HLKUQ",
+      "marketTitle": "可樂果MiNi系列 (口味任選)",
+      "marketLive": true,
+      "pchomePer": 25.0,
+      "pchomeTotal": 100.0,
+      "pchomePacks": 4,
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DBAC23-A900HLKUQ",
+      "pchomeLive": true,
+      "pchomeOos": false,
+      "momoPer": null,
+      "momoTotal": null,
+      "momoPacks": 1,
+      "momoUrl": null,
+      "momoLive": false,
+      "applePer": null,
+      "appleUrl": null,
+      "appleLive": false,
+      "appleGapPct": null,
+      "history": [
+        {
+          "runDate": "2026-12-15",
+          "coupangPer": 14.05,
+          "momoPer": null,
+          "pchomePer": 25.0,
+          "refPer": 25.0,
+          "discountPct": 43.8,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-16",
+          "coupangPer": 14.05,
+          "momoPer": null,
+          "pchomePer": 25.0,
+          "refPer": 25.0,
+          "discountPct": 43.8,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-17",
+          "coupangPer": 14.05,
+          "momoPer": null,
+          "pchomePer": 25.0,
+          "refPer": 25.0,
+          "discountPct": 43.8,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-18",
+          "coupangPer": 19.05,
+          "momoPer": 25.0,
+          "pchomePer": 25.0,
+          "refPer": 25.0,
+          "discountPct": 23.8,
+          "verified": true
+        },
+        {
+          "runDate": "2026-12-19",
+          "coupangPer": 19.05,
+          "momoPer": null,
+          "pchomePer": 21.78,
+          "refPer": 21.78,
+          "discountPct": 12.5,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 19.05,
+          "momoPer": null,
+          "pchomePer": 25.0,
+          "refPer": 25.0,
+          "discountPct": 23.8,
           "verified": false
         }
       ]
@@ -419,6 +547,15 @@
         },
         {
           "runDate": "2026-12-19",
+          "coupangPer": 23900.0,
+          "momoPer": 26505.0,
+          "pchomePer": 30900.0,
+          "refPer": 30900.0,
+          "discountPct": 22.7,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": 23900.0,
           "momoPer": 26505.0,
           "pchomePer": 30900.0,
@@ -517,6 +654,15 @@
           "refPer": 1750.0,
           "discountPct": 21.0,
           "verified": true
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 1383.0,
+          "momoPer": 1750.0,
+          "pchomePer": 1790.0,
+          "refPer": 1790.0,
+          "discountPct": 22.7,
+          "verified": false
         }
       ]
     },
@@ -573,6 +719,15 @@
           "refPer": null,
           "discountPct": null,
           "verified": true
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 11.5,
+          "momoPer": null,
+          "pchomePer": 14.88,
+          "refPer": 14.88,
+          "discountPct": 22.7,
+          "verified": false
         }
       ]
     },
@@ -604,13 +759,13 @@
       "marketPer": 97900.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DYAJFE-A900KMY6I",
       "marketTitle": "MacBook Pro 14 M5 Pro 晶片 PROLED XDR display 15核心 CPU、16核心 GPU、24GB 統一記憶體、1TB SSD",
-      "marketLive": false,
+      "marketLive": true,
       "pchomePer": 97900.0,
       "pchomeTotal": 97900.0,
       "pchomePacks": 1,
       "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJFE-A900KMY6I",
-      "pchomeLive": false,
-      "pchomeOos": true,
+      "pchomeLive": true,
+      "pchomeOos": false,
       "momoPer": null,
       "momoTotal": null,
       "momoPacks": 1,
@@ -659,6 +814,15 @@
         },
         {
           "runDate": "2026-12-19",
+          "coupangPer": 80999.0,
+          "momoPer": null,
+          "pchomePer": 97900.0,
+          "refPer": 97900.0,
+          "discountPct": 17.3,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": 80999.0,
           "momoPer": null,
           "pchomePer": 97900.0,
@@ -757,6 +921,15 @@
           "refPer": 8900.0,
           "discountPct": 15.9,
           "verified": true
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 7489.0,
+          "momoPer": 8900.0,
+          "pchomePer": null,
+          "refPer": 8900.0,
+          "discountPct": 15.9,
+          "verified": false
         }
       ]
     },
@@ -783,17 +956,17 @@
       "coupangRefDate": "2026-12-18",
       "coupangBlocked": true,
       "coupangOos": false,
-      "marketSource": "momo",
-      "marketSourceLabel": "momo",
+      "marketSource": "pchome",
+      "marketSourceLabel": "PChome 24h",
       "marketPer": 19.92,
-      "marketUrl": "https://www.momoshop.com.tw/product/7411238",
-      "marketTitle": null,
-      "marketLive": false,
-      "pchomePer": null,
-      "pchomeTotal": null,
-      "pchomePacks": 1,
-      "pchomeUrl": null,
-      "pchomeLive": false,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DBAC02-A900HERMG",
+      "marketTitle": "Lay's 樂事 樂事&波樂&大波浪洋芋片系列12包/箱裝(原味/海苔/香濃起司/青檸/厚牛/肋排/雞腿/東京照燒/椒香嫩雞)",
+      "marketLive": true,
+      "pchomePer": 19.92,
+      "pchomeTotal": 239.0,
+      "pchomePacks": 12,
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DBAC02-A900HERMG",
+      "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": 19.92,
       "momoTotal": 239.0,
@@ -846,6 +1019,15 @@
           "coupangPer": 17.42,
           "momoPer": 19.92,
           "pchomePer": null,
+          "refPer": 19.92,
+          "discountPct": 12.6,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 17.42,
+          "momoPer": 19.92,
+          "pchomePer": 19.92,
           "refPer": 19.92,
           "discountPct": 12.6,
           "verified": false
@@ -941,97 +1123,14 @@
           "refPer": 19.92,
           "discountPct": 12.6,
           "verified": false
-        }
-      ]
-    },
-    {
-      "skuId": "sku-007-ce92d862",
-      "title": "可樂果 mini蒜小辣 50g 20包",
-      "brand": "可樂果",
-      "flavor": "mini蒜小辣",
-      "category": "餅乾",
-      "isSnack": true,
-      "grams": 50,
-      "gPerNtd": 2.62,
-      "clawScore": 65,
-      "tier": "good",
-      "gapPct": 12.5,
-      "savePer": 2.73,
-      "saveTotal": 55.0,
-      "coupangPer": 19.05,
-      "coupangTotal": 381.0,
-      "coupangPacks": 20,
-      "coupangUrl": "https://www.tw.coupang.com/products/658521792036878?itemId=658521833914429&vendorItemId=658521833914415",
-      "coupangLive": false,
-      "coupangSourceKind": "history_verified",
-      "coupangRefDate": "2026-12-18",
-      "coupangBlocked": true,
-      "coupangOos": false,
-      "marketSource": "pchome",
-      "marketSourceLabel": "PChome 24h",
-      "marketPer": 21.78,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DBARHH-A900HO0DH",
-      "marketTitle": "【可樂果+卡迪那】可樂果MiNi濃蒜口味+卡迪那小德薯濃厚茄汁口味 MiNi經典美味雙享組774g 共18包",
-      "marketLive": true,
-      "pchomePer": 21.78,
-      "pchomeTotal": 392.0,
-      "pchomePacks": 18,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DBARHH-A900HO0DH",
-      "pchomeLive": true,
-      "pchomeOos": false,
-      "momoPer": null,
-      "momoTotal": null,
-      "momoPacks": 1,
-      "momoUrl": null,
-      "momoLive": false,
-      "applePer": null,
-      "appleUrl": null,
-      "appleLive": false,
-      "appleGapPct": null,
-      "history": [
-        {
-          "runDate": "2026-12-15",
-          "coupangPer": 14.05,
-          "momoPer": null,
-          "pchomePer": 25.0,
-          "refPer": 25.0,
-          "discountPct": 43.8,
-          "verified": false
         },
         {
-          "runDate": "2026-12-16",
-          "coupangPer": 14.05,
-          "momoPer": null,
-          "pchomePer": 25.0,
-          "refPer": 25.0,
-          "discountPct": 43.8,
-          "verified": false
-        },
-        {
-          "runDate": "2026-12-17",
-          "coupangPer": 14.05,
-          "momoPer": null,
-          "pchomePer": 25.0,
-          "refPer": 25.0,
-          "discountPct": 43.8,
-          "verified": false
-        },
-        {
-          "runDate": "2026-12-18",
-          "coupangPer": 19.05,
-          "momoPer": 25.0,
-          "pchomePer": 25.0,
-          "refPer": 25.0,
-          "discountPct": 23.8,
-          "verified": true
-        },
-        {
-          "runDate": "2026-12-19",
-          "coupangPer": 19.05,
-          "momoPer": null,
-          "pchomePer": 21.78,
-          "refPer": 21.78,
-          "discountPct": 12.5,
+          "runDate": "2026-12-20",
+          "coupangPer": 17.42,
+          "momoPer": 19.92,
+          "pchomePer": null,
+          "refPer": 19.92,
+          "discountPct": 12.6,
           "verified": false
         }
       ]
@@ -1063,7 +1162,7 @@
       "marketSourceLabel": "PChome 24h",
       "marketPer": 6599.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DYAJCH-1900JLHPE",
-      "marketTitle": "Apple 蘋果 AirPods Pro 3",
+      "marketTitle": "AirPods Pro 3",
       "marketLive": true,
       "pchomePer": 6599.0,
       "pchomeTotal": 6599.0,
@@ -1107,6 +1206,116 @@
           "refPer": 7490.0,
           "discountPct": 16.6,
           "verified": true
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 6250.0,
+          "momoPer": 7490.0,
+          "pchomePer": 6599.0,
+          "refPer": 6599.0,
+          "discountPct": 5.3,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "skuId": "sku-003-9f80b488",
+      "title": "Apple 台灣公司貨 2025 MagSafe 充電器 1m 白色",
+      "brand": "Apple",
+      "flavor": "MagSafe 充電器 原廠・1 公尺 白色",
+      "category": "Apple 生態",
+      "isSnack": false,
+      "grams": null,
+      "gPerNtd": null,
+      "clawScore": null,
+      "tier": "close",
+      "gapPct": 1.1,
+      "savePer": 11.0,
+      "saveTotal": 11.0,
+      "coupangPer": 988.0,
+      "coupangTotal": 988.0,
+      "coupangPacks": 1,
+      "coupangUrl": "https://www.tw.coupang.com/products/499795261095949?itemId=600586059694080&vendorItemId=600586055483396",
+      "coupangLive": false,
+      "coupangSourceKind": "history_verified",
+      "coupangRefDate": "2026-12-19",
+      "coupangBlocked": true,
+      "coupangOos": false,
+      "marketSource": "pchome",
+      "marketSourceLabel": "PChome 24h",
+      "marketPer": 999.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJD2-1900JI7G4",
+      "marketTitle": "MagSafe 充電器 (1 公尺)",
+      "marketLive": true,
+      "pchomePer": 999.0,
+      "pchomeTotal": 999.0,
+      "pchomePacks": 1,
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJD2-1900JI7G4",
+      "pchomeLive": true,
+      "pchomeOos": false,
+      "momoPer": 1290.0,
+      "momoTotal": 1290.0,
+      "momoPacks": 1,
+      "momoUrl": "https://www.momoshop.com.tw/product/14994055",
+      "momoLive": false,
+      "applePer": 1290.0,
+      "appleUrl": "https://www.apple.com/tw/shop/product/mgd74ta/a/magsafe-%E5%85%85%E9%9B%BB%E5%99%A8-1-%E5%85%AC%E5%B0%BA",
+      "appleLive": true,
+      "appleGapPct": 23.4,
+      "history": [
+        {
+          "runDate": "2026-12-15",
+          "coupangPer": 899.0,
+          "momoPer": 1111.0,
+          "pchomePer": 999.0,
+          "refPer": 999.0,
+          "discountPct": 10.0,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-16",
+          "coupangPer": 899.0,
+          "momoPer": 1111.0,
+          "pchomePer": 999.0,
+          "refPer": 999.0,
+          "discountPct": 10.0,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-17",
+          "coupangPer": 988.0,
+          "momoPer": 1290.0,
+          "pchomePer": 999.0,
+          "refPer": 999.0,
+          "discountPct": 1.1,
+          "verified": true
+        },
+        {
+          "runDate": "2026-12-18",
+          "coupangPer": 988.0,
+          "momoPer": 1290.0,
+          "pchomePer": 999.0,
+          "refPer": 999.0,
+          "discountPct": 1.1,
+          "verified": true
+        },
+        {
+          "runDate": "2026-12-19",
+          "coupangPer": 988.0,
+          "momoPer": 1290.0,
+          "pchomePer": 999.0,
+          "refPer": 999.0,
+          "discountPct": 1.1,
+          "verified": true
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 988.0,
+          "momoPer": 1290.0,
+          "pchomePer": 999.0,
+          "refPer": 999.0,
+          "discountPct": 1.1,
+          "verified": false
         }
       ]
     },
@@ -1193,6 +1402,15 @@
         },
         {
           "runDate": "2026-12-19",
+          "coupangPer": 23.75,
+          "momoPer": 24.67,
+          "pchomePer": 23.75,
+          "refPer": 23.75,
+          "discountPct": 0.0,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": 23.75,
           "momoPer": 24.67,
           "pchomePer": 23.75,
@@ -1291,98 +1509,15 @@
           "refPer": 16.63,
           "discountPct": -8.2,
           "verified": false
-        }
-      ]
-    },
-    {
-      "skuId": "sku-003-9f80b488",
-      "title": "Apple 台灣公司貨 2025 MagSafe 充電器 1m 白色",
-      "brand": "Apple",
-      "flavor": "MagSafe 充電器 原廠・1 公尺 白色",
-      "category": "Apple 生態",
-      "isSnack": false,
-      "grams": null,
-      "gPerNtd": null,
-      "clawScore": null,
-      "tier": "reverse",
-      "gapPct": -9.9,
-      "savePer": -89.0,
-      "saveTotal": -89.0,
-      "coupangPer": 988.0,
-      "coupangTotal": 988.0,
-      "coupangPacks": 1,
-      "coupangUrl": "https://www.tw.coupang.com/products/499795261095949?itemId=600586059694080&vendorItemId=600586055483396",
-      "coupangLive": false,
-      "coupangSourceKind": "history_verified",
-      "coupangRefDate": "2026-12-19",
-      "coupangBlocked": true,
-      "coupangOos": false,
-      "marketSource": "pchome",
-      "marketSourceLabel": "PChome 24h",
-      "marketPer": 899.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DYCB3W-A900IYW00",
-      "marketTitle": "Ahead 領導者 Qi2三合一無線充電器 MagSafe iPhone手機/ AirPods耳機/ Apple Watch 無線快充",
-      "marketLive": true,
-      "pchomePer": 899.0,
-      "pchomeTotal": 899.0,
-      "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYCB3W-A900IYW00",
-      "pchomeLive": true,
-      "pchomeOos": false,
-      "momoPer": 1290.0,
-      "momoTotal": 1290.0,
-      "momoPacks": 1,
-      "momoUrl": "https://www.momoshop.com.tw/product/14994055",
-      "momoLive": false,
-      "applePer": 1290.0,
-      "appleUrl": "https://www.apple.com/tw/shop/product/mgd74ta/a/magsafe-%E5%85%85%E9%9B%BB%E5%99%A8-1-%E5%85%AC%E5%B0%BA",
-      "appleLive": true,
-      "appleGapPct": 23.4,
-      "history": [
+        },
         {
-          "runDate": "2026-12-15",
-          "coupangPer": 899.0,
-          "momoPer": 1111.0,
-          "pchomePer": 999.0,
-          "refPer": 999.0,
-          "discountPct": 10.0,
+          "runDate": "2026-12-20",
+          "coupangPer": 18.0,
+          "momoPer": 16.63,
+          "pchomePer": null,
+          "refPer": 16.63,
+          "discountPct": -8.2,
           "verified": false
-        },
-        {
-          "runDate": "2026-12-16",
-          "coupangPer": 899.0,
-          "momoPer": 1111.0,
-          "pchomePer": 999.0,
-          "refPer": 999.0,
-          "discountPct": 10.0,
-          "verified": false
-        },
-        {
-          "runDate": "2026-12-17",
-          "coupangPer": 988.0,
-          "momoPer": 1290.0,
-          "pchomePer": 999.0,
-          "refPer": 999.0,
-          "discountPct": 1.1,
-          "verified": true
-        },
-        {
-          "runDate": "2026-12-18",
-          "coupangPer": 988.0,
-          "momoPer": 1290.0,
-          "pchomePer": 999.0,
-          "refPer": 999.0,
-          "discountPct": 1.1,
-          "verified": true
-        },
-        {
-          "runDate": "2026-12-19",
-          "coupangPer": 988.0,
-          "momoPer": 1290.0,
-          "pchomePer": 999.0,
-          "refPer": 999.0,
-          "discountPct": 1.1,
-          "verified": true
         }
       ]
     },
@@ -1413,7 +1548,7 @@
       "marketSourceLabel": "PChome 24h",
       "marketPer": 43.33,
       "marketUrl": "https://24h.pchome.com.tw/prod/DBACVN-A900K0MK1",
-      "marketTitle": "義美 小泡芙(藍莓/香焙咖啡)57g*12包/組",
+      "marketTitle": "【義美】小泡芙(藍莓/香焙咖啡)57g*12包/組",
       "marketLive": true,
       "pchomePer": 43.33,
       "pchomeTotal": 520.0,
@@ -1451,6 +1586,15 @@
         },
         {
           "runDate": "2026-12-19",
+          "coupangPer": 22.25,
+          "momoPer": null,
+          "pchomePer": 43.33,
+          "refPer": 43.33,
+          "discountPct": 48.6,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": 22.25,
           "momoPer": null,
           "pchomePer": 43.33,
@@ -1549,6 +1693,15 @@
           "refPer": 39.0,
           "discountPct": 46.2,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 21.0,
+          "momoPer": 31.0,
+          "pchomePer": 39.0,
+          "refPer": 39.0,
+          "discountPct": 46.2,
+          "verified": false
         }
       ]
     },
@@ -1635,6 +1788,15 @@
         },
         {
           "runDate": "2026-12-19",
+          "coupangPer": 12.17,
+          "momoPer": 19.92,
+          "pchomePer": 19.92,
+          "refPer": 19.92,
+          "discountPct": 38.9,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": 12.17,
           "momoPer": 19.92,
           "pchomePer": 19.92,
@@ -1733,6 +1895,15 @@
           "refPer": 19.92,
           "discountPct": 38.9,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 12.17,
+          "momoPer": 19.92,
+          "pchomePer": 19.92,
+          "refPer": 19.92,
+          "discountPct": 38.9,
+          "verified": false
         }
       ]
     },
@@ -1825,6 +1996,15 @@
           "refPer": 19.92,
           "discountPct": 37.2,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 12.5,
+          "momoPer": 19.92,
+          "pchomePer": null,
+          "refPer": 19.92,
+          "discountPct": 37.2,
+          "verified": false
         }
       ]
     },
@@ -1839,9 +2019,9 @@
       "gPerNtd": null,
       "clawScore": null,
       "tier": "good",
-      "gapPct": 15.8,
-      "savePer": 3775.0,
-      "saveTotal": 3775.0,
+      "gapPct": 19.2,
+      "savePer": 4775.0,
+      "saveTotal": 4775.0,
       "coupangPer": 20125.0,
       "coupangTotal": 20125.0,
       "coupangPacks": 1,
@@ -1853,12 +2033,12 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 23900.0,
+      "marketPer": 24900.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DYAJF2-1900K7A2W",
-      "marketTitle": "Apple 蘋果 iPad Air 11吋 M4 128G WiFi",
+      "marketTitle": "iPad Air 11吋 M4 128G WiFi",
       "marketLive": true,
-      "pchomePer": 23900.0,
-      "pchomeTotal": 23900.0,
+      "pchomePer": 24900.0,
+      "pchomeTotal": 24900.0,
       "pchomePacks": 1,
       "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJF2-1900K7A2W",
       "pchomeLive": true,
@@ -1917,6 +2097,15 @@
           "refPer": 23900.0,
           "discountPct": 15.8,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 20125.0,
+          "momoPer": null,
+          "pchomePer": 24900.0,
+          "refPer": 24900.0,
+          "discountPct": 19.2,
+          "verified": false
         }
       ]
     },
@@ -1947,7 +2136,7 @@
       "marketSourceLabel": "PChome 24h",
       "marketPer": 13.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DBAEFD-A900IIMLL",
-      "marketTitle": "可口奶滋 小瓜呆脆笛酥 3入/盒 54g(巧克力/草莓)",
+      "marketTitle": "小瓜呆脆笛酥 3入/盒",
       "marketLive": true,
       "pchomePer": 13.0,
       "pchomeTotal": 39.0,
@@ -2003,6 +2192,15 @@
         },
         {
           "runDate": "2026-12-19",
+          "coupangPer": 21.0,
+          "momoPer": 36.0,
+          "pchomePer": 13.0,
+          "refPer": 13.0,
+          "discountPct": -61.5,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": 21.0,
           "momoPer": 36.0,
           "pchomePer": 13.0,
@@ -2065,6 +2263,15 @@
           "refPer": 24.75,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 24.75,
+          "refPer": 24.75,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -2121,6 +2328,15 @@
           "refPer": 21.25,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 21.25,
+          "refPer": 21.25,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -2149,14 +2365,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 60.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DBBZ6B-1900KG65S",
-      "marketTitle": "義美生醫 W PROTEIN夾心酥-黑炫可可(40g*6包/盒)x3",
+      "marketPer": 96.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DBAC07-A900JHY3D",
+      "marketTitle": "義美夾心酥經濟包系列 (口味任選)",
       "marketLive": true,
-      "pchomePer": 60.0,
-      "pchomeTotal": 360.0,
-      "pchomePacks": 6,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DBBZ6B-1900KG65S",
+      "pchomePer": 96.0,
+      "pchomeTotal": 96.0,
+      "pchomePacks": 1,
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DBAC07-A900JHY3D",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -2175,6 +2391,15 @@
           "momoPer": null,
           "pchomePer": 60.0,
           "refPer": 60.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 96.0,
+          "refPer": 96.0,
           "discountPct": null,
           "verified": false
         }
@@ -2205,14 +2430,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 20.89,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DBAEHM-1900I4UUF",
-      "marketTitle": "奧利奧 三明治餅乾6條+捲心酥18包",
+      "marketPer": 36.33,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DBAEHM-A900HQO9M",
+      "marketTitle": "奧利奧三明治餅乾3入/盒(多口味可選)",
       "marketLive": true,
-      "pchomePer": 20.89,
-      "pchomeTotal": 376.0,
-      "pchomePacks": 18,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DBAEHM-1900I4UUF",
+      "pchomePer": 36.33,
+      "pchomeTotal": 109.0,
+      "pchomePacks": 3,
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DBAEHM-A900HQO9M",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -2231,6 +2456,15 @@
           "momoPer": null,
           "pchomePer": 20.89,
           "refPer": 20.89,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 36.33,
+          "refPer": 36.33,
           "discountPct": null,
           "verified": false
         }
@@ -2264,13 +2498,13 @@
       "marketPer": 29.31,
       "marketUrl": "https://24h.pchome.com.tw/prod/DBAE6W-A900KR529",
       "marketTitle": "【麗滋】小圓餅乾(100公克X16入/箱)",
-      "marketLive": false,
+      "marketLive": true,
       "pchomePer": 29.31,
       "pchomeTotal": 469.0,
       "pchomePacks": 16,
       "pchomeUrl": "https://24h.pchome.com.tw/prod/DBAE6W-A900KR529",
-      "pchomeLive": false,
-      "pchomeOos": true,
+      "pchomeLive": true,
+      "pchomeOos": false,
       "momoPer": null,
       "momoTotal": null,
       "momoPacks": 1,
@@ -2283,6 +2517,15 @@
       "history": [
         {
           "runDate": "2026-12-19",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 29.31,
+          "refPer": 29.31,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 29.31,
@@ -2345,6 +2588,15 @@
           "refPer": 109.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 109.0,
+          "refPer": 109.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -2401,6 +2653,15 @@
           "refPer": 109.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 109.0,
+          "refPer": 109.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -2429,16 +2690,16 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 41.2,
+      "marketPer": 56.9,
       "marketUrl": "https://24h.pchome.com.tw/prod/DBACNZ-A900J1ZW2",
       "marketTitle": "【卡迪那95℃ 】鮮脆薯條鹽味 60公克 X 10入 ",
-      "marketLive": false,
-      "pchomePer": 41.2,
-      "pchomeTotal": 412.0,
+      "marketLive": true,
+      "pchomePer": 56.9,
+      "pchomeTotal": 569.0,
       "pchomePacks": 10,
       "pchomeUrl": "https://24h.pchome.com.tw/prod/DBACNZ-A900J1ZW2",
-      "pchomeLive": false,
-      "pchomeOos": true,
+      "pchomeLive": true,
+      "pchomeOos": false,
       "momoPer": null,
       "momoTotal": null,
       "momoPacks": 1,
@@ -2455,6 +2716,15 @@
           "momoPer": null,
           "pchomePer": 41.2,
           "refPer": 41.2,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 56.9,
+          "refPer": 56.9,
           "discountPct": null,
           "verified": false
         }
@@ -2513,6 +2783,15 @@
           "refPer": 16.58,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 16.58,
+          "refPer": 16.58,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -2543,7 +2822,7 @@
       "marketSourceLabel": "PChome 24h",
       "marketPer": 19.08,
       "marketUrl": "https://24h.pchome.com.tw/prod/DBAC04-A900JD17R",
-      "marketTitle": "湖池屋 卡辣姆久 勁辣唐辛子洋芋片x1箱 (28gx12入/箱) 〔平切/厚切〕",
+      "marketTitle": "湖池屋 卡辣姆久洋芋片 勁辣唐辛子 28gX12入/箱(平切/厚切)",
       "marketLive": true,
       "pchomePer": 19.08,
       "pchomeTotal": 229.0,
@@ -2563,6 +2842,15 @@
       "history": [
         {
           "runDate": "2026-12-19",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 19.08,
+          "refPer": 19.08,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 19.08,
@@ -2597,14 +2885,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 599.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DSAR0V-A900BG55G",
-      "marketTitle": "Logitech 羅技 M331 無線靜音滑鼠(黑)",
+      "marketPer": 1290.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DSARBJ-A900KGCKA",
+      "marketTitle": "羅技G G304 X LIGHTSPEED 無線遊戲滑鼠",
       "marketLive": true,
-      "pchomePer": 599.0,
-      "pchomeTotal": 599.0,
+      "pchomePer": 1290.0,
+      "pchomeTotal": 1290.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DSAR0V-A900BG55G",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DSARBJ-A900KGCKA",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -2621,8 +2909,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 599.0,
-          "refPer": 599.0,
+          "pchomePer": 1290.0,
+          "refPer": 1290.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 1290.0,
+          "refPer": 1290.0,
           "discountPct": null,
           "verified": false
         }
@@ -2681,6 +2978,15 @@
           "refPer": 990.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 990.0,
+          "refPer": 990.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -2709,14 +3015,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 1690.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DSAR0S-A900HBLXA",
-      "marketTitle": "Logitech 羅技 MX Anywhere 2S無線滑鼠",
+      "marketPer": 3590.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DSAR0X-A900J9S6Y",
+      "marketTitle": "羅技 MX Master 4 無線滑鼠",
       "marketLive": true,
-      "pchomePer": 1690.0,
-      "pchomeTotal": 1690.0,
+      "pchomePer": 3590.0,
+      "pchomeTotal": 3590.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DSAR0S-A900HBLXA",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DSAR0X-A900J9S6Y",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -2733,8 +3039,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 1690.0,
-          "refPer": 1690.0,
+          "pchomePer": 3590.0,
+          "refPer": 3590.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 3590.0,
+          "refPer": 3590.0,
           "discountPct": null,
           "verified": false
         }
@@ -2793,6 +3108,15 @@
           "refPer": 1990.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 1990.0,
+          "refPer": 1990.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -2822,13 +3146,13 @@
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
       "marketPer": 7199.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DYAQ9D-A900F5TO2",
-      "marketTitle": "SONY 索尼 [ 公司貨 保固12+6] WH-1000XM5 主動式降噪旗艦藍牙耳機(頂級降噪 /極真音質/配戴舒適)",
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAQ9M-A900HBWLK",
+      "marketTitle": "SONY WH-1000XM5 HD 無線降噪耳罩式耳機",
       "marketLive": true,
       "pchomePer": 7199.0,
       "pchomeTotal": 7199.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAQ9D-A900F5TO2",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAQ9M-A900HBWLK",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -2843,6 +3167,15 @@
       "history": [
         {
           "runDate": "2026-12-19",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 7199.0,
+          "refPer": 7199.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 7199.0,
@@ -2877,14 +3210,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 3490.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DYAQ9L-A900KBWDK",
-      "marketTitle": "SONY 索尼 IER-M500 專業有線入耳式監聽耳機 (公司貨 保固12個月)",
+      "marketPer": 5290.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAQ9L-A900GIU88",
+      "marketTitle": "Sony WF-1000XM5 旗艦真無線藍牙耳機",
       "marketLive": true,
-      "pchomePer": 3490.0,
-      "pchomeTotal": 3490.0,
+      "pchomePer": 5290.0,
+      "pchomeTotal": 5290.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAQ9L-A900KBWDK",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAQ9L-A900GIU88",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -2901,8 +3234,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 3490.0,
-          "refPer": 3490.0,
+          "pchomePer": 5290.0,
+          "refPer": 5290.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 5290.0,
+          "refPer": 5290.0,
           "discountPct": null,
           "verified": false
         }
@@ -2935,7 +3277,7 @@
       "marketSourceLabel": "PChome 24h",
       "marketPer": 990.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DCACQS-A900JS7YO",
-      "marketTitle": "Anker A121A 70W 2C1A GaN 氮化鎵 快充充電器(黑/白/可充筆電/平板/NS2/iPhone18/S26)",
+      "marketTitle": "Anker A121A 70W 2C1A GaN快充充電器",
       "marketLive": true,
       "pchomePer": 990.0,
       "pchomeTotal": 990.0,
@@ -2955,6 +3297,15 @@
       "history": [
         {
           "runDate": "2026-12-19",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 990.0,
+          "refPer": 990.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 990.0,
@@ -2989,14 +3340,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 1199.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DGBH73-A900BG0J1",
-      "marketTitle": "Anker 美國Type-C即USB-C轉HDMI連接線4K解析度轉接器A83120A2或A1(PowerExpand;超高清分辨率)適手機接上螢幕",
+      "marketPer": 1990.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAOFA-A900I84NN",
+      "marketTitle": "Anker A1664 10000mAh  Qi2 超薄磁吸行動電源",
       "marketLive": true,
-      "pchomePer": 1199.0,
-      "pchomeTotal": 1199.0,
+      "pchomePer": 1990.0,
+      "pchomeTotal": 1990.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DGBH73-A900BG0J1",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAOFA-A900I84NN",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -3013,8 +3364,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 1199.0,
-          "refPer": 1199.0,
+          "pchomePer": 1990.0,
+          "refPer": 1990.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 1990.0,
+          "refPer": 1990.0,
           "discountPct": null,
           "verified": false
         }
@@ -3045,14 +3405,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 365.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DYAO44-A900I2UY0",
-      "marketTitle": "Xiaomi 小米 行動電源 10000 22.5W Lite",
+      "marketPer": 799.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAOFG-A900ILF2V",
+      "marketTitle": "小米 Xiaomi 磁吸自帶線行動電源 10000 33W",
       "marketLive": true,
-      "pchomePer": 365.0,
-      "pchomeTotal": 365.0,
+      "pchomePer": 799.0,
+      "pchomeTotal": 799.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAO44-A900I2UY0",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAOFG-A900ILF2V",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -3069,8 +3429,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 365.0,
-          "refPer": 365.0,
+          "pchomePer": 799.0,
+          "refPer": 799.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 799.0,
+          "refPer": 799.0,
           "discountPct": null,
           "verified": false
         }
@@ -3123,6 +3492,15 @@
       "history": [
         {
           "runDate": "2026-12-19",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 490.0,
+          "refPer": 490.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 490.0,
@@ -3185,6 +3563,15 @@
           "refPer": 32511.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 32511.0,
+          "refPer": 32511.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -3241,6 +3628,15 @@
           "refPer": 30900.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 30900.0,
+          "refPer": 30900.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -3269,14 +3665,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 15490.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DYAMBL-A900JQ4UY",
-      "marketTitle": "LENOVO 聯想 Yoga Tab TB710FU 11.1吋平板電腦 (12G/256G) (平板+鍵盤組合) 奶霜白",
+      "marketPer": 30990.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DHBF85-1900KDPCM",
+      "marketTitle": "Lenovo Yoga Slim 7 14IPH11 83QM008MTW 灰 (Ultra 5 322/16G/512G SSD/W11/WUXGA/OLED/14)",
       "marketLive": true,
-      "pchomePer": 15490.0,
-      "pchomeTotal": 15490.0,
+      "pchomePer": 30990.0,
+      "pchomeTotal": 30990.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAMBL-A900JQ4UY",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DHBF85-1900KDPCM",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -3293,8 +3689,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 15490.0,
-          "refPer": 15490.0,
+          "pchomePer": 30990.0,
+          "refPer": 30990.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 30990.0,
+          "refPer": 30990.0,
           "discountPct": null,
           "verified": false
         }
@@ -3347,6 +3752,15 @@
       "history": [
         {
           "runDate": "2026-12-19",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 4490.0,
+          "refPer": 4490.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 4490.0,
@@ -3409,6 +3823,15 @@
           "refPer": 4390.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 4390.0,
+          "refPer": 4390.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -3437,14 +3860,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 13900.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJN3-1900K64RW",
-      "marketTitle": "Apple 蘋果 iPad A16 (11代) 128G WiFi",
+      "marketPer": 19900.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJN5-1900K64X3",
+      "marketTitle": "iPad 第11代 128G LTE",
       "marketLive": true,
-      "pchomePer": 13900.0,
-      "pchomeTotal": 13900.0,
+      "pchomePer": 19900.0,
+      "pchomeTotal": 19900.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJN3-1900K64RW",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJN5-1900K64X3",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -3461,8 +3884,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 13900.0,
-          "refPer": 13900.0,
+          "pchomePer": 18900.0,
+          "refPer": 18900.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 19900.0,
+          "refPer": 19900.0,
           "discountPct": null,
           "verified": false
         }
@@ -3495,7 +3927,7 @@
       "marketSourceLabel": "PChome 24h",
       "marketPer": 22900.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DYAJK5-1900KMQXP",
-      "marketTitle": "Apple 蘋果 iPad mini (A20 Pro) 8.5 吋 128GB WiFi",
+      "marketTitle": "iPad mini (A20 Pro) 8.5 吋 128GB WiFi",
       "marketLive": true,
       "pchomePer": 22900.0,
       "pchomeTotal": 22900.0,
@@ -3515,6 +3947,15 @@
       "history": [
         {
           "runDate": "2026-12-19",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 22900.0,
+          "refPer": 22900.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 22900.0,
@@ -3549,14 +3990,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 22900.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJ2M-A900JANUE",
-      "marketTitle": "Apple 蘋果 iPhone 16 Pro 256GB",
+      "marketPer": 26400.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJK6-1900KMRXP",
+      "marketTitle": "iPad mini (A20 Pro) 8.5 吋 256GB WiFi",
       "marketLive": true,
-      "pchomePer": 22900.0,
-      "pchomeTotal": 22900.0,
+      "pchomePer": 26400.0,
+      "pchomeTotal": 26400.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJ2M-A900JANUE",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJK6-1900KMRXP",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -3573,8 +4014,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 22900.0,
-          "refPer": 22900.0,
+          "pchomePer": 26400.0,
+          "refPer": 26400.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 26400.0,
+          "refPer": 26400.0,
           "discountPct": null,
           "verified": false
         }
@@ -3605,14 +4055,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 23500.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJLD-A900KFJC3",
-      "marketTitle": "Apple 蘋果 【全新未拆封】iPad Air M3 11吋 256GB WiFi+Cell,2025",
+      "marketPer": 28400.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJF3-1900K79YQ",
+      "marketTitle": "iPad Air 11吋 M4 256G WiFi",
       "marketLive": true,
-      "pchomePer": 23500.0,
-      "pchomeTotal": 23500.0,
+      "pchomePer": 28400.0,
+      "pchomeTotal": 28400.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJLD-A900KFJC3",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJF3-1900K79YQ",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -3629,8 +4079,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 23500.0,
-          "refPer": 23500.0,
+          "pchomePer": 27400.0,
+          "refPer": 27400.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 28400.0,
+          "refPer": 28400.0,
           "discountPct": null,
           "verified": false
         }
@@ -3661,14 +4120,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 22900.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJ2M-A900JANUE",
-      "marketTitle": "Apple 蘋果 iPhone 16 Pro 256GB",
+      "marketPer": 46900.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJBU-1900K7S8Y",
+      "marketTitle": "Apple iPad Pro M5 11吋 256G LTE",
       "marketLive": true,
-      "pchomePer": 22900.0,
-      "pchomeTotal": 22900.0,
+      "pchomePer": 46900.0,
+      "pchomeTotal": 46900.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJ2M-A900JANUE",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJBU-1900K7S8Y",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -3685,8 +4144,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 22900.0,
-          "refPer": 22900.0,
+          "pchomePer": 45900.0,
+          "refPer": 45900.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 46900.0,
+          "refPer": 46900.0,
           "discountPct": null,
           "verified": false
         }
@@ -3717,14 +4185,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 22900.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJ2M-A900JANUE",
-      "marketTitle": "Apple 蘋果 iPhone 16 Pro 256GB",
+      "marketPer": 50900.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJBY-1900K7SD4",
+      "marketTitle": "Apple iPad Pro M5 13吋 256G WiFi",
       "marketLive": true,
-      "pchomePer": 22900.0,
-      "pchomeTotal": 22900.0,
+      "pchomePer": 50900.0,
+      "pchomeTotal": 50900.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJ2M-A900JANUE",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJBY-1900K7SD4",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -3741,8 +4209,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 22900.0,
-          "refPer": 22900.0,
+          "pchomePer": 49900.0,
+          "refPer": 49900.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 50900.0,
+          "refPer": 50900.0,
           "discountPct": null,
           "verified": false
         }
@@ -3773,12 +4250,12 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 31400.0,
+      "marketPer": 32900.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DYAJ2X-A900J9CTH",
-      "marketTitle": "Apple 蘋果 iPhone 17 (256G)",
+      "marketTitle": "Apple iPhone 17 (256G)",
       "marketLive": true,
-      "pchomePer": 31400.0,
-      "pchomeTotal": 31400.0,
+      "pchomePer": 32900.0,
+      "pchomeTotal": 32900.0,
       "pchomePacks": 1,
       "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJ2X-A900J9CTH",
       "pchomeLive": true,
@@ -3799,6 +4276,15 @@
           "momoPer": null,
           "pchomePer": 31400.0,
           "refPer": 31400.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 32900.0,
+          "refPer": 32900.0,
           "discountPct": null,
           "verified": false
         }
@@ -3829,14 +4315,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 20900.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJML-A900JD0NU",
-      "marketTitle": "Apple 蘋果 iPhone 16 Pro 128GB",
+      "marketPer": 36999.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJ87-1900J84CN",
+      "marketTitle": "Apple iPhone 17 Pro (256G)",
       "marketLive": true,
-      "pchomePer": 20900.0,
-      "pchomeTotal": 20900.0,
+      "pchomePer": 36999.0,
+      "pchomeTotal": 36999.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJML-A900JD0NU",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJ87-1900J84CN",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -3853,8 +4339,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 20900.0,
-          "refPer": 20900.0,
+          "pchomePer": 36999.0,
+          "refPer": 36999.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 36999.0,
+          "refPer": 36999.0,
           "discountPct": null,
           "verified": false
         }
@@ -3885,14 +4380,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 22900.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJ2M-A900JANUE",
-      "marketTitle": "Apple 蘋果 iPhone 16 Pro 256GB",
+      "marketPer": 44900.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJNZ-A900KFJI9",
+      "marketTitle": "Apple iPhone 18 Pro (256GB)",
       "marketLive": true,
-      "pchomePer": 22900.0,
-      "pchomeTotal": 22900.0,
+      "pchomePer": 44900.0,
+      "pchomeTotal": 44900.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJ2M-A900JANUE",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJNZ-A900KFJI9",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -3909,8 +4404,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 22900.0,
-          "refPer": 22900.0,
+          "pchomePer": 43400.0,
+          "refPer": 43400.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 44900.0,
+          "refPer": 44900.0,
           "discountPct": null,
           "verified": false
         }
@@ -3941,12 +4445,12 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 41613.0,
+      "marketPer": 42900.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DYAJIR-A900K5QKY",
-      "marketTitle": "Apple 蘋果 MacBook Air 13 M5 晶片配備 10 核心 CPU、8 核心 GPU、16 核心神經網路引擎 16GB 記憶體 512GB SSD",
+      "marketTitle": "MacBook Air 13 M5 晶片配備 10 核心 CPU、8 核心 GPU、16 核心神經網路引擎 16GB 記憶體 512GB SSD",
       "marketLive": true,
-      "pchomePer": 41613.0,
-      "pchomeTotal": 41613.0,
+      "pchomePer": 42900.0,
+      "pchomeTotal": 42900.0,
       "pchomePacks": 1,
       "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJIR-A900K5QKY",
       "pchomeLive": true,
@@ -3967,6 +4471,15 @@
           "momoPer": null,
           "pchomePer": 41613.0,
           "refPer": 41613.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 42900.0,
+          "refPer": 42900.0,
           "discountPct": null,
           "verified": false
         }
@@ -3997,14 +4510,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 25017.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJFD-A900KCOUN",
-      "marketTitle": "Apple 蘋果 Mac mini M4 晶片配備 10 核心 CPU、10 核心 GPU、16 核心 16GB記憶體 256GB SSD",
+      "marketPer": 27900.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJFD-1900KKGVK",
+      "marketTitle": "Mac mini M6 晶片配備 12 核心 CPU、12 核心 GPU、雙 16 核心神經網路引擎 、16GB記憶體 256GB SSD",
       "marketLive": true,
-      "pchomePer": 25017.0,
-      "pchomeTotal": 25017.0,
+      "pchomePer": 27900.0,
+      "pchomeTotal": 27900.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJFD-A900KCOUN",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJFD-1900KKGVK",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -4021,8 +4534,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 25017.0,
-          "refPer": 25017.0,
+          "pchomePer": 27900.0,
+          "refPer": 27900.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 27900.0,
+          "refPer": 27900.0,
           "discountPct": null,
           "verified": false
         }
@@ -4075,6 +4597,15 @@
       "history": [
         {
           "runDate": "2026-12-19",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 14980.0,
+          "refPer": 14980.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 14980.0,
@@ -4137,6 +4668,15 @@
           "refPer": 15800.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 15800.0,
+          "refPer": 15800.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -4165,14 +4705,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 3690.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DCBU0C-1900JFXWG",
-      "marketTitle": "Marshall Marshall Willen II 攜帶式藍牙喇叭(平行輸入)",
+      "marketPer": 6490.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DSBC4Y-A900HTB6U",
+      "marketTitle": "MARSHALL 攜帶式藍牙喇叭 Emberton III",
       "marketLive": true,
-      "pchomePer": 3690.0,
-      "pchomeTotal": 3690.0,
+      "pchomePer": 6490.0,
+      "pchomeTotal": 6490.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DCBU0C-1900JFXWG",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DSBC4Y-A900HTB6U",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -4189,8 +4729,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 3690.0,
-          "refPer": 3690.0,
+          "pchomePer": 6490.0,
+          "refPer": 6490.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 6490.0,
+          "refPer": 6490.0,
           "discountPct": null,
           "verified": false
         }
@@ -4243,6 +4792,15 @@
       "history": [
         {
           "runDate": "2026-12-19",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 13150.0,
+          "refPer": 13150.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 13150.0,
@@ -4305,6 +4863,15 @@
           "refPer": 13000.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 13000.0,
+          "refPer": 13000.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -4333,14 +4900,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 2990.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DMAL6P-A9008KKMI",
-      "marketTitle": "BenQ 明基 ScreenBar 自動補光螢幕智能掛燈(加購)",
+      "marketPer": 5790.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DSABP4-A900I8GSV",
+      "marketTitle": "BENQ ScreenBar Halo2 螢幕智能掛燈 無線旋鈕版",
       "marketLive": true,
-      "pchomePer": 2990.0,
-      "pchomeTotal": 2990.0,
+      "pchomePer": 5790.0,
+      "pchomeTotal": 5790.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DMAL6P-A9008KKMI",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DSABP4-A900I8GSV",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -4357,8 +4924,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 2990.0,
-          "refPer": 2990.0,
+          "pchomePer": 5790.0,
+          "refPer": 5790.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 5790.0,
+          "refPer": 5790.0,
           "discountPct": null,
           "verified": false
         }
@@ -4411,6 +4987,15 @@
       "history": [
         {
           "runDate": "2026-12-19",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 2990.0,
+          "refPer": 2990.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 2990.0,
@@ -4473,6 +5058,15 @@
           "refPer": 16999.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 16999.0,
+          "refPer": 16999.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -4501,14 +5095,14 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 7990.0,
-      "marketUrl": "https://24h.pchome.com.tw/prod/DXAO7A-A900K0FNL",
-      "marketTitle": "GARMIN Forerunner 70 GPS智慧跑錶",
+      "marketPer": 14990.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DXAO6O-A900G40SO",
+      "marketTitle": "GARMIN Forerunner 265 GPS智慧跑錶",
       "marketLive": true,
-      "pchomePer": 7990.0,
-      "pchomeTotal": 7990.0,
+      "pchomePer": 14990.0,
+      "pchomeTotal": 14990.0,
       "pchomePacks": 1,
-      "pchomeUrl": "https://24h.pchome.com.tw/prod/DXAO7A-A900K0FNL",
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DXAO6O-A900G40SO",
       "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": null,
@@ -4525,8 +5119,17 @@
           "runDate": "2026-12-19",
           "coupangPer": null,
           "momoPer": null,
-          "pchomePer": 7990.0,
-          "refPer": 7990.0,
+          "pchomePer": 14990.0,
+          "refPer": 14990.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 14990.0,
+          "refPer": 14990.0,
           "discountPct": null,
           "verified": false
         }
@@ -4579,6 +5182,15 @@
       "history": [
         {
           "runDate": "2026-12-19",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 2590.0,
+          "refPer": 2590.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 2590.0,

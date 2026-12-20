@@ -1,98 +1,174 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19 23:04",
+  "updatedAt": "2026-12-20 19:10",
   "historyBySku": {
-    "sku-016-152f17c1": [
+    "sku-001-34ac1469": [
       {
         "runDate": "2026-12-15",
-        "coupangPer": 20.5,
-        "momoPer": 31.0,
-        "pchomePer": 59.0,
-        "refPer": 31.0,
-        "discountPct": 33.9,
+        "coupangPer": 1411.0,
+        "momoPer": 1511.0,
+        "pchomePer": 1790.0,
+        "refPer": 1511.0,
+        "discountPct": 6.6,
         "verified": false
       },
       {
         "runDate": "2026-12-16",
-        "coupangPer": 20.5,
-        "momoPer": 31.0,
-        "pchomePer": 59.0,
-        "refPer": 31.0,
-        "discountPct": 33.9,
+        "coupangPer": 1411.0,
+        "momoPer": 1511.0,
+        "pchomePer": 1790.0,
+        "refPer": 1511.0,
+        "discountPct": 6.6,
         "verified": false
       },
       {
         "runDate": "2026-12-17",
-        "coupangPer": 16.0,
-        "momoPer": 31.0,
-        "pchomePer": 59.0,
-        "refPer": 31.0,
-        "discountPct": 48.4,
+        "coupangPer": 1411.0,
+        "momoPer": 1511.0,
+        "pchomePer": 1790.0,
+        "refPer": 1511.0,
+        "discountPct": 6.6,
         "verified": false
       },
       {
         "runDate": "2026-12-18",
-        "coupangPer": 24.0,
-        "momoPer": 33.0,
-        "pchomePer": 59.0,
-        "refPer": 33.0,
-        "discountPct": 27.3,
+        "coupangPer": 1383.0,
+        "momoPer": 1740.0,
+        "pchomePer": 1790.0,
+        "refPer": 1740.0,
+        "discountPct": 20.5,
         "verified": true
       },
       {
         "runDate": "2026-12-19",
-        "coupangPer": 30.0,
-        "momoPer": 31.0,
-        "pchomePer": 59.0,
-        "refPer": 59.0,
-        "discountPct": 49.2,
+        "coupangPer": 1383.0,
+        "momoPer": 1750.0,
+        "pchomePer": 1790.0,
+        "refPer": 1750.0,
+        "discountPct": 21.0,
         "verified": true
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 1383.0,
+        "momoPer": 1750.0,
+        "pchomePer": 1790.0,
+        "refPer": 1790.0,
+        "discountPct": 22.7,
+        "verified": false
       }
     ],
-    "sku-014-3410ebd5": [
+    "sku-002-d8be0e13": [
+      {
+        "runDate": "2026-12-17",
+        "coupangPer": 6180.0,
+        "momoPer": 6811.0,
+        "pchomePer": 5609.0,
+        "refPer": 5609.0,
+        "discountPct": -10.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-18",
+        "coupangPer": 6180.0,
+        "momoPer": 6811.0,
+        "pchomePer": 5609.0,
+        "refPer": 5609.0,
+        "discountPct": -10.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": 6250.0,
+        "momoPer": 7490.0,
+        "pchomePer": 7490.0,
+        "refPer": 7490.0,
+        "discountPct": 16.6,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 6250.0,
+        "momoPer": 7490.0,
+        "pchomePer": 6599.0,
+        "refPer": 6599.0,
+        "discountPct": 5.3,
+        "verified": false
+      }
+    ],
+    "sku-003-9f80b488": [
       {
         "runDate": "2026-12-15",
-        "coupangPer": 174.0,
-        "momoPer": 1330.0,
-        "pchomePer": null,
-        "refPer": 1330.0,
-        "discountPct": 86.9,
+        "coupangPer": 899.0,
+        "momoPer": 1111.0,
+        "pchomePer": 999.0,
+        "refPer": 999.0,
+        "discountPct": 10.0,
         "verified": false
       },
       {
         "runDate": "2026-12-16",
-        "coupangPer": 174.0,
-        "momoPer": 1330.0,
-        "pchomePer": null,
-        "refPer": 1330.0,
-        "discountPct": 86.9,
+        "coupangPer": 899.0,
+        "momoPer": 1111.0,
+        "pchomePer": 999.0,
+        "refPer": 999.0,
+        "discountPct": 10.0,
         "verified": false
       },
       {
         "runDate": "2026-12-17",
-        "coupangPer": 269.0,
-        "momoPer": 269.0,
-        "pchomePer": null,
-        "refPer": 269.0,
-        "discountPct": 0.0,
+        "coupangPer": 988.0,
+        "momoPer": 1290.0,
+        "pchomePer": 999.0,
+        "refPer": 999.0,
+        "discountPct": 1.1,
         "verified": true
       },
       {
         "runDate": "2026-12-18",
-        "coupangPer": 269.0,
-        "momoPer": 269.0,
-        "pchomePer": null,
-        "refPer": 269.0,
-        "discountPct": 0.0,
+        "coupangPer": 988.0,
+        "momoPer": 1290.0,
+        "pchomePer": 999.0,
+        "refPer": 999.0,
+        "discountPct": 1.1,
         "verified": true
       },
       {
         "runDate": "2026-12-19",
-        "coupangPer": 269.0,
-        "momoPer": 269.0,
-        "pchomePer": 419.0,
-        "refPer": 419.0,
-        "discountPct": 35.8,
+        "coupangPer": 988.0,
+        "momoPer": 1290.0,
+        "pchomePer": 999.0,
+        "refPer": 999.0,
+        "discountPct": 1.1,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 988.0,
+        "momoPer": 1290.0,
+        "pchomePer": 999.0,
+        "refPer": 999.0,
+        "discountPct": 1.1,
+        "verified": false
+      }
+    ],
+    "sku-004-34f3c5d1": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": 11.5,
+        "momoPer": null,
+        "pchomePer": null,
+        "refPer": null,
+        "discountPct": null,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 11.5,
+        "momoPer": null,
+        "pchomePer": 14.88,
+        "refPer": 14.88,
+        "discountPct": 22.7,
         "verified": false
       }
     ],
@@ -141,298 +217,52 @@
         "refPer": 43.33,
         "discountPct": 30.8,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 30.0,
+        "momoPer": null,
+        "pchomePer": 43.33,
+        "refPer": 43.33,
+        "discountPct": 30.8,
+        "verified": false
       }
     ],
-    "sku-022-565bbe47": [
-      {
-        "runDate": "2026-12-15",
-        "coupangPer": 25300.0,
-        "momoPer": 26505.0,
-        "pchomePer": 25947.0,
-        "refPer": 25947.0,
-        "discountPct": 2.5,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-16",
-        "coupangPer": 25800.0,
-        "momoPer": 26505.0,
-        "pchomePer": 25947.0,
-        "refPer": 25947.0,
-        "discountPct": 0.6,
-        "verified": false
-      },
+    "sku-006-104e2f8c": [
       {
         "runDate": "2026-12-17",
-        "coupangPer": 23800.0,
-        "momoPer": 26505.0,
-        "pchomePer": 25947.0,
-        "refPer": 25947.0,
-        "discountPct": 8.3,
+        "coupangPer": 22.25,
+        "momoPer": null,
+        "pchomePer": 43.33,
+        "refPer": 43.33,
+        "discountPct": 48.6,
         "verified": false
       },
       {
         "runDate": "2026-12-18",
-        "coupangPer": 23900.0,
-        "momoPer": 27900.0,
-        "pchomePer": null,
-        "refPer": 27900.0,
-        "discountPct": 14.3,
-        "verified": true
-      },
-      {
-        "runDate": "2026-12-19",
-        "coupangPer": 23900.0,
-        "momoPer": 26505.0,
-        "pchomePer": 30900.0,
-        "refPer": 30900.0,
-        "discountPct": 22.7,
-        "verified": false
-      }
-    ],
-    "sku-001-34ac1469": [
-      {
-        "runDate": "2026-12-15",
-        "coupangPer": 1411.0,
-        "momoPer": 1511.0,
-        "pchomePer": 1790.0,
-        "refPer": 1511.0,
-        "discountPct": 6.6,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-16",
-        "coupangPer": 1411.0,
-        "momoPer": 1511.0,
-        "pchomePer": 1790.0,
-        "refPer": 1511.0,
-        "discountPct": 6.6,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-17",
-        "coupangPer": 1411.0,
-        "momoPer": 1511.0,
-        "pchomePer": 1790.0,
-        "refPer": 1511.0,
-        "discountPct": 6.6,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-18",
-        "coupangPer": 1383.0,
-        "momoPer": 1740.0,
-        "pchomePer": 1790.0,
-        "refPer": 1740.0,
-        "discountPct": 20.5,
-        "verified": true
-      },
-      {
-        "runDate": "2026-12-19",
-        "coupangPer": 1383.0,
-        "momoPer": 1750.0,
-        "pchomePer": 1790.0,
-        "refPer": 1750.0,
-        "discountPct": 21.0,
-        "verified": true
-      }
-    ],
-    "sku-004-34f3c5d1": [
-      {
-        "runDate": "2026-12-19",
-        "coupangPer": 11.5,
+        "coupangPer": 22.25,
         "momoPer": null,
-        "pchomePer": null,
-        "refPer": null,
-        "discountPct": null,
-        "verified": true
-      }
-    ],
-    "sku-019-5de5c21e": [
-      {
-        "runDate": "2026-12-15",
-        "coupangPer": 79700.0,
-        "momoPer": null,
-        "pchomePer": 90900.0,
-        "refPer": 90900.0,
-        "discountPct": 12.3,
+        "pchomePer": 43.33,
+        "refPer": 43.33,
+        "discountPct": 48.6,
         "verified": false
-      },
-      {
-        "runDate": "2026-12-16",
-        "coupangPer": 79700.0,
-        "momoPer": null,
-        "pchomePer": 97900.0,
-        "refPer": 97900.0,
-        "discountPct": 18.6,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-17",
-        "coupangPer": 81911.0,
-        "momoPer": null,
-        "pchomePer": 97900.0,
-        "refPer": 97900.0,
-        "discountPct": 16.3,
-        "verified": true
-      },
-      {
-        "runDate": "2026-12-18",
-        "coupangPer": 80999.0,
-        "momoPer": 84900.0,
-        "pchomePer": 97900.0,
-        "refPer": 84900.0,
-        "discountPct": 4.6,
-        "verified": true
       },
       {
         "runDate": "2026-12-19",
-        "coupangPer": 80999.0,
+        "coupangPer": 22.25,
         "momoPer": null,
-        "pchomePer": 97900.0,
-        "refPer": 97900.0,
-        "discountPct": 17.3,
-        "verified": false
-      }
-    ],
-    "sku-020-5718a48d": [
-      {
-        "runDate": "2026-12-15",
-        "coupangPer": 7910.0,
-        "momoPer": 8900.0,
-        "pchomePer": 8277.0,
-        "refPer": 8277.0,
-        "discountPct": 4.4,
+        "pchomePer": 43.33,
+        "refPer": 43.33,
+        "discountPct": 48.6,
         "verified": false
       },
       {
-        "runDate": "2026-12-16",
-        "coupangPer": 7910.0,
-        "momoPer": 8900.0,
-        "pchomePer": 8277.0,
-        "refPer": 8277.0,
-        "discountPct": 4.4,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-17",
-        "coupangPer": 7389.0,
-        "momoPer": 8900.0,
-        "pchomePer": 8277.0,
-        "refPer": 8277.0,
-        "discountPct": 10.7,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-18",
-        "coupangPer": 7489.0,
-        "momoPer": 8900.0,
-        "pchomePer": 8900.0,
-        "refPer": 8900.0,
-        "discountPct": 15.9,
-        "verified": true
-      },
-      {
-        "runDate": "2026-12-19",
-        "coupangPer": 7489.0,
-        "momoPer": 8900.0,
-        "pchomePer": null,
-        "refPer": 8900.0,
-        "discountPct": 15.9,
-        "verified": true
-      }
-    ],
-    "sku-010-bf32b747": [
-      {
-        "runDate": "2026-12-15",
-        "coupangPer": 12.17,
-        "momoPer": 19.92,
-        "pchomePer": null,
-        "refPer": 19.92,
-        "discountPct": 38.9,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-16",
-        "coupangPer": 12.17,
-        "momoPer": 19.92,
-        "pchomePer": null,
-        "refPer": 19.92,
-        "discountPct": 38.9,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-17",
-        "coupangPer": 12.17,
-        "momoPer": 19.92,
-        "pchomePer": null,
-        "refPer": 19.92,
-        "discountPct": 38.9,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-18",
-        "coupangPer": 17.42,
+        "runDate": "2026-12-20",
+        "coupangPer": 22.25,
         "momoPer": null,
-        "pchomePer": null,
-        "refPer": null,
-        "discountPct": null,
-        "verified": true
-      },
-      {
-        "runDate": "2026-12-19",
-        "coupangPer": 17.42,
-        "momoPer": 19.92,
-        "pchomePer": null,
-        "refPer": 19.92,
-        "discountPct": 12.6,
-        "verified": false
-      }
-    ],
-    "sku-011-11891167": [
-      {
-        "runDate": "2026-12-15",
-        "coupangPer": 12.17,
-        "momoPer": 19.92,
-        "pchomePer": null,
-        "refPer": 19.92,
-        "discountPct": 38.9,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-16",
-        "coupangPer": 12.17,
-        "momoPer": 19.92,
-        "pchomePer": null,
-        "refPer": 19.92,
-        "discountPct": 38.9,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-17",
-        "coupangPer": 17.42,
-        "momoPer": 19.92,
-        "pchomePer": null,
-        "refPer": 19.92,
-        "discountPct": 12.6,
-        "verified": true
-      },
-      {
-        "runDate": "2026-12-18",
-        "coupangPer": 17.42,
-        "momoPer": 19.92,
-        "pchomePer": null,
-        "refPer": 19.92,
-        "discountPct": 12.6,
-        "verified": true
-      },
-      {
-        "runDate": "2026-12-19",
-        "coupangPer": 17.42,
-        "momoPer": 19.92,
-        "pchomePer": null,
-        "refPer": 19.92,
-        "discountPct": 12.6,
+        "pchomePer": 43.33,
+        "refPer": 43.33,
+        "discountPct": 48.6,
         "verified": false
       }
     ],
@@ -481,251 +311,14 @@
         "refPer": 21.78,
         "discountPct": 12.5,
         "verified": false
-      }
-    ],
-    "sku-002-d8be0e13": [
-      {
-        "runDate": "2026-12-17",
-        "coupangPer": 6180.0,
-        "momoPer": 6811.0,
-        "pchomePer": 5609.0,
-        "refPer": 5609.0,
-        "discountPct": -10.2,
-        "verified": false
       },
       {
-        "runDate": "2026-12-18",
-        "coupangPer": 6180.0,
-        "momoPer": 6811.0,
-        "pchomePer": 5609.0,
-        "refPer": 5609.0,
-        "discountPct": -10.2,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-19",
-        "coupangPer": 6250.0,
-        "momoPer": 7490.0,
-        "pchomePer": 7490.0,
-        "refPer": 7490.0,
-        "discountPct": 16.6,
-        "verified": true
-      }
-    ],
-    "sku-003-9f80b488": [
-      {
-        "runDate": "2026-12-15",
-        "coupangPer": 899.0,
-        "momoPer": 1111.0,
-        "pchomePer": 999.0,
-        "refPer": 999.0,
-        "discountPct": 10.0,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-16",
-        "coupangPer": 899.0,
-        "momoPer": 1111.0,
-        "pchomePer": 999.0,
-        "refPer": 999.0,
-        "discountPct": 10.0,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-17",
-        "coupangPer": 988.0,
-        "momoPer": 1290.0,
-        "pchomePer": 999.0,
-        "refPer": 999.0,
-        "discountPct": 1.1,
-        "verified": true
-      },
-      {
-        "runDate": "2026-12-18",
-        "coupangPer": 988.0,
-        "momoPer": 1290.0,
-        "pchomePer": 999.0,
-        "refPer": 999.0,
-        "discountPct": 1.1,
-        "verified": true
-      },
-      {
-        "runDate": "2026-12-19",
-        "coupangPer": 988.0,
-        "momoPer": 1290.0,
-        "pchomePer": 999.0,
-        "refPer": 999.0,
-        "discountPct": 1.1,
-        "verified": true
-      }
-    ],
-    "sku-018-4e553081": [
-      {
-        "runDate": "2026-12-15",
-        "coupangPer": 16.58,
-        "momoPer": 24.67,
-        "pchomePer": 23.75,
-        "refPer": 23.75,
-        "discountPct": 30.2,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-16",
-        "coupangPer": 16.58,
-        "momoPer": 24.67,
-        "pchomePer": 23.75,
-        "refPer": 23.75,
-        "discountPct": 30.2,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-17",
-        "coupangPer": 16.58,
-        "momoPer": 24.67,
-        "pchomePer": 23.75,
-        "refPer": 23.75,
-        "discountPct": 30.2,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-18",
-        "coupangPer": 23.75,
-        "momoPer": 24.67,
-        "pchomePer": 23.75,
-        "refPer": 23.75,
-        "discountPct": 0.0,
-        "verified": true
-      },
-      {
-        "runDate": "2026-12-19",
-        "coupangPer": 23.75,
-        "momoPer": 24.67,
-        "pchomePer": 23.75,
-        "refPer": 23.75,
-        "discountPct": 0.0,
-        "verified": false
-      }
-    ],
-    "sku-015-7596f8be": [
-      {
-        "runDate": "2026-12-15",
-        "coupangPer": 12.1,
-        "momoPer": 16.63,
-        "pchomePer": null,
-        "refPer": 16.63,
-        "discountPct": 27.2,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-16",
-        "coupangPer": 12.1,
-        "momoPer": 16.63,
-        "pchomePer": null,
-        "refPer": 16.63,
-        "discountPct": 27.2,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-17",
-        "coupangPer": 12.1,
-        "momoPer": 16.63,
-        "pchomePer": null,
-        "refPer": 16.63,
-        "discountPct": 27.2,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-18",
-        "coupangPer": 18.0,
+        "runDate": "2026-12-20",
+        "coupangPer": 19.05,
         "momoPer": null,
-        "pchomePer": null,
-        "refPer": null,
-        "discountPct": null,
-        "verified": true
-      },
-      {
-        "runDate": "2026-12-19",
-        "coupangPer": 18.0,
-        "momoPer": 16.63,
-        "pchomePer": null,
-        "refPer": 16.63,
-        "discountPct": -8.2,
-        "verified": false
-      }
-    ],
-    "sku-006-104e2f8c": [
-      {
-        "runDate": "2026-12-17",
-        "coupangPer": 22.25,
-        "momoPer": null,
-        "pchomePer": 43.33,
-        "refPer": 43.33,
-        "discountPct": 48.6,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-18",
-        "coupangPer": 22.25,
-        "momoPer": null,
-        "pchomePer": 43.33,
-        "refPer": 43.33,
-        "discountPct": 48.6,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-19",
-        "coupangPer": 22.25,
-        "momoPer": null,
-        "pchomePer": 43.33,
-        "refPer": 43.33,
-        "discountPct": 48.6,
-        "verified": false
-      }
-    ],
-    "sku-017-3c828e9d": [
-      {
-        "runDate": "2026-12-15",
-        "coupangPer": 21.0,
-        "momoPer": 31.0,
-        "pchomePer": 59.0,
-        "refPer": 31.0,
-        "discountPct": 32.3,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-16",
-        "coupangPer": 21.0,
-        "momoPer": 31.0,
-        "pchomePer": 59.0,
-        "refPer": 31.0,
-        "discountPct": 32.3,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-17",
-        "coupangPer": 21.6,
-        "momoPer": 31.0,
-        "pchomePer": 39.0,
-        "refPer": 31.0,
-        "discountPct": 30.3,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-18",
-        "coupangPer": 21.0,
-        "momoPer": 31.0,
-        "pchomePer": 39.0,
-        "refPer": 31.0,
-        "discountPct": 32.3,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-19",
-        "coupangPer": 21.0,
-        "momoPer": 31.0,
-        "pchomePer": 39.0,
-        "refPer": 39.0,
-        "discountPct": 46.2,
+        "pchomePer": 25.0,
+        "refPer": 25.0,
+        "discountPct": 23.8,
         "verified": false
       }
     ],
@@ -768,6 +361,15 @@
       },
       {
         "runDate": "2026-12-19",
+        "coupangPer": 12.17,
+        "momoPer": 19.92,
+        "pchomePer": 19.92,
+        "refPer": 19.92,
+        "discountPct": 38.9,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
         "coupangPer": 12.17,
         "momoPer": 19.92,
         "pchomePer": 19.92,
@@ -821,99 +423,126 @@
         "refPer": 19.92,
         "discountPct": 38.9,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 12.17,
+        "momoPer": 19.92,
+        "pchomePer": 19.92,
+        "refPer": 19.92,
+        "discountPct": 38.9,
+        "verified": false
       }
     ],
-    "sku-013-a7e31cfc": [
+    "sku-010-bf32b747": [
       {
         "runDate": "2026-12-15",
-        "coupangPer": 12.5,
+        "coupangPer": 12.17,
         "momoPer": 19.92,
         "pchomePer": null,
         "refPer": 19.92,
-        "discountPct": 37.2,
+        "discountPct": 38.9,
         "verified": false
       },
       {
         "runDate": "2026-12-16",
-        "coupangPer": 12.5,
+        "coupangPer": 12.17,
         "momoPer": 19.92,
         "pchomePer": null,
         "refPer": 19.92,
-        "discountPct": 37.2,
+        "discountPct": 38.9,
         "verified": false
       },
       {
         "runDate": "2026-12-17",
-        "coupangPer": 12.5,
+        "coupangPer": 12.17,
         "momoPer": 19.92,
         "pchomePer": null,
         "refPer": 19.92,
-        "discountPct": 37.2,
+        "discountPct": 38.9,
         "verified": false
       },
       {
         "runDate": "2026-12-18",
-        "coupangPer": 12.5,
-        "momoPer": 19.92,
-        "pchomePer": null,
-        "refPer": 19.92,
-        "discountPct": 37.2,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-19",
-        "coupangPer": 12.5,
-        "momoPer": 19.92,
-        "pchomePer": null,
-        "refPer": 19.92,
-        "discountPct": 37.2,
-        "verified": false
-      }
-    ],
-    "sku-021-1eac4af5": [
-      {
-        "runDate": "2026-12-15",
-        "coupangPer": 20125.0,
-        "momoPer": null,
-        "pchomePer": 23900.0,
-        "refPer": 23900.0,
-        "discountPct": 15.8,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-16",
-        "coupangPer": 20125.0,
-        "momoPer": null,
-        "pchomePer": 23900.0,
-        "refPer": 23900.0,
-        "discountPct": 15.8,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-17",
-        "coupangPer": 20125.0,
+        "coupangPer": 17.42,
         "momoPer": null,
         "pchomePer": null,
         "refPer": null,
         "discountPct": null,
-        "verified": false
-      },
-      {
-        "runDate": "2026-12-18",
-        "coupangPer": 20125.0,
-        "momoPer": null,
-        "pchomePer": 23900.0,
-        "refPer": 23900.0,
-        "discountPct": 15.8,
-        "verified": false
+        "verified": true
       },
       {
         "runDate": "2026-12-19",
-        "coupangPer": 20125.0,
-        "momoPer": null,
-        "pchomePer": 23900.0,
-        "refPer": 23900.0,
-        "discountPct": 15.8,
+        "coupangPer": 17.42,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 12.6,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 17.42,
+        "momoPer": 19.92,
+        "pchomePer": 19.92,
+        "refPer": 19.92,
+        "discountPct": 12.6,
+        "verified": false
+      }
+    ],
+    "sku-011-11891167": [
+      {
+        "runDate": "2026-12-15",
+        "coupangPer": 12.17,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 38.9,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-16",
+        "coupangPer": 12.17,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 38.9,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-17",
+        "coupangPer": 17.42,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 12.6,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-18",
+        "coupangPer": 17.42,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 12.6,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": 17.42,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 12.6,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 17.42,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 12.6,
         "verified": false
       }
     ],
@@ -962,11 +591,589 @@
         "refPer": 13.0,
         "discountPct": -61.5,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 21.0,
+        "momoPer": 36.0,
+        "pchomePer": 13.0,
+        "refPer": 13.0,
+        "discountPct": -61.5,
+        "verified": false
+      }
+    ],
+    "sku-013-a7e31cfc": [
+      {
+        "runDate": "2026-12-15",
+        "coupangPer": 12.5,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 37.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-16",
+        "coupangPer": 12.5,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 37.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-17",
+        "coupangPer": 12.5,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 37.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-18",
+        "coupangPer": 12.5,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 37.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": 12.5,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 37.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 12.5,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 37.2,
+        "verified": false
+      }
+    ],
+    "sku-014-3410ebd5": [
+      {
+        "runDate": "2026-12-15",
+        "coupangPer": 174.0,
+        "momoPer": 1330.0,
+        "pchomePer": null,
+        "refPer": 1330.0,
+        "discountPct": 86.9,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-16",
+        "coupangPer": 174.0,
+        "momoPer": 1330.0,
+        "pchomePer": null,
+        "refPer": 1330.0,
+        "discountPct": 86.9,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-17",
+        "coupangPer": 269.0,
+        "momoPer": 269.0,
+        "pchomePer": null,
+        "refPer": 269.0,
+        "discountPct": 0.0,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-18",
+        "coupangPer": 269.0,
+        "momoPer": 269.0,
+        "pchomePer": null,
+        "refPer": 269.0,
+        "discountPct": 0.0,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": 269.0,
+        "momoPer": 269.0,
+        "pchomePer": 419.0,
+        "refPer": 419.0,
+        "discountPct": 35.8,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 269.0,
+        "momoPer": 269.0,
+        "pchomePer": 419.0,
+        "refPer": 419.0,
+        "discountPct": 35.8,
+        "verified": false
+      }
+    ],
+    "sku-015-7596f8be": [
+      {
+        "runDate": "2026-12-15",
+        "coupangPer": 12.1,
+        "momoPer": 16.63,
+        "pchomePer": null,
+        "refPer": 16.63,
+        "discountPct": 27.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-16",
+        "coupangPer": 12.1,
+        "momoPer": 16.63,
+        "pchomePer": null,
+        "refPer": 16.63,
+        "discountPct": 27.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-17",
+        "coupangPer": 12.1,
+        "momoPer": 16.63,
+        "pchomePer": null,
+        "refPer": 16.63,
+        "discountPct": 27.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-18",
+        "coupangPer": 18.0,
+        "momoPer": null,
+        "pchomePer": null,
+        "refPer": null,
+        "discountPct": null,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": 18.0,
+        "momoPer": 16.63,
+        "pchomePer": null,
+        "refPer": 16.63,
+        "discountPct": -8.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 18.0,
+        "momoPer": 16.63,
+        "pchomePer": null,
+        "refPer": 16.63,
+        "discountPct": -8.2,
+        "verified": false
+      }
+    ],
+    "sku-016-152f17c1": [
+      {
+        "runDate": "2026-12-15",
+        "coupangPer": 20.5,
+        "momoPer": 31.0,
+        "pchomePer": 59.0,
+        "refPer": 31.0,
+        "discountPct": 33.9,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-16",
+        "coupangPer": 20.5,
+        "momoPer": 31.0,
+        "pchomePer": 59.0,
+        "refPer": 31.0,
+        "discountPct": 33.9,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-17",
+        "coupangPer": 16.0,
+        "momoPer": 31.0,
+        "pchomePer": 59.0,
+        "refPer": 31.0,
+        "discountPct": 48.4,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-18",
+        "coupangPer": 24.0,
+        "momoPer": 33.0,
+        "pchomePer": 59.0,
+        "refPer": 33.0,
+        "discountPct": 27.3,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": 30.0,
+        "momoPer": 31.0,
+        "pchomePer": 59.0,
+        "refPer": 59.0,
+        "discountPct": 49.2,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 30.0,
+        "momoPer": 31.0,
+        "pchomePer": 59.0,
+        "refPer": 59.0,
+        "discountPct": 49.2,
+        "verified": true
+      }
+    ],
+    "sku-017-3c828e9d": [
+      {
+        "runDate": "2026-12-15",
+        "coupangPer": 21.0,
+        "momoPer": 31.0,
+        "pchomePer": 59.0,
+        "refPer": 31.0,
+        "discountPct": 32.3,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-16",
+        "coupangPer": 21.0,
+        "momoPer": 31.0,
+        "pchomePer": 59.0,
+        "refPer": 31.0,
+        "discountPct": 32.3,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-17",
+        "coupangPer": 21.6,
+        "momoPer": 31.0,
+        "pchomePer": 39.0,
+        "refPer": 31.0,
+        "discountPct": 30.3,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-18",
+        "coupangPer": 21.0,
+        "momoPer": 31.0,
+        "pchomePer": 39.0,
+        "refPer": 31.0,
+        "discountPct": 32.3,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": 21.0,
+        "momoPer": 31.0,
+        "pchomePer": 39.0,
+        "refPer": 39.0,
+        "discountPct": 46.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 21.0,
+        "momoPer": 31.0,
+        "pchomePer": 39.0,
+        "refPer": 39.0,
+        "discountPct": 46.2,
+        "verified": false
+      }
+    ],
+    "sku-018-4e553081": [
+      {
+        "runDate": "2026-12-15",
+        "coupangPer": 16.58,
+        "momoPer": 24.67,
+        "pchomePer": 23.75,
+        "refPer": 23.75,
+        "discountPct": 30.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-16",
+        "coupangPer": 16.58,
+        "momoPer": 24.67,
+        "pchomePer": 23.75,
+        "refPer": 23.75,
+        "discountPct": 30.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-17",
+        "coupangPer": 16.58,
+        "momoPer": 24.67,
+        "pchomePer": 23.75,
+        "refPer": 23.75,
+        "discountPct": 30.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-18",
+        "coupangPer": 23.75,
+        "momoPer": 24.67,
+        "pchomePer": 23.75,
+        "refPer": 23.75,
+        "discountPct": 0.0,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": 23.75,
+        "momoPer": 24.67,
+        "pchomePer": 23.75,
+        "refPer": 23.75,
+        "discountPct": 0.0,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 23.75,
+        "momoPer": 24.67,
+        "pchomePer": 23.75,
+        "refPer": 23.75,
+        "discountPct": 0.0,
+        "verified": false
+      }
+    ],
+    "sku-019-5de5c21e": [
+      {
+        "runDate": "2026-12-15",
+        "coupangPer": 79700.0,
+        "momoPer": null,
+        "pchomePer": 90900.0,
+        "refPer": 90900.0,
+        "discountPct": 12.3,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-16",
+        "coupangPer": 79700.0,
+        "momoPer": null,
+        "pchomePer": 97900.0,
+        "refPer": 97900.0,
+        "discountPct": 18.6,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-17",
+        "coupangPer": 81911.0,
+        "momoPer": null,
+        "pchomePer": 97900.0,
+        "refPer": 97900.0,
+        "discountPct": 16.3,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-18",
+        "coupangPer": 80999.0,
+        "momoPer": 84900.0,
+        "pchomePer": 97900.0,
+        "refPer": 84900.0,
+        "discountPct": 4.6,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": 80999.0,
+        "momoPer": null,
+        "pchomePer": 97900.0,
+        "refPer": 97900.0,
+        "discountPct": 17.3,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 80999.0,
+        "momoPer": null,
+        "pchomePer": 97900.0,
+        "refPer": 97900.0,
+        "discountPct": 17.3,
+        "verified": false
+      }
+    ],
+    "sku-020-5718a48d": [
+      {
+        "runDate": "2026-12-15",
+        "coupangPer": 7910.0,
+        "momoPer": 8900.0,
+        "pchomePer": 8277.0,
+        "refPer": 8277.0,
+        "discountPct": 4.4,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-16",
+        "coupangPer": 7910.0,
+        "momoPer": 8900.0,
+        "pchomePer": 8277.0,
+        "refPer": 8277.0,
+        "discountPct": 4.4,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-17",
+        "coupangPer": 7389.0,
+        "momoPer": 8900.0,
+        "pchomePer": 8277.0,
+        "refPer": 8277.0,
+        "discountPct": 10.7,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-18",
+        "coupangPer": 7489.0,
+        "momoPer": 8900.0,
+        "pchomePer": 8900.0,
+        "refPer": 8900.0,
+        "discountPct": 15.9,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": 7489.0,
+        "momoPer": 8900.0,
+        "pchomePer": null,
+        "refPer": 8900.0,
+        "discountPct": 15.9,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 7489.0,
+        "momoPer": 8900.0,
+        "pchomePer": null,
+        "refPer": 8900.0,
+        "discountPct": 15.9,
+        "verified": false
+      }
+    ],
+    "sku-021-1eac4af5": [
+      {
+        "runDate": "2026-12-15",
+        "coupangPer": 20125.0,
+        "momoPer": null,
+        "pchomePer": 23900.0,
+        "refPer": 23900.0,
+        "discountPct": 15.8,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-16",
+        "coupangPer": 20125.0,
+        "momoPer": null,
+        "pchomePer": 23900.0,
+        "refPer": 23900.0,
+        "discountPct": 15.8,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-17",
+        "coupangPer": 20125.0,
+        "momoPer": null,
+        "pchomePer": null,
+        "refPer": null,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-18",
+        "coupangPer": 20125.0,
+        "momoPer": null,
+        "pchomePer": 23900.0,
+        "refPer": 23900.0,
+        "discountPct": 15.8,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": 20125.0,
+        "momoPer": null,
+        "pchomePer": 23900.0,
+        "refPer": 23900.0,
+        "discountPct": 15.8,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 20125.0,
+        "momoPer": null,
+        "pchomePer": 24900.0,
+        "refPer": 24900.0,
+        "discountPct": 19.2,
+        "verified": false
+      }
+    ],
+    "sku-022-565bbe47": [
+      {
+        "runDate": "2026-12-15",
+        "coupangPer": 25300.0,
+        "momoPer": 26505.0,
+        "pchomePer": 25947.0,
+        "refPer": 25947.0,
+        "discountPct": 2.5,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-16",
+        "coupangPer": 25800.0,
+        "momoPer": 26505.0,
+        "pchomePer": 25947.0,
+        "refPer": 25947.0,
+        "discountPct": 0.6,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-17",
+        "coupangPer": 23800.0,
+        "momoPer": 26505.0,
+        "pchomePer": 25947.0,
+        "refPer": 25947.0,
+        "discountPct": 8.3,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-18",
+        "coupangPer": 23900.0,
+        "momoPer": 27900.0,
+        "pchomePer": null,
+        "refPer": 27900.0,
+        "discountPct": 14.3,
+        "verified": true
+      },
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": 23900.0,
+        "momoPer": 26505.0,
+        "pchomePer": 30900.0,
+        "refPer": 30900.0,
+        "discountPct": 22.7,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": 23900.0,
+        "momoPer": 26505.0,
+        "pchomePer": 30900.0,
+        "refPer": 30900.0,
+        "discountPct": 22.7,
+        "verified": false
       }
     ],
     "sku-023-026e88df": [
       {
         "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 24.75,
+        "refPer": 24.75,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 24.75,
@@ -984,6 +1191,15 @@
         "refPer": 21.25,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 21.25,
+        "refPer": 21.25,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-025-5712acbf": [
@@ -993,6 +1209,15 @@
         "momoPer": null,
         "pchomePer": 60.0,
         "refPer": 60.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 96.0,
+        "refPer": 96.0,
         "discountPct": null,
         "verified": false
       }
@@ -1006,11 +1231,29 @@
         "refPer": 20.89,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 36.33,
+        "refPer": 36.33,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-027-8b6f3e60": [
       {
         "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 29.31,
+        "refPer": 29.31,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 29.31,
@@ -1028,11 +1271,29 @@
         "refPer": 109.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 109.0,
+        "refPer": 109.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-029-3ab98cb4": [
       {
         "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 109.0,
+        "refPer": 109.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 109.0,
@@ -1050,11 +1311,29 @@
         "refPer": 41.2,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 56.9,
+        "refPer": 56.9,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-031-d797a733": [
       {
         "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 16.58,
+        "refPer": 16.58,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 16.58,
@@ -1072,6 +1351,15 @@
         "refPer": 19.08,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 19.08,
+        "refPer": 19.08,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-033-a16bc373": [
@@ -1079,8 +1367,17 @@
         "runDate": "2026-12-19",
         "coupangPer": null,
         "momoPer": null,
-        "pchomePer": 599.0,
-        "refPer": 599.0,
+        "pchomePer": 1290.0,
+        "refPer": 1290.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 1290.0,
+        "refPer": 1290.0,
         "discountPct": null,
         "verified": false
       }
@@ -1094,6 +1391,15 @@
         "refPer": 990.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 990.0,
+        "refPer": 990.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-035-de8fcdda": [
@@ -1101,8 +1407,17 @@
         "runDate": "2026-12-19",
         "coupangPer": null,
         "momoPer": null,
-        "pchomePer": 1690.0,
-        "refPer": 1690.0,
+        "pchomePer": 3590.0,
+        "refPer": 3590.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 3590.0,
+        "refPer": 3590.0,
         "discountPct": null,
         "verified": false
       }
@@ -1110,6 +1425,15 @@
     "sku-036-396906aa": [
       {
         "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 1990.0,
+        "refPer": 1990.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 1990.0,
@@ -1127,6 +1451,15 @@
         "refPer": 7199.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 7199.0,
+        "refPer": 7199.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-038-ff46bf5e": [
@@ -1134,8 +1467,17 @@
         "runDate": "2026-12-19",
         "coupangPer": null,
         "momoPer": null,
-        "pchomePer": 3490.0,
-        "refPer": 3490.0,
+        "pchomePer": 5290.0,
+        "refPer": 5290.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 5290.0,
+        "refPer": 5290.0,
         "discountPct": null,
         "verified": false
       }
@@ -1149,6 +1491,15 @@
         "refPer": 990.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 990.0,
+        "refPer": 990.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-040-f210d234": [
@@ -1156,8 +1507,17 @@
         "runDate": "2026-12-19",
         "coupangPer": null,
         "momoPer": null,
-        "pchomePer": 1199.0,
-        "refPer": 1199.0,
+        "pchomePer": 1990.0,
+        "refPer": 1990.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 1990.0,
+        "refPer": 1990.0,
         "discountPct": null,
         "verified": false
       }
@@ -1167,8 +1527,17 @@
         "runDate": "2026-12-19",
         "coupangPer": null,
         "momoPer": null,
-        "pchomePer": 365.0,
-        "refPer": 365.0,
+        "pchomePer": 799.0,
+        "refPer": 799.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 799.0,
+        "refPer": 799.0,
         "discountPct": null,
         "verified": false
       }
@@ -1176,6 +1545,15 @@
     "sku-042-9619e248": [
       {
         "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 490.0,
+        "refPer": 490.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 490.0,
@@ -1193,11 +1571,29 @@
         "refPer": 32511.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 32511.0,
+        "refPer": 32511.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-044-494ce8da": [
       {
         "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 30900.0,
+        "refPer": 30900.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 30900.0,
@@ -1211,8 +1607,17 @@
         "runDate": "2026-12-19",
         "coupangPer": null,
         "momoPer": null,
-        "pchomePer": 15490.0,
-        "refPer": 15490.0,
+        "pchomePer": 30990.0,
+        "refPer": 30990.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 30990.0,
+        "refPer": 30990.0,
         "discountPct": null,
         "verified": false
       }
@@ -1220,6 +1625,15 @@
     "sku-046-b5851d7f": [
       {
         "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 4490.0,
+        "refPer": 4490.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 4490.0,
@@ -1237,226 +1651,445 @@
         "refPer": 4390.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 4390.0,
+        "refPer": 4390.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-048-72cf85b5": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 18900.0,
+        "refPer": 18900.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 19900.0,
+        "refPer": 19900.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-049-4605b5a5": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 22900.0,
+        "refPer": 22900.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 22900.0,
+        "refPer": 22900.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-050-dca79ba2": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 26400.0,
+        "refPer": 26400.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 26400.0,
+        "refPer": 26400.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-051-bc8d46a6": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 27400.0,
+        "refPer": 27400.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 28400.0,
+        "refPer": 28400.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-052-dbbae2d2": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 45900.0,
+        "refPer": 45900.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 46900.0,
+        "refPer": 46900.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-053-5a107b69": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 49900.0,
+        "refPer": 49900.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 50900.0,
+        "refPer": 50900.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-054-a6580ea5": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 31400.0,
+        "refPer": 31400.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 32900.0,
+        "refPer": 32900.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-055-0ba6ecf1": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 36999.0,
+        "refPer": 36999.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 36999.0,
+        "refPer": 36999.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-056-26841031": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 43400.0,
+        "refPer": 43400.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 44900.0,
+        "refPer": 44900.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-057-ec1dd404": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 41613.0,
+        "refPer": 41613.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 42900.0,
+        "refPer": 42900.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-058-cf777b91": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 27900.0,
+        "refPer": 27900.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 27900.0,
+        "refPer": 27900.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-059-ba1c6440": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 14980.0,
+        "refPer": 14980.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 14980.0,
+        "refPer": 14980.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-060-fd38bec8": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 15800.0,
+        "refPer": 15800.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 15800.0,
+        "refPer": 15800.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-061-2fb6d6c9": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 6490.0,
+        "refPer": 6490.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 6490.0,
+        "refPer": 6490.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-062-cb337cc1": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 13150.0,
+        "refPer": 13150.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 13150.0,
+        "refPer": 13150.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-063-bc2757d9": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 13000.0,
+        "refPer": 13000.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 13000.0,
+        "refPer": 13000.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-064-8f666eb2": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 5790.0,
+        "refPer": 5790.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 5790.0,
+        "refPer": 5790.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-065-7a33e57a": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 2990.0,
+        "refPer": 2990.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 2990.0,
+        "refPer": 2990.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-066-cb0b54aa": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 16999.0,
+        "refPer": 16999.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 16999.0,
+        "refPer": 16999.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-067-caa01a43": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 14990.0,
+        "refPer": 14990.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 14990.0,
+        "refPer": 14990.0,
+        "discountPct": null,
+        "verified": false
+      }
+    ],
+    "sku-068-a12d6902": [
+      {
+        "runDate": "2026-12-19",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 2590.0,
+        "refPer": 2590.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-20",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 2590.0,
+        "refPer": 2590.0,
+        "discountPct": null,
+        "verified": false
       }
     ]
   },
   "lastVerifiedQuotes": [
     {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-016-152f17c1",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/294273295564810?itemId=286006540468229&vendorItemId=286005571600384",
-      "total_price": 120.0,
-      "packs": 4,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "Kid-O 三明治餅乾 136g 4袋 奶油",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-016-152f17c1",
-      "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DBACD6-A900BJ5SB",
-      "total_price": 59.0,
-      "packs": 1,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "KID-O 日清三明治餅乾-奶油口味 136g",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-18",
-      "sku_id": "sku-014-3410ebd5",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-18T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/699028597489730?itemId=699028597424198&vendorItemId=699028597506097",
-      "total_price": 269.0,
-      "packs": 1,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "ANKER 240W Type-C-Type-C 耐髒充電線 A8060 1.8m 墨黑色 1個",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-014-3410ebd5",
-      "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DCACQS-A900HQJLM",
-      "total_price": 419.0,
-      "packs": 1,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "Anker 授權直營 A82E2 超軟充電線 Type-C 240W 1.8m(黑白/Type-C充電線/安卓/iPhone17/16/筆電/Switch)",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-18",
-      "sku_id": "sku-005-3b8b03a2",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-18T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/280112700309507?itemId=222204503490560&vendorItemId=753454708195387",
-      "total_price": 360.0,
-      "packs": 12,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "義美 小泡芙 香濃牛奶 57g 12包",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-005-3b8b03a2",
-      "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DBACVN-A900K0MK1",
-      "total_price": 520.0,
-      "packs": 12,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "義美 小泡芙(藍莓/香焙咖啡)57g*12包/組",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-18",
-      "sku_id": "sku-022-565bbe47",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-18T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/722704344563732?itemId=722705275699275&vendorItemId=722705275830330",
-      "total_price": 23900.0,
-      "packs": 1,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "Apple 2026 Apple Watch Ultra 4 黑色 49mm GPS + Cellular 鈦金屬錶殼 勃根地紅色高山錶環 L",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-022-565bbe47",
-      "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DYAJC6-A900KMTC0",
-      "total_price": 30900.0,
-      "packs": 1,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "Apple 蘋果 Watch Ultra 4 GPS + LTE 49mm 原色鈦金屬錶殼搭配原色鈦金屬米蘭式錶環",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-001-34ac1469",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/499795261046792?itemId=600586059743238&vendorItemId=600586059677696",
-      "total_price": 1383.0,
-      "packs": 1,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "Apple 2025 MagSafe 充電器 2m 台灣公司貨 白色",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-001-34ac1469",
-      "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DYAJD2-A900J8EMG",
-      "total_price": 1790.0,
-      "packs": 1,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "MagSafe 充電器 (2 公尺)",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-001-34ac1469",
       "platform": "apple",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:10:36+08:00",
       "url": "https://www.apple.com/tw/shop/product/mgdm4ta/a/magsafe-%E5%85%85%E9%9B%BB%E5%99%A8-2-%E5%85%AC%E5%B0%BA",
       "total_price": 1790.0,
       "packs": 1,
@@ -1473,55 +2106,13 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-004-34f3c5d1",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/296837391007747?itemId=296838548668419&vendorItemId=296838548668416",
-      "total_price": 184.0,
-      "packs": 16,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "glico PRETZ 百力滋 沙拉脆棒 8包117.6g×2袋",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-004-34f3c5d1",
+      "runDate": "2026-12-20",
+      "sku_id": "sku-001-34ac1469",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DBAEF0-A900I3E3M",
-      "total_price": 119.0,
-      "packs": 8,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "Glico 格力高 PRETZ百力滋 餅乾棒-8袋入(番茄野菜/野菜沙拉)",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-18",
-      "sku_id": "sku-019-5de5c21e",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-18T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/626251391615085?itemId=674052620304409&vendorItemId=674052620271627",
-      "total_price": 80999.0,
+      "fetched_at": "2026-12-20T19:10:35+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJD2-A900J8EMG",
+      "total_price": 1790.0,
       "packs": 1,
       "in_stock": true,
       "verified": true,
@@ -1532,162 +2123,15 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "Apple MacBook Pro 14吋 M5 晶片 太空黑色 M5 Pro 15核心CPU 16核心GPU 24GB 1TB 中文(注音)",
+      "raw_title": "MagSafe 充電器 (2 公尺)",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-020-5718a48d",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/722704340467780?itemId=722705640636416&vendorItemId=722705636507713",
-      "total_price": 7489.0,
-      "packs": 1,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "Apple Watch SE3 44mm GPS 午夜色 S/M",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-18",
-      "sku_id": "sku-010-bf32b747",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-18T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/276150433579009?itemId=283757714046982&vendorItemId=283755688181765",
-      "total_price": 209.04,
-      "packs": 12,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "Lay's 樂事 洋芋片 瑞士香濃起司 34g 12包",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-18",
-      "sku_id": "sku-011-11891167",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-18T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/151139534192641?itemId=256307080708123&vendorItemId=256307948912659",
-      "total_price": 209.04,
-      "packs": 12,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "Lay's 樂事 洋芋片 美國經典原味 34g 12包",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-18",
-      "sku_id": "sku-007-ce92d862",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-18T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/658521792036878?itemId=658521833914429&vendorItemId=658521833914415",
-      "total_price": 381.0,
-      "packs": 20,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "可樂果 mini蒜小辣 50g 20包",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-007-ce92d862",
-      "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DBARHH-A900HO0DH",
-      "total_price": 392.0,
-      "packs": 18,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "【可樂果+卡迪那】可樂果MiNi濃蒜口味+卡迪那小德薯濃厚茄汁口味 MiNi經典美味雙享組774g 共18包",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-002-d8be0e13",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/595388956377089?itemId=595388956327937&vendorItemId=595388956377088",
-      "total_price": 6250.0,
-      "packs": 1,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "Apple 2025 AirPods Pro 3 白色",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-002-d8be0e13",
-      "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JLHPE",
-      "total_price": 6599.0,
-      "packs": 1,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "Apple 蘋果 AirPods Pro 3",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-002-d8be0e13",
       "platform": "apple",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:10:37+08:00",
       "url": "https://www.apple.com/tw/shop/buy-airpods/airpods-pro-3",
       "total_price": 7490.0,
       "packs": 1,
@@ -1704,36 +2148,15 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-003-9f80b488",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/499795261095949?itemId=600586059694080&vendorItemId=600586055483396",
-      "total_price": 988.0,
-      "packs": 1,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "Apple 台灣公司貨 2025 MagSafe 充電器 1m 白色",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-003-9f80b488",
+      "runDate": "2026-12-20",
+      "sku_id": "sku-002-d8be0e13",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DYAJD2-1900JI7G4",
-      "total_price": 999.0,
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:10:37+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JLHPE",
+      "total_price": 6599.0,
       "packs": 1,
-      "in_stock": true,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -1742,15 +2165,15 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "Apple 蘋果 MagSafe 充電器 (1 公尺)",
+      "raw_title": "AirPods Pro 3",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-003-9f80b488",
       "platform": "apple",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:10:39+08:00",
       "url": "https://www.apple.com/tw/shop/product/mgd74ta/a/magsafe-%E5%85%85%E9%9B%BB%E5%99%A8-1-%E5%85%AC%E5%B0%BA",
       "total_price": 1290.0,
       "packs": 1,
@@ -1767,15 +2190,15 @@
       "error": null
     },
     {
-      "runDate": "2026-12-18",
-      "sku_id": "sku-018-4e553081",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-18T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/276585340977155?itemId=319341878820870&vendorItemId=268996309909504",
-      "total_price": 285.0,
-      "packs": 12,
-      "in_stock": true,
+      "runDate": "2026-12-20",
+      "sku_id": "sku-003-9f80b488",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:10:38+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJD2-1900JI7G4",
+      "total_price": 999.0,
+      "packs": 1,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -1784,18 +2207,18 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "乖乖 孔雀餅乾 75g 12包",
+      "raw_title": "MagSafe 充電器 (1 公尺)",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-018-4e553081",
+      "runDate": "2026-12-20",
+      "sku_id": "sku-004-34f3c5d1",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DBAC0H-A900HPEZ6",
-      "total_price": 285.0,
-      "packs": 12,
+      "fetched_at": "2026-12-20T19:10:40+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DBAEF0-A900I3E3M",
+      "total_price": 119.0,
+      "packs": 8,
       "in_stock": true,
       "verified": true,
       "rating": null,
@@ -1805,39 +2228,81 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "小孔雀餅乾-原味75g(12包/箱)",
+      "raw_title": "Glico 格力高 PRETZ百力滋 餅乾棒-8袋入(番茄野菜/野菜沙拉)",
       "error": null
     },
     {
-      "runDate": "2026-12-18",
-      "sku_id": "sku-015-7596f8be",
-      "platform": "coupang",
-      "status": "ok",
-      "fetched_at": "2026-12-18T00:00:00+08:00",
-      "url": "https://www.tw.coupang.com/products/283840832569356?itemId=271041293139985&vendorItemId=271042345943045",
-      "total_price": 360.0,
-      "packs": 20,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "華元 波的多洋芋片 黑胡椒牛排口味 34g 20包",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-006-104e2f8c",
+      "runDate": "2026-12-20",
+      "sku_id": "sku-005-3b8b03a2",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:10:41+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBACVN-A900K0MK1",
       "total_price": 520.0,
       "packs": 12,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "【義美】小泡芙(藍莓/香焙咖啡)57g*12包/組",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-006-104e2f8c",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:10:42+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DBACVN-A900K0MK1",
+      "total_price": 520.0,
+      "packs": 12,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "【義美】小泡芙(藍莓/香焙咖啡)57g*12包/組",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-007-ce92d862",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:10:42+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DBAC23-A900HLKUQ",
+      "total_price": 100.0,
+      "packs": 4,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "可樂果MiNi系列 (口味任選)",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-008-8db26251",
+      "platform": "pchome",
+      "status": "ok",
+      "fetched_at": "2026-12-20T19:10:44+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DBAC02-A900HERMG",
+      "total_price": 239.0,
+      "packs": 12,
       "in_stock": true,
       "verified": true,
       "rating": null,
@@ -1847,15 +2312,141 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "義美 小泡芙(藍莓/香焙咖啡)57g*12包/組",
+      "raw_title": "Lay's 樂事 樂事&波樂&大波浪洋芋片系列12包/箱裝(原味/海苔/香濃起司/青檸/厚牛/肋排/雞腿/東京照燒/椒香嫩雞)",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
+      "sku_id": "sku-009-1acdcc50",
+      "platform": "pchome",
+      "status": "ok",
+      "fetched_at": "2026-12-20T19:10:45+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DBAC02-A900HERMG",
+      "total_price": 239.0,
+      "packs": 12,
+      "in_stock": true,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "Lay's 樂事 樂事&波樂&大波浪洋芋片系列12包/箱裝(原味/海苔/香濃起司/青檸/厚牛/肋排/雞腿/東京照燒/椒香嫩雞)",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-010-bf32b747",
+      "platform": "pchome",
+      "status": "ok",
+      "fetched_at": "2026-12-20T19:10:46+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DBAC02-A900HERMG",
+      "total_price": 239.0,
+      "packs": 12,
+      "in_stock": true,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "Lay's 樂事 樂事&波樂&大波浪洋芋片系列12包/箱裝(原味/海苔/香濃起司/青檸/厚牛/肋排/雞腿/東京照燒/椒香嫩雞)",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-012-59772b09",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:10:48+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DBAEFD-A900IIMLL",
+      "total_price": 39.0,
+      "packs": 3,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "小瓜呆脆笛酥 3入/盒",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-014-3410ebd5",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:10:50+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DCACQS-A900HQJLM",
+      "total_price": 419.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "Anker  240W Type-C 超軟充電線-1.8m",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-016-152f17c1",
+      "platform": "coupang",
+      "status": "ok",
+      "fetched_at": "2026-12-19T22:57:00+08:00",
+      "url": "https://www.tw.coupang.com/products/294273295564810?itemId=286006540468229&vendorItemId=286005571600384",
+      "total_price": 120.0,
+      "packs": 4,
+      "in_stock": true,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": null,
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-016-152f17c1",
+      "platform": "pchome",
+      "status": "ok",
+      "fetched_at": "2026-12-20T19:10:52+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DBACD6-A900BJ5SB",
+      "total_price": 59.0,
+      "packs": 1,
+      "in_stock": true,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "KID-O 日清三明治餅乾-奶油口味 136g",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
       "sku_id": "sku-017-3c828e9d",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:10:53+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAEGZ-A900H98PV",
       "total_price": 39.0,
       "packs": 1,
@@ -1872,13 +2463,13 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-008-8db26251",
+      "runDate": "2026-12-20",
+      "sku_id": "sku-018-4e553081",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DBAC02-A900HERMG",
-      "total_price": 239.0,
+      "fetched_at": "2026-12-20T19:10:54+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DBAC0H-A900HPEZ6",
+      "total_price": 285.0,
       "packs": 12,
       "in_stock": true,
       "verified": true,
@@ -1889,19 +2480,19 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "Lay's 樂事 樂事&波樂&大波浪洋芋片系列12包/箱裝(原味/海苔/香濃起司/青檸/厚牛/肋排/雞腿/東京照燒/椒香嫩雞)",
+      "raw_title": "小孔雀餅乾-原味75g(12包/箱)",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-009-1acdcc50",
+      "runDate": "2026-12-20",
+      "sku_id": "sku-019-5de5c21e",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DBAC02-A900HERMG",
-      "total_price": 239.0,
-      "packs": 12,
-      "in_stock": true,
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:10:55+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJFE-A900KMY6I",
+      "total_price": 97900.0,
+      "packs": 1,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -1910,17 +2501,38 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "Lay's 樂事 樂事&波樂&大波浪洋芋片系列12包/箱裝(原味/海苔/香濃起司/青檸/厚牛/肋排/雞腿/東京照燒/椒香嫩雞)",
+      "raw_title": "MacBook Pro 14 M5 Pro 晶片 PROLED XDR display 15核心 CPU、16核心 GPU、24GB 統一記憶體、1TB SSD",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-021-1eac4af5",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:10:57+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJF2-1900K7A2W",
-      "total_price": 23900.0,
+      "total_price": 24900.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "iPad Air 11吋 M4 128G WiFi",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-022-565bbe47",
+      "platform": "pchome",
+      "status": "ok",
+      "fetched_at": "2026-12-20T19:00:57+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJC6-A900KMTC0",
+      "total_price": 30900.0,
       "packs": 1,
       "in_stock": true,
       "verified": true,
@@ -1931,36 +2543,15 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "Apple 蘋果 iPad Air 11吋 M4 128G WiFi",
+      "raw_title": "Apple 蘋果 Watch Ultra 4 GPS + LTE 49mm 原色鈦金屬錶殼搭配原色鈦金屬米蘭式錶環",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
-      "sku_id": "sku-012-59772b09",
-      "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DBAEFD-A900IIMLL",
-      "total_price": 39.0,
-      "packs": 3,
-      "in_stock": true,
-      "verified": true,
-      "rating": null,
-      "review_count": null,
-      "sales_rank": null,
-      "expiry_date": null,
-      "wow_total": null,
-      "seller_type": null,
-      "warranty_note": null,
-      "raw_title": "可口奶滋 小瓜呆脆笛酥 3入/盒 54g(巧克力/草莓)",
-      "error": null
-    },
-    {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-023-026e88df",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:11:00+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC0H-A58156735",
       "total_price": 99.0,
       "packs": 4,
@@ -1977,11 +2568,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-024-d7636a5a",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:11:00+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC0H-A9008B8VH",
       "total_price": 255.0,
       "packs": 12,
@@ -1998,15 +2589,15 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-025-5712acbf",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DBBZ6B-1900KG65S",
-      "total_price": 360.0,
-      "packs": 6,
-      "in_stock": true,
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:01+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DBAC07-A900JHY3D",
+      "total_price": 96.0,
+      "packs": 1,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -2015,19 +2606,19 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "義美生醫 W PROTEIN夾心酥-黑炫可可(40g*6包/盒)x3",
+      "raw_title": "義美夾心酥經濟包系列 (口味任選)",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-026-38482b40",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DBAEHM-1900I4UUF",
-      "total_price": 376.0,
-      "packs": 18,
-      "in_stock": true,
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:02+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DBAEHM-A900HQO9M",
+      "total_price": 109.0,
+      "packs": 3,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -2036,15 +2627,36 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "奧利奧 三明治餅乾6條+捲心酥18包",
+      "raw_title": "奧利奧三明治餅乾3入/盒(多口味可選)",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
+      "sku_id": "sku-027-8b6f3e60",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:03+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DBAE6W-A900KR529",
+      "total_price": 469.0,
+      "packs": 16,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "【麗滋】小圓餅乾(100公克X16入/箱)",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
       "sku_id": "sku-028-a246235b",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:11:04+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC0O-A9008Z6MU",
       "total_price": 109.0,
       "packs": 1,
@@ -2061,11 +2673,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-029-3ab98cb4",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:11:05+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC0O-A9008XLKX",
       "total_price": 109.0,
       "packs": 1,
@@ -2082,11 +2694,32 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
+      "sku_id": "sku-030-38ddffb9",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:05+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DBACNZ-A900J1ZW2",
+      "total_price": 569.0,
+      "packs": 10,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "【卡迪那95℃ 】鮮脆薯條鹽味 60公克 X 10入 ",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
       "sku_id": "sku-031-d797a733",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:11:06+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC23-A900FKJW7",
       "total_price": 199.0,
       "packs": 12,
@@ -2103,15 +2736,15 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-032-66e7513d",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:07+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC04-A900JD17R",
       "total_price": 229.0,
       "packs": 12,
-      "in_stock": true,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -2120,19 +2753,19 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "湖池屋 卡辣姆久 勁辣唐辛子洋芋片x1箱 (28gx12入/箱) 〔平切/厚切〕",
+      "raw_title": "湖池屋 卡辣姆久洋芋片 勁辣唐辛子 28gX12入/箱(平切/厚切)",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-033-a16bc373",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DSAR0V-A900BG55G",
-      "total_price": 599.0,
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:08+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DSARBJ-A900KGCKA",
+      "total_price": 1290.0,
       "packs": 1,
-      "in_stock": true,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -2141,15 +2774,15 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "Logitech 羅技 M331 無線靜音滑鼠(黑)",
+      "raw_title": "羅技G G304 X LIGHTSPEED 無線遊戲滑鼠",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-034-c136c7d7",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:11:09+08:00",
       "url": "https://24h.pchome.com.tw/prod/DCBE2G-A900BIFE4",
       "total_price": 990.0,
       "packs": 1,
@@ -2166,15 +2799,15 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-035-de8fcdda",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DSAR0S-A900HBLXA",
-      "total_price": 1690.0,
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:10+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DSAR0X-A900J9S6Y",
+      "total_price": 3590.0,
       "packs": 1,
-      "in_stock": true,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -2183,15 +2816,15 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "Logitech 羅技 MX Anywhere 2S無線滑鼠",
+      "raw_title": "羅技 MX Master 4 無線滑鼠",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-036-396906aa",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:11:10+08:00",
       "url": "https://24h.pchome.com.tw/prod/DSAR1Z-A900EZHSV",
       "total_price": 1990.0,
       "packs": 1,
@@ -2208,15 +2841,15 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-037-36616f07",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DYAQ9D-A900F5TO2",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:11+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAQ9M-A900HBWLK",
       "total_price": 7199.0,
       "packs": 1,
-      "in_stock": true,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -2225,19 +2858,19 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "SONY 索尼 [ 公司貨 保固12+6] WH-1000XM5 主動式降噪旗艦藍牙耳機(頂級降噪 /極真音質/配戴舒適)",
+      "raw_title": "SONY WH-1000XM5 HD 無線降噪耳罩式耳機",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-038-ff46bf5e",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DYAQ9L-A900KBWDK",
-      "total_price": 3490.0,
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:12+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAQ9L-A900GIU88",
+      "total_price": 5290.0,
       "packs": 1,
-      "in_stock": true,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -2246,19 +2879,19 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "SONY 索尼 IER-M500 專業有線入耳式監聽耳機 (公司貨 保固12個月)",
+      "raw_title": "Sony WF-1000XM5 旗艦真無線藍牙耳機",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-039-b30df26d",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:13+08:00",
       "url": "https://24h.pchome.com.tw/prod/DCACQS-A900JS7YO",
       "total_price": 990.0,
       "packs": 1,
-      "in_stock": true,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -2267,19 +2900,19 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "Anker A121A 70W 2C1A GaN 氮化鎵 快充充電器(黑/白/可充筆電/平板/NS2/iPhone18/S26)",
+      "raw_title": "Anker A121A 70W 2C1A GaN快充充電器",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-040-f210d234",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DGBH73-A900BG0J1",
-      "total_price": 1199.0,
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:14+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAOFA-A900I84NN",
+      "total_price": 1990.0,
       "packs": 1,
-      "in_stock": true,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -2288,19 +2921,19 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "Anker 美國Type-C即USB-C轉HDMI連接線4K解析度轉接器A83120A2或A1(PowerExpand;超高清分辨率)適手機接上螢幕",
+      "raw_title": "Anker A1664 10000mAh  Qi2 超薄磁吸行動電源",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-041-18e1daa1",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DYAO44-A900I2UY0",
-      "total_price": 365.0,
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:15+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAOFG-A900ILF2V",
+      "total_price": 799.0,
       "packs": 1,
-      "in_stock": true,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -2309,15 +2942,15 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "Xiaomi 小米 行動電源 10000 22.5W Lite",
+      "raw_title": "小米 Xiaomi 磁吸自帶線行動電源 10000 33W",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-042-9619e248",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:11:16+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJD2-A900GAFRM",
       "total_price": 490.0,
       "packs": 1,
@@ -2334,11 +2967,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-043-1cecc797",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:11:16+08:00",
       "url": "https://24h.pchome.com.tw/prod/DHABAX-A900K93QJ",
       "total_price": 32511.0,
       "packs": 1,
@@ -2355,11 +2988,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-044-494ce8da",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:11:17+08:00",
       "url": "https://24h.pchome.com.tw/prod/DHAEKY-A900KIY24",
       "total_price": 30900.0,
       "packs": 1,
@@ -2376,15 +3009,15 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-045-7b901007",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DYAMBL-A900JQ4UY",
-      "total_price": 15490.0,
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:18+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DHBF85-1900KDPCM",
+      "total_price": 30990.0,
       "packs": 1,
-      "in_stock": true,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -2393,15 +3026,15 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "LENOVO 聯想 Yoga Tab TB710FU 11.1吋平板電腦 (12G/256G) (平板+鍵盤組合) 奶霜白",
+      "raw_title": "Lenovo Yoga Slim 7 14IPH11 83QM008MTW 灰 (Ultra 5 322/16G/512G SSD/W11/WUXGA/OLED/14)",
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-046-b5851d7f",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:11:19+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJHH-A900KRQCZ",
       "total_price": 4490.0,
       "packs": 1,
@@ -2418,11 +3051,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-20",
       "sku_id": "sku-047-73d3f929",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-19T00:00:00+08:00",
+      "fetched_at": "2026-12-20T19:11:20+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJG7-A900HGGC7",
       "total_price": 4390.0,
       "packs": 1,
@@ -2436,6 +3069,447 @@
       "seller_type": null,
       "warranty_note": null,
       "raw_title": "Apple Pencil Pro",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-048-72cf85b5",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:21+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJN5-1900K64X3",
+      "total_price": 19900.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "iPad 第11代 128G LTE",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-049-4605b5a5",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:21+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJK5-1900KMQXP",
+      "total_price": 22900.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "iPad mini (A20 Pro) 8.5 吋 128GB WiFi",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-050-dca79ba2",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:22+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJK6-1900KMRXP",
+      "total_price": 26400.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "iPad mini (A20 Pro) 8.5 吋 256GB WiFi",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-051-bc8d46a6",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:23+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJF3-1900K79YQ",
+      "total_price": 28400.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "iPad Air 11吋 M4 256G WiFi",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-052-dbbae2d2",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:24+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJBU-1900K7S8Y",
+      "total_price": 46900.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "Apple iPad Pro M5 11吋 256G LTE",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-053-5a107b69",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:25+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJBY-1900K7SD4",
+      "total_price": 50900.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "Apple iPad Pro M5 13吋 256G WiFi",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-054-a6580ea5",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:26+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2X-A900J9CTH",
+      "total_price": 32900.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "Apple iPhone 17 (256G)",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-055-0ba6ecf1",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:27+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ87-1900J84CN",
+      "total_price": 36999.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "Apple iPhone 17 Pro (256G)",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-056-26841031",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:27+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNZ-A900KFJI9",
+      "total_price": 44900.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "Apple iPhone 18 Pro (256GB)",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-057-ec1dd404",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:28+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJIR-A900K5QKY",
+      "total_price": 42900.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "MacBook Air 13 M5 晶片配備 10 核心 CPU、8 核心 GPU、16 核心神經網路引擎 16GB 記憶體 512GB SSD",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-058-cf777b91",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:29+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJFD-1900KKGVK",
+      "total_price": 27900.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "Mac mini M6 晶片配備 12 核心 CPU、12 核心 GPU、雙 16 核心神經網路引擎 、16GB記憶體 256GB SSD",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-059-ba1c6440",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:30+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DGBJRG-A900KGVSW",
+      "total_price": 14980.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "任天堂 Nintendo Switch2 主機",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-060-fd38bec8",
+      "platform": "pchome",
+      "status": "ok",
+      "fetched_at": "2026-12-20T19:11:31+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DGCT18-A900J9IRF",
+      "total_price": 15800.0,
+      "packs": 1,
+      "in_stock": true,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "Bose QuietComfort Ultra 消噪耳機 II (第二代) 霧白色",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-061-2fb6d6c9",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:32+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DSBC4Y-A900HTB6U",
+      "total_price": 6490.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "MARSHALL 攜帶式藍牙喇叭 Emberton III",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-062-cb337cc1",
+      "platform": "pchome",
+      "status": "ok",
+      "fetched_at": "2026-12-20T19:11:32+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DGCI9J-A900KLMI7",
+      "total_price": 13150.0,
+      "packs": 1,
+      "in_stock": true,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "DJI Osmo Pocket 3 全能套裝+螢幕&鏡頭保護貼+SL-15拭鏡布+0632手繩 (公司貨)",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-063-bc2757d9",
+      "platform": "pchome",
+      "status": "ok",
+      "fetched_at": "2026-12-20T19:11:33+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DGCI7Z-A900K80R6",
+      "total_price": 13000.0,
+      "packs": 1,
+      "in_stock": true,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "Insta360 ACE PRO 2  創作者套裝 公司貨",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-064-8f666eb2",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:34+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DSABP4-A900I8GSV",
+      "total_price": 5790.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "BENQ ScreenBar Halo2 螢幕智能掛燈 無線旋鈕版",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-065-7a33e57a",
+      "platform": "pchome",
+      "status": "ok",
+      "fetched_at": "2026-12-20T19:11:35+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DSAR0V-A900GEH7M",
+      "total_price": 2990.0,
+      "packs": 1,
+      "in_stock": true,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "羅技 MX KEYS S 無線智能鍵盤 - 石墨灰",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-066-cb0b54aa",
+      "platform": "pchome",
+      "status": "ok",
+      "fetched_at": "2026-12-20T19:11:36+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DRAH31-A900J9GWV",
+      "total_price": 16999.0,
+      "packs": 1,
+      "in_stock": true,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "SAMSUNG 三星 990 PRO 2TB NVMe M.2 2280 PCIe 固態硬碟 (MZ-V9P2T0BW)",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-067-caa01a43",
+      "platform": "pchome",
+      "status": "oos",
+      "fetched_at": "2026-12-20T19:11:37+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DXAO6O-A900G40SO",
+      "total_price": 14990.0,
+      "packs": 1,
+      "in_stock": false,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "GARMIN Forerunner 265 GPS智慧跑錶",
+      "error": null
+    },
+    {
+      "runDate": "2026-12-20",
+      "sku_id": "sku-068-a12d6902",
+      "platform": "pchome",
+      "status": "ok",
+      "fetched_at": "2026-12-20T19:11:38+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYBA1M-A900HZEME",
+      "total_price": 2590.0,
+      "packs": 1,
+      "in_stock": true,
+      "verified": true,
+      "rating": null,
+      "review_count": null,
+      "sales_rank": null,
+      "expiry_date": null,
+      "wow_total": null,
+      "seller_type": null,
+      "warranty_note": null,
+      "raw_title": "Anker A2683 200W桌面充電器( 4個 USB-C接口 ; 2 USB-A接口)",
       "error": null
     }
   ]
