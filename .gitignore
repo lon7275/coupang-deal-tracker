@@ -10,6 +10,7 @@ data/runs/
 data/last_run_report.json
 data/manual_template.json
 data/manual_quotes.json
+!data/price_history.json
 logs/
 *.log
 .env
