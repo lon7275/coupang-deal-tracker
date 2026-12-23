@@ -1,13 +1,13 @@
 {
   "mode": "leaderboard",
   "summary": {
-    "run_date": "2026-12-22",
-    "run_timestamp": "2026-12-22 15:59",
+    "run_date": "2026-12-23",
+    "run_timestamp": "2026-12-23 15:54",
     "total_items": 68,
-    "hot_gap_count": 11,
+    "hot_gap_count": 12,
     "good_gap_count": 5,
     "reverse_count": 2,
-    "live_market_count": 62,
+    "live_market_count": 64,
     "live_coupang_count": 0,
     "blocked_count": 84,
     "max_gap_pct": 49.2,
@@ -176,6 +176,15 @@
           "refPer": 59.0,
           "discountPct": 49.2,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 30.0,
+          "momoPer": 31.0,
+          "pchomePer": 59.0,
+          "refPer": 59.0,
+          "discountPct": 49.2,
+          "verified": false
         }
       ]
     },
@@ -289,6 +298,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": 269.0,
+          "momoPer": 269.0,
+          "pchomePer": 419.0,
+          "refPer": 419.0,
+          "discountPct": 35.8,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": 269.0,
           "momoPer": 269.0,
           "pchomePer": 419.0,
@@ -414,6 +432,15 @@
           "refPer": 43.33,
           "discountPct": 30.8,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 30.0,
+          "momoPer": null,
+          "pchomePer": 43.33,
+          "refPer": 43.33,
+          "discountPct": 30.8,
+          "verified": false
         }
       ]
     },
@@ -532,6 +559,143 @@
           "pchomePer": 25.0,
           "refPer": 25.0,
           "discountPct": 23.8,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 19.05,
+          "momoPer": null,
+          "pchomePer": 25.0,
+          "refPer": 25.0,
+          "discountPct": 23.8,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "skuId": "sku-022-565bbe47",
+      "title": "Apple 2026 Apple Watch Ultra 4 黑色 49mm GPS + Cellular 鈦金屬錶殼 勃根地紅色高山錶環 L",
+      "brand": "Apple",
+      "flavor": "Apple Watch Ultra 4 GPS+行動網路 49mm 鈦金屬・高山錶環 勃根地紅",
+      "category": "Apple 生態",
+      "isSnack": false,
+      "grams": null,
+      "gPerNtd": null,
+      "clawScore": null,
+      "tier": "hot",
+      "gapPct": 22.7,
+      "savePer": 7000.0,
+      "saveTotal": 7000.0,
+      "coupangPer": 23900.0,
+      "coupangTotal": 23900.0,
+      "coupangPacks": 1,
+      "coupangUrl": "https://www.tw.coupang.com/products/722704344563732?itemId=722705275699275&vendorItemId=722705275830330",
+      "coupangLive": false,
+      "coupangSourceKind": "history_verified",
+      "coupangRefDate": "2026-12-18",
+      "coupangBlocked": true,
+      "coupangOos": false,
+      "marketSource": "pchome",
+      "marketSourceLabel": "PChome 24h",
+      "marketPer": 30900.0,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DYAJC6-A900KMQNP",
+      "marketTitle": "Apple 蘋果 Watch Ultra 4 GPS + LTE 49mm 黑色鈦金屬錶殼搭配黑色鈦金屬米蘭式錶環",
+      "marketLive": true,
+      "pchomePer": 30900.0,
+      "pchomeTotal": 30900.0,
+      "pchomePacks": 1,
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJC6-A900KMQNP",
+      "pchomeLive": true,
+      "pchomeOos": false,
+      "momoPer": 26505.0,
+      "momoTotal": 26505.0,
+      "momoPacks": 1,
+      "momoUrl": "https://www.momoshop.com.tw/product/15700671",
+      "momoLive": false,
+      "applePer": null,
+      "appleUrl": null,
+      "appleLive": false,
+      "appleGapPct": null,
+      "history": [
+        {
+          "runDate": "2026-12-15",
+          "coupangPer": 25300.0,
+          "momoPer": 26505.0,
+          "pchomePer": 25947.0,
+          "refPer": 25947.0,
+          "discountPct": 2.5,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-16",
+          "coupangPer": 25800.0,
+          "momoPer": 26505.0,
+          "pchomePer": 25947.0,
+          "refPer": 25947.0,
+          "discountPct": 0.6,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-17",
+          "coupangPer": 23800.0,
+          "momoPer": 26505.0,
+          "pchomePer": 25947.0,
+          "refPer": 25947.0,
+          "discountPct": 8.3,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-18",
+          "coupangPer": 23900.0,
+          "momoPer": 27900.0,
+          "pchomePer": null,
+          "refPer": 27900.0,
+          "discountPct": 14.3,
+          "verified": true
+        },
+        {
+          "runDate": "2026-12-19",
+          "coupangPer": 23900.0,
+          "momoPer": 26505.0,
+          "pchomePer": 30900.0,
+          "refPer": 30900.0,
+          "discountPct": 22.7,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-20",
+          "coupangPer": 23900.0,
+          "momoPer": 26505.0,
+          "pchomePer": 30900.0,
+          "refPer": 30900.0,
+          "discountPct": 22.7,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-21",
+          "coupangPer": 23900.0,
+          "momoPer": 26505.0,
+          "pchomePer": null,
+          "refPer": 26505.0,
+          "discountPct": 9.8,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-22",
+          "coupangPer": 23900.0,
+          "momoPer": 26505.0,
+          "pchomePer": null,
+          "refPer": 26505.0,
+          "discountPct": 9.8,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 23900.0,
+          "momoPer": 26505.0,
+          "pchomePer": 30900.0,
+          "refPer": 30900.0,
+          "discountPct": 22.7,
           "verified": false
         }
       ]
@@ -652,6 +816,15 @@
           "refPer": 1790.0,
           "discountPct": 22.7,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 1383.0,
+          "momoPer": 1750.0,
+          "pchomePer": 1790.0,
+          "refPer": 1790.0,
+          "discountPct": 22.7,
+          "verified": false
         }
       ]
     },
@@ -729,6 +902,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": 11.5,
+          "momoPer": null,
+          "pchomePer": 14.88,
+          "refPer": 14.88,
+          "discountPct": 22.7,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": 11.5,
           "momoPer": null,
           "pchomePer": 14.88,
@@ -854,6 +1036,15 @@
           "refPer": 97900.0,
           "discountPct": 17.3,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 80999.0,
+          "momoPer": null,
+          "pchomePer": 97900.0,
+          "refPer": 97900.0,
+          "discountPct": 17.3,
+          "verified": false
         }
       ]
     },
@@ -973,6 +1164,15 @@
           "refPer": 8900.0,
           "discountPct": 15.9,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 7489.0,
+          "momoPer": 8900.0,
+          "pchomePer": null,
+          "refPer": 8900.0,
+          "discountPct": 15.9,
+          "verified": false
         }
       ]
     },
@@ -999,17 +1199,17 @@
       "coupangRefDate": "2026-12-18",
       "coupangBlocked": true,
       "coupangOos": false,
-      "marketSource": "momo",
-      "marketSourceLabel": "momo",
+      "marketSource": "pchome",
+      "marketSourceLabel": "PChome 24h",
       "marketPer": 19.92,
-      "marketUrl": "https://www.momoshop.com.tw/product/7411238",
-      "marketTitle": null,
-      "marketLive": false,
-      "pchomePer": null,
-      "pchomeTotal": null,
-      "pchomePacks": 1,
-      "pchomeUrl": null,
-      "pchomeLive": false,
+      "marketUrl": "https://24h.pchome.com.tw/prod/DBAC02-A900HERMG",
+      "marketTitle": "Lay's 樂事 樂事&波樂&大波浪洋芋片系列12包/箱裝(原味/海苔/香濃起司/青檸/厚牛/肋排/雞腿/東京照燒/椒香嫩雞)",
+      "marketLive": true,
+      "pchomePer": 19.92,
+      "pchomeTotal": 239.0,
+      "pchomePacks": 12,
+      "pchomeUrl": "https://24h.pchome.com.tw/prod/DBAC02-A900HERMG",
+      "pchomeLive": true,
       "pchomeOos": false,
       "momoPer": 19.92,
       "momoTotal": 239.0,
@@ -1089,6 +1289,15 @@
           "coupangPer": 17.42,
           "momoPer": 19.92,
           "pchomePer": null,
+          "refPer": 19.92,
+          "discountPct": 12.6,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 17.42,
+          "momoPer": 19.92,
+          "pchomePer": 19.92,
           "refPer": 19.92,
           "discountPct": 12.6,
           "verified": false
@@ -1211,124 +1420,14 @@
           "refPer": 19.92,
           "discountPct": 12.6,
           "verified": false
-        }
-      ]
-    },
-    {
-      "skuId": "sku-022-565bbe47",
-      "title": "Apple 2026 Apple Watch Ultra 4 黑色 49mm GPS + Cellular 鈦金屬錶殼 勃根地紅色高山錶環 L",
-      "brand": "Apple",
-      "flavor": "Apple Watch Ultra 4 GPS+行動網路 49mm 鈦金屬・高山錶環 勃根地紅",
-      "category": "Apple 生態",
-      "isSnack": false,
-      "grams": null,
-      "gPerNtd": null,
-      "clawScore": null,
-      "tier": "close",
-      "gapPct": 9.8,
-      "savePer": 2605.0,
-      "saveTotal": 2605.0,
-      "coupangPer": 23900.0,
-      "coupangTotal": 23900.0,
-      "coupangPacks": 1,
-      "coupangUrl": "https://www.tw.coupang.com/products/722704344563732?itemId=722705275699275&vendorItemId=722705275830330",
-      "coupangLive": false,
-      "coupangSourceKind": "history_verified",
-      "coupangRefDate": "2026-12-18",
-      "coupangBlocked": true,
-      "coupangOos": false,
-      "marketSource": "momo",
-      "marketSourceLabel": "momo",
-      "marketPer": 26505.0,
-      "marketUrl": "https://www.momoshop.com.tw/product/15700671",
-      "marketTitle": null,
-      "marketLive": false,
-      "pchomePer": null,
-      "pchomeTotal": null,
-      "pchomePacks": 1,
-      "pchomeUrl": null,
-      "pchomeLive": false,
-      "pchomeOos": false,
-      "momoPer": 26505.0,
-      "momoTotal": 26505.0,
-      "momoPacks": 1,
-      "momoUrl": "https://www.momoshop.com.tw/product/15700671",
-      "momoLive": false,
-      "applePer": null,
-      "appleUrl": null,
-      "appleLive": false,
-      "appleGapPct": null,
-      "history": [
-        {
-          "runDate": "2026-12-15",
-          "coupangPer": 25300.0,
-          "momoPer": 26505.0,
-          "pchomePer": 25947.0,
-          "refPer": 25947.0,
-          "discountPct": 2.5,
-          "verified": false
         },
         {
-          "runDate": "2026-12-16",
-          "coupangPer": 25800.0,
-          "momoPer": 26505.0,
-          "pchomePer": 25947.0,
-          "refPer": 25947.0,
-          "discountPct": 0.6,
-          "verified": false
-        },
-        {
-          "runDate": "2026-12-17",
-          "coupangPer": 23800.0,
-          "momoPer": 26505.0,
-          "pchomePer": 25947.0,
-          "refPer": 25947.0,
-          "discountPct": 8.3,
-          "verified": false
-        },
-        {
-          "runDate": "2026-12-18",
-          "coupangPer": 23900.0,
-          "momoPer": 27900.0,
+          "runDate": "2026-12-23",
+          "coupangPer": 17.42,
+          "momoPer": 19.92,
           "pchomePer": null,
-          "refPer": 27900.0,
-          "discountPct": 14.3,
-          "verified": true
-        },
-        {
-          "runDate": "2026-12-19",
-          "coupangPer": 23900.0,
-          "momoPer": 26505.0,
-          "pchomePer": 30900.0,
-          "refPer": 30900.0,
-          "discountPct": 22.7,
-          "verified": false
-        },
-        {
-          "runDate": "2026-12-20",
-          "coupangPer": 23900.0,
-          "momoPer": 26505.0,
-          "pchomePer": 30900.0,
-          "refPer": 30900.0,
-          "discountPct": 22.7,
-          "verified": false
-        },
-        {
-          "runDate": "2026-12-21",
-          "coupangPer": 23900.0,
-          "momoPer": 26505.0,
-          "pchomePer": null,
-          "refPer": 26505.0,
-          "discountPct": 9.8,
-          "verified": false
-        },
-        {
-          "runDate": "2026-12-22",
-          "coupangPer": 23900.0,
-          "momoPer": 26505.0,
-          "pchomePer": null,
-          "refPer": 26505.0,
-          "discountPct": 9.8,
+          "refPer": 19.92,
+          "discountPct": 12.6,
           "verified": false
         }
       ]
@@ -1425,6 +1524,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": 6250.0,
+          "momoPer": 7490.0,
+          "pchomePer": 6599.0,
+          "refPer": 6599.0,
+          "discountPct": 5.3,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": 6250.0,
           "momoPer": 7490.0,
           "pchomePer": 6599.0,
@@ -1550,6 +1658,15 @@
           "refPer": 999.0,
           "discountPct": 1.1,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 988.0,
+          "momoPer": 1290.0,
+          "pchomePer": 999.0,
+          "refPer": 999.0,
+          "discountPct": 1.1,
+          "verified": false
         }
       ]
     },
@@ -1663,6 +1780,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": 23.75,
+          "momoPer": 24.67,
+          "pchomePer": 23.75,
+          "refPer": 23.75,
+          "discountPct": 0.0,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": 23.75,
           "momoPer": 24.67,
           "pchomePer": 23.75,
@@ -1788,6 +1914,15 @@
           "refPer": 16.63,
           "discountPct": -8.2,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 18.0,
+          "momoPer": 16.63,
+          "pchomePer": null,
+          "refPer": 16.63,
+          "discountPct": -8.2,
+          "verified": false
         }
       ]
     },
@@ -1883,6 +2018,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": 22.25,
+          "momoPer": null,
+          "pchomePer": 43.33,
+          "refPer": 43.33,
+          "discountPct": 48.6,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": 22.25,
           "momoPer": null,
           "pchomePer": 43.33,
@@ -2008,6 +2152,15 @@
           "refPer": 39.0,
           "discountPct": 46.2,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 21.0,
+          "momoPer": 31.0,
+          "pchomePer": 39.0,
+          "refPer": 39.0,
+          "discountPct": 46.2,
+          "verified": false
         }
       ]
     },
@@ -2121,6 +2274,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": 12.17,
+          "momoPer": 19.92,
+          "pchomePer": 19.92,
+          "refPer": 19.92,
+          "discountPct": 38.9,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": 12.17,
           "momoPer": 19.92,
           "pchomePer": 19.92,
@@ -2246,6 +2408,15 @@
           "refPer": 19.92,
           "discountPct": 38.9,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 12.17,
+          "momoPer": 19.92,
+          "pchomePer": 19.92,
+          "refPer": 19.92,
+          "discountPct": 38.9,
+          "verified": false
         }
       ]
     },
@@ -2359,6 +2530,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": 12.5,
+          "momoPer": 19.92,
+          "pchomePer": null,
+          "refPer": 19.92,
+          "discountPct": 37.2,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": 12.5,
           "momoPer": 19.92,
           "pchomePer": null,
@@ -2484,6 +2664,15 @@
           "refPer": 24900.0,
           "discountPct": 19.2,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 20125.0,
+          "momoPer": null,
+          "pchomePer": 24900.0,
+          "refPer": 24900.0,
+          "discountPct": 19.2,
+          "verified": false
         }
       ]
     },
@@ -2603,6 +2792,15 @@
           "refPer": 13.0,
           "discountPct": -61.5,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": 21.0,
+          "momoPer": 36.0,
+          "pchomePer": 13.0,
+          "refPer": 13.0,
+          "discountPct": -61.5,
+          "verified": false
         }
       ]
     },
@@ -2680,6 +2878,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 24.75,
+          "refPer": 24.75,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 24.75,
@@ -2769,6 +2976,15 @@
           "refPer": 21.25,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 21.25,
+          "refPer": 21.25,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -2797,12 +3013,12 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 96.0,
+      "marketPer": 101.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DBAC07-A900JHY3D",
       "marketTitle": "義美夾心酥經濟包系列 (口味任選)",
       "marketLive": true,
-      "pchomePer": 96.0,
-      "pchomeTotal": 96.0,
+      "pchomePer": 101.0,
+      "pchomeTotal": 101.0,
       "pchomePacks": 1,
       "pchomeUrl": "https://24h.pchome.com.tw/prod/DBAC07-A900JHY3D",
       "pchomeLive": true,
@@ -2850,6 +3066,15 @@
           "momoPer": null,
           "pchomePer": 96.0,
           "refPer": 96.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 101.0,
+          "refPer": 101.0,
           "discountPct": null,
           "verified": false
         }
@@ -2929,6 +3154,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 36.33,
+          "refPer": 36.33,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 36.33,
@@ -3018,6 +3252,15 @@
           "refPer": 29.31,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 29.31,
+          "refPer": 29.31,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -3095,6 +3338,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 109.0,
+          "refPer": 109.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 109.0,
@@ -3184,6 +3436,15 @@
           "refPer": 109.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 109.0,
+          "refPer": 109.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -3261,6 +3522,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 56.9,
+          "refPer": 56.9,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 56.9,
@@ -3350,6 +3620,15 @@
           "refPer": 16.58,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 16.58,
+          "refPer": 16.58,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -3427,6 +3706,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 19.08,
+          "refPer": 19.08,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 19.08,
@@ -3516,6 +3804,15 @@
           "refPer": 1290.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 1290.0,
+          "refPer": 1290.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -3593,6 +3890,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 990.0,
+          "refPer": 990.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 990.0,
@@ -3682,6 +3988,15 @@
           "refPer": 3590.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 3590.0,
+          "refPer": 3590.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -3759,6 +4074,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 1990.0,
+          "refPer": 1990.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 1990.0,
@@ -3848,6 +4172,15 @@
           "refPer": 7199.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 7199.0,
+          "refPer": 7199.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -3925,6 +4258,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 6490.0,
+          "refPer": 6490.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 6490.0,
@@ -4014,6 +4356,15 @@
           "refPer": 990.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 990.0,
+          "refPer": 990.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -4091,6 +4442,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 1990.0,
+          "refPer": 1990.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 1990.0,
@@ -4180,6 +4540,15 @@
           "refPer": 799.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 799.0,
+          "refPer": 799.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -4257,6 +4626,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 490.0,
+          "refPer": 490.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 490.0,
@@ -4346,6 +4724,15 @@
           "refPer": 32511.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 32511.0,
+          "refPer": 32511.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -4374,12 +4761,12 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 30900.0,
+      "marketPer": 29900.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DHAEKY-A900KIY24",
       "marketTitle": "ACER Swift Air 14吋 效能筆電(R5-330/16G/512G/W11/SFA14-61M-R30L)",
       "marketLive": true,
-      "pchomePer": 30900.0,
-      "pchomeTotal": 30900.0,
+      "pchomePer": 29900.0,
+      "pchomeTotal": 29900.0,
       "pchomePacks": 1,
       "pchomeUrl": "https://24h.pchome.com.tw/prod/DHAEKY-A900KIY24",
       "pchomeLive": true,
@@ -4427,6 +4814,15 @@
           "momoPer": null,
           "pchomePer": 30900.0,
           "refPer": 30900.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 29900.0,
+          "refPer": 29900.0,
           "discountPct": null,
           "verified": false
         }
@@ -4506,6 +4902,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 30990.0,
+          "refPer": 30990.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 30990.0,
@@ -4595,6 +5000,15 @@
           "refPer": 4490.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 4490.0,
+          "refPer": 4490.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -4672,6 +5086,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 4390.0,
+          "refPer": 4390.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 4390.0,
@@ -4761,6 +5184,15 @@
           "refPer": 19900.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 19900.0,
+          "refPer": 19900.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -4789,12 +5221,12 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 22400.0,
+      "marketPer": 22900.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DYAJK5-1900KMQXP",
       "marketTitle": "iPad mini (A20 Pro) 8.5 吋 128GB WiFi",
       "marketLive": true,
-      "pchomePer": 22400.0,
-      "pchomeTotal": 22400.0,
+      "pchomePer": 22900.0,
+      "pchomeTotal": 22900.0,
       "pchomePacks": 1,
       "pchomeUrl": "https://24h.pchome.com.tw/prod/DYAJK5-1900KMQXP",
       "pchomeLive": true,
@@ -4842,6 +5274,15 @@
           "momoPer": null,
           "pchomePer": 22400.0,
           "refPer": 22400.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 22900.0,
+          "refPer": 22900.0,
           "discountPct": null,
           "verified": false
         }
@@ -4921,6 +5362,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 26400.0,
+          "refPer": 26400.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 26400.0,
@@ -5010,6 +5460,15 @@
           "refPer": 28400.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 28400.0,
+          "refPer": 28400.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -5087,6 +5546,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 46900.0,
+          "refPer": 46900.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 46900.0,
@@ -5176,6 +5644,15 @@
           "refPer": 50900.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 50900.0,
+          "refPer": 50900.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -5253,6 +5730,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 32900.0,
+          "refPer": 32900.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 32900.0,
@@ -5342,6 +5828,15 @@
           "refPer": 36999.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 36999.0,
+          "refPer": 36999.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -5419,6 +5914,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 44900.0,
+          "refPer": 44900.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 44900.0,
@@ -5508,6 +6012,15 @@
           "refPer": 42900.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 42900.0,
+          "refPer": 42900.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -5591,6 +6104,15 @@
           "refPer": 27900.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 27900.0,
+          "refPer": 27900.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -5619,12 +6141,12 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 14980.0,
+      "marketPer": 15580.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DGBJRG-A900KGVSW",
       "marketTitle": "任天堂 Nintendo Switch2 主機",
       "marketLive": true,
-      "pchomePer": 14980.0,
-      "pchomeTotal": 14980.0,
+      "pchomePer": 15580.0,
+      "pchomeTotal": 15580.0,
       "pchomePacks": 1,
       "pchomeUrl": "https://24h.pchome.com.tw/prod/DGBJRG-A900KGVSW",
       "pchomeLive": true,
@@ -5672,6 +6194,15 @@
           "momoPer": null,
           "pchomePer": 14980.0,
           "refPer": 14980.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 15580.0,
+          "refPer": 15580.0,
           "discountPct": null,
           "verified": false
         }
@@ -5751,6 +6282,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 15800.0,
+          "refPer": 15800.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 15800.0,
@@ -5840,6 +6380,15 @@
           "refPer": 6490.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 6490.0,
+          "refPer": 6490.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -5923,6 +6472,15 @@
           "refPer": 13990.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 13990.0,
+          "refPer": 13990.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -5951,12 +6509,12 @@
       "coupangOos": false,
       "marketSource": "pchome",
       "marketSourceLabel": "PChome 24h",
-      "marketPer": 13000.0,
+      "marketPer": 15390.0,
       "marketUrl": "https://24h.pchome.com.tw/prod/DGCI7Z-A900K80R6",
       "marketTitle": "Insta360 ACE PRO 2  創作者套裝 公司貨",
       "marketLive": true,
-      "pchomePer": 13000.0,
-      "pchomeTotal": 13000.0,
+      "pchomePer": 15390.0,
+      "pchomeTotal": 15390.0,
       "pchomePacks": 1,
       "pchomeUrl": "https://24h.pchome.com.tw/prod/DGCI7Z-A900K80R6",
       "pchomeLive": true,
@@ -6004,6 +6562,15 @@
           "momoPer": null,
           "pchomePer": 13000.0,
           "refPer": 13000.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 15390.0,
+          "refPer": 15390.0,
           "discountPct": null,
           "verified": false
         }
@@ -6083,6 +6650,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 5790.0,
+          "refPer": 5790.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 5790.0,
@@ -6172,6 +6748,15 @@
           "refPer": 2990.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 2990.0,
+          "refPer": 2990.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -6249,6 +6834,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 16999.0,
+          "refPer": 16999.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 16999.0,
@@ -6338,6 +6932,15 @@
           "refPer": 14990.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 14990.0,
+          "refPer": 14990.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -6415,6 +7018,15 @@
         },
         {
           "runDate": "2026-12-22",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 2590.0,
+          "refPer": 2590.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-23",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 2590.0,

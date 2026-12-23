@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22 15:59",
+  "updatedAt": "2026-12-23 15:54",
   "historyBySku": {
     "sku-001-34ac1469": [
       {
@@ -74,6 +74,15 @@
         "refPer": 1790.0,
         "discountPct": 22.7,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": 1383.0,
+        "momoPer": 1750.0,
+        "pchomePer": 1790.0,
+        "refPer": 1790.0,
+        "discountPct": 22.7,
+        "verified": false
       }
     ],
     "sku-002-d8be0e13": [
@@ -124,6 +133,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": 6250.0,
+        "momoPer": 7490.0,
+        "pchomePer": 6599.0,
+        "refPer": 6599.0,
+        "discountPct": 5.3,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": 6250.0,
         "momoPer": 7490.0,
         "pchomePer": 6599.0,
@@ -204,6 +222,15 @@
         "refPer": 999.0,
         "discountPct": 1.1,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": 988.0,
+        "momoPer": 1290.0,
+        "pchomePer": 999.0,
+        "refPer": 999.0,
+        "discountPct": 1.1,
+        "verified": false
       }
     ],
     "sku-004-34f3c5d1": [
@@ -236,6 +263,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": 11.5,
+        "momoPer": null,
+        "pchomePer": 14.88,
+        "refPer": 14.88,
+        "discountPct": 22.7,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": 11.5,
         "momoPer": null,
         "pchomePer": 14.88,
@@ -316,6 +352,15 @@
         "refPer": 43.33,
         "discountPct": 30.8,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": 30.0,
+        "momoPer": null,
+        "pchomePer": 43.33,
+        "refPer": 43.33,
+        "discountPct": 30.8,
+        "verified": false
       }
     ],
     "sku-006-104e2f8c": [
@@ -366,6 +411,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": 22.25,
+        "momoPer": null,
+        "pchomePer": 43.33,
+        "refPer": 43.33,
+        "discountPct": 48.6,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": 22.25,
         "momoPer": null,
         "pchomePer": 43.33,
@@ -446,6 +500,15 @@
         "refPer": 25.0,
         "discountPct": 23.8,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": 19.05,
+        "momoPer": null,
+        "pchomePer": 25.0,
+        "refPer": 25.0,
+        "discountPct": 23.8,
+        "verified": false
       }
     ],
     "sku-008-8db26251": [
@@ -514,6 +577,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": 12.17,
+        "momoPer": 19.92,
+        "pchomePer": 19.92,
+        "refPer": 19.92,
+        "discountPct": 38.9,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": 12.17,
         "momoPer": 19.92,
         "pchomePer": 19.92,
@@ -594,6 +666,15 @@
         "refPer": 19.92,
         "discountPct": 38.9,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": 12.17,
+        "momoPer": 19.92,
+        "pchomePer": 19.92,
+        "refPer": 19.92,
+        "discountPct": 38.9,
+        "verified": false
       }
     ],
     "sku-010-bf32b747": [
@@ -668,6 +749,15 @@
         "refPer": 19.92,
         "discountPct": 12.6,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": 17.42,
+        "momoPer": 19.92,
+        "pchomePer": 19.92,
+        "refPer": 19.92,
+        "discountPct": 12.6,
+        "verified": false
       }
     ],
     "sku-011-11891167": [
@@ -736,6 +826,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": 17.42,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 12.6,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": 17.42,
         "momoPer": 19.92,
         "pchomePer": null,
@@ -816,6 +915,15 @@
         "refPer": 13.0,
         "discountPct": -61.5,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": 21.0,
+        "momoPer": 36.0,
+        "pchomePer": 13.0,
+        "refPer": 13.0,
+        "discountPct": -61.5,
+        "verified": false
       }
     ],
     "sku-013-a7e31cfc": [
@@ -884,6 +992,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": 12.5,
+        "momoPer": 19.92,
+        "pchomePer": null,
+        "refPer": 19.92,
+        "discountPct": 37.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": 12.5,
         "momoPer": 19.92,
         "pchomePer": null,
@@ -964,6 +1081,15 @@
         "refPer": 419.0,
         "discountPct": 35.8,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": 269.0,
+        "momoPer": 269.0,
+        "pchomePer": 419.0,
+        "refPer": 419.0,
+        "discountPct": 35.8,
+        "verified": false
       }
     ],
     "sku-015-7596f8be": [
@@ -1032,6 +1158,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": 18.0,
+        "momoPer": 16.63,
+        "pchomePer": null,
+        "refPer": 16.63,
+        "discountPct": -8.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": 18.0,
         "momoPer": 16.63,
         "pchomePer": null,
@@ -1112,6 +1247,15 @@
         "refPer": 59.0,
         "discountPct": 49.2,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": 30.0,
+        "momoPer": 31.0,
+        "pchomePer": 59.0,
+        "refPer": 59.0,
+        "discountPct": 49.2,
+        "verified": false
       }
     ],
     "sku-017-3c828e9d": [
@@ -1180,6 +1324,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": 21.0,
+        "momoPer": 31.0,
+        "pchomePer": 39.0,
+        "refPer": 39.0,
+        "discountPct": 46.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": 21.0,
         "momoPer": 31.0,
         "pchomePer": 39.0,
@@ -1260,6 +1413,15 @@
         "refPer": 23.75,
         "discountPct": 0.0,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": 23.75,
+        "momoPer": 24.67,
+        "pchomePer": 23.75,
+        "refPer": 23.75,
+        "discountPct": 0.0,
+        "verified": false
       }
     ],
     "sku-019-5de5c21e": [
@@ -1328,6 +1490,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": 80999.0,
+        "momoPer": null,
+        "pchomePer": 97900.0,
+        "refPer": 97900.0,
+        "discountPct": 17.3,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": 80999.0,
         "momoPer": null,
         "pchomePer": 97900.0,
@@ -1408,6 +1579,15 @@
         "refPer": 8900.0,
         "discountPct": 15.9,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": 7489.0,
+        "momoPer": 8900.0,
+        "pchomePer": null,
+        "refPer": 8900.0,
+        "discountPct": 15.9,
+        "verified": false
       }
     ],
     "sku-021-1eac4af5": [
@@ -1476,6 +1656,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": 20125.0,
+        "momoPer": null,
+        "pchomePer": 24900.0,
+        "refPer": 24900.0,
+        "discountPct": 19.2,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": 20125.0,
         "momoPer": null,
         "pchomePer": 24900.0,
@@ -1556,6 +1745,15 @@
         "refPer": 26505.0,
         "discountPct": 9.8,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": 23900.0,
+        "momoPer": 26505.0,
+        "pchomePer": 30900.0,
+        "refPer": 30900.0,
+        "discountPct": 22.7,
+        "verified": false
       }
     ],
     "sku-023-026e88df": [
@@ -1588,6 +1786,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 24.75,
+        "refPer": 24.75,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 24.75,
@@ -1632,6 +1839,15 @@
         "refPer": 21.25,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 21.25,
+        "refPer": 21.25,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-025-5712acbf": [
@@ -1670,6 +1886,15 @@
         "refPer": 96.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 101.0,
+        "refPer": 101.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-026-38482b40": [
@@ -1702,6 +1927,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 36.33,
+        "refPer": 36.33,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 36.33,
@@ -1746,6 +1980,15 @@
         "refPer": 29.31,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 29.31,
+        "refPer": 29.31,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-028-a246235b": [
@@ -1778,6 +2021,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 109.0,
+        "refPer": 109.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 109.0,
@@ -1822,6 +2074,15 @@
         "refPer": 109.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 109.0,
+        "refPer": 109.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-030-38ddffb9": [
@@ -1854,6 +2115,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 56.9,
+        "refPer": 56.9,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 56.9,
@@ -1898,6 +2168,15 @@
         "refPer": 16.58,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 16.58,
+        "refPer": 16.58,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-032-66e7513d": [
@@ -1930,6 +2209,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 19.08,
+        "refPer": 19.08,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 19.08,
@@ -1974,6 +2262,15 @@
         "refPer": 1290.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 1290.0,
+        "refPer": 1290.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-034-c136c7d7": [
@@ -2006,6 +2303,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 990.0,
+        "refPer": 990.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 990.0,
@@ -2050,6 +2356,15 @@
         "refPer": 3590.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 3590.0,
+        "refPer": 3590.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-036-396906aa": [
@@ -2082,6 +2397,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 1990.0,
+        "refPer": 1990.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 1990.0,
@@ -2126,6 +2450,15 @@
         "refPer": 7199.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 7199.0,
+        "refPer": 7199.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-038-ff46bf5e": [
@@ -2158,6 +2491,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 6490.0,
+        "refPer": 6490.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 6490.0,
@@ -2202,6 +2544,15 @@
         "refPer": 990.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 990.0,
+        "refPer": 990.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-040-f210d234": [
@@ -2234,6 +2585,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 1990.0,
+        "refPer": 1990.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 1990.0,
@@ -2278,6 +2638,15 @@
         "refPer": 799.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 799.0,
+        "refPer": 799.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-042-9619e248": [
@@ -2310,6 +2679,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 490.0,
+        "refPer": 490.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 490.0,
@@ -2354,6 +2732,15 @@
         "refPer": 32511.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 32511.0,
+        "refPer": 32511.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-044-494ce8da": [
@@ -2392,6 +2779,15 @@
         "refPer": 30900.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 29900.0,
+        "refPer": 29900.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-045-7b901007": [
@@ -2424,6 +2820,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 30990.0,
+        "refPer": 30990.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 30990.0,
@@ -2468,6 +2873,15 @@
         "refPer": 4490.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 4490.0,
+        "refPer": 4490.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-047-73d3f929": [
@@ -2500,6 +2914,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 4390.0,
+        "refPer": 4390.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 4390.0,
@@ -2544,6 +2967,15 @@
         "refPer": 19900.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 19900.0,
+        "refPer": 19900.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-049-4605b5a5": [
@@ -2582,6 +3014,15 @@
         "refPer": 22400.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 22900.0,
+        "refPer": 22900.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-050-dca79ba2": [
@@ -2614,6 +3055,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 26400.0,
+        "refPer": 26400.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 26400.0,
@@ -2658,6 +3108,15 @@
         "refPer": 28400.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 28400.0,
+        "refPer": 28400.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-052-dbbae2d2": [
@@ -2690,6 +3149,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 46900.0,
+        "refPer": 46900.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 46900.0,
@@ -2734,6 +3202,15 @@
         "refPer": 50900.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 50900.0,
+        "refPer": 50900.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-054-a6580ea5": [
@@ -2766,6 +3243,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 32900.0,
+        "refPer": 32900.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 32900.0,
@@ -2810,6 +3296,15 @@
         "refPer": 36999.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 36999.0,
+        "refPer": 36999.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-056-26841031": [
@@ -2842,6 +3337,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 44900.0,
+        "refPer": 44900.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 44900.0,
@@ -2886,6 +3390,15 @@
         "refPer": 42900.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 42900.0,
+        "refPer": 42900.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-058-cf777b91": [
@@ -2918,6 +3431,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 27900.0,
+        "refPer": 27900.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 27900.0,
@@ -2962,6 +3484,15 @@
         "refPer": 14980.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 15580.0,
+        "refPer": 15580.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-060-fd38bec8": [
@@ -2994,6 +3525,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 15800.0,
+        "refPer": 15800.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 15800.0,
@@ -3038,6 +3578,15 @@
         "refPer": 6490.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 6490.0,
+        "refPer": 6490.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-062-cb337cc1": [
@@ -3070,6 +3619,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 13990.0,
+        "refPer": 13990.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 13990.0,
@@ -3114,6 +3672,15 @@
         "refPer": 13000.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 15390.0,
+        "refPer": 15390.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-064-8f666eb2": [
@@ -3146,6 +3713,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 5790.0,
+        "refPer": 5790.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 5790.0,
@@ -3190,6 +3766,15 @@
         "refPer": 2990.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 2990.0,
+        "refPer": 2990.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-066-cb0b54aa": [
@@ -3222,6 +3807,15 @@
       },
       {
         "runDate": "2026-12-22",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 16999.0,
+        "refPer": 16999.0,
+        "discountPct": null,
+        "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
         "coupangPer": null,
         "momoPer": null,
         "pchomePer": 16999.0,
@@ -3266,6 +3860,15 @@
         "refPer": 14990.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 14990.0,
+        "refPer": 14990.0,
+        "discountPct": null,
+        "verified": false
       }
     ],
     "sku-068-a12d6902": [
@@ -3304,16 +3907,25 @@
         "refPer": 2590.0,
         "discountPct": null,
         "verified": false
+      },
+      {
+        "runDate": "2026-12-23",
+        "coupangPer": null,
+        "momoPer": null,
+        "pchomePer": 2590.0,
+        "refPer": 2590.0,
+        "discountPct": null,
+        "verified": false
       }
     ]
   },
   "lastVerifiedQuotes": [
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-001-34ac1469",
       "platform": "apple",
       "status": "ok",
-      "fetched_at": "2026-12-22T15:59:43+08:00",
+      "fetched_at": "2026-12-23T15:54:04+08:00",
       "url": "https://www.apple.com/tw/shop/product/mgdm4ta/a/magsafe-%E5%85%85%E9%9B%BB%E5%99%A8-2-%E5%85%AC%E5%B0%BA",
       "total_price": 1790.0,
       "packs": 1,
@@ -3330,11 +3942,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-001-34ac1469",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T15:59:42+08:00",
+      "fetched_at": "2026-12-23T15:54:03+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJD2-A900J8EMG",
       "total_price": 1790.0,
       "packs": 1,
@@ -3351,11 +3963,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-002-d8be0e13",
       "platform": "apple",
       "status": "ok",
-      "fetched_at": "2026-12-22T15:59:45+08:00",
+      "fetched_at": "2026-12-23T15:54:06+08:00",
       "url": "https://www.apple.com/tw/shop/buy-airpods/airpods-pro-3",
       "total_price": 7490.0,
       "packs": 1,
@@ -3372,11 +3984,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-002-d8be0e13",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T15:59:45+08:00",
+      "fetched_at": "2026-12-23T15:54:05+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JLHPE",
       "total_price": 6599.0,
       "packs": 1,
@@ -3393,11 +4005,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-003-9f80b488",
       "platform": "apple",
       "status": "ok",
-      "fetched_at": "2026-12-22T15:59:47+08:00",
+      "fetched_at": "2026-12-23T15:54:08+08:00",
       "url": "https://www.apple.com/tw/shop/product/mgd74ta/a/magsafe-%E5%85%85%E9%9B%BB%E5%99%A8-1-%E5%85%AC%E5%B0%BA",
       "total_price": 1290.0,
       "packs": 1,
@@ -3414,11 +4026,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-003-9f80b488",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T15:59:46+08:00",
+      "fetched_at": "2026-12-23T15:54:08+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJD2-1900JI7G4",
       "total_price": 999.0,
       "packs": 1,
@@ -3435,11 +4047,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-004-34f3c5d1",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T15:59:50+08:00",
+      "fetched_at": "2026-12-23T15:54:11+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAEF0-A900I3E3M",
       "total_price": 119.0,
       "packs": 8,
@@ -3456,11 +4068,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-005-3b8b03a2",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T15:59:51+08:00",
+      "fetched_at": "2026-12-23T15:54:12+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBACVN-A900K0MK1",
       "total_price": 520.0,
       "packs": 12,
@@ -3477,11 +4089,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-006-104e2f8c",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T15:59:52+08:00",
+      "fetched_at": "2026-12-23T15:54:13+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBACVN-A900K0MK1",
       "total_price": 520.0,
       "packs": 12,
@@ -3498,11 +4110,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-007-ce92d862",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T15:59:53+08:00",
+      "fetched_at": "2026-12-23T15:54:14+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC23-A900HLKUQ",
       "total_price": 100.0,
       "packs": 4,
@@ -3519,11 +4131,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-008-8db26251",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T15:59:55+08:00",
+      "fetched_at": "2026-12-23T15:54:18+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC02-A900HERMG",
       "total_price": 239.0,
       "packs": 12,
@@ -3540,11 +4152,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-009-1acdcc50",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T15:59:56+08:00",
+      "fetched_at": "2026-12-23T15:54:20+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC02-A900HERMG",
       "total_price": 239.0,
       "packs": 12,
@@ -3561,11 +4173,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-20",
+      "runDate": "2026-12-23",
       "sku_id": "sku-010-bf32b747",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-20T19:10:46+08:00",
+      "fetched_at": "2026-12-23T15:54:22+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC02-A900HERMG",
       "total_price": 239.0,
       "packs": 12,
@@ -3582,11 +4194,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-012-59772b09",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:00+08:00",
+      "fetched_at": "2026-12-23T15:54:25+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAEFD-A900IIMLL",
       "total_price": 39.0,
       "packs": 3,
@@ -3603,11 +4215,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-014-3410ebd5",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:03+08:00",
+      "fetched_at": "2026-12-23T15:54:28+08:00",
       "url": "https://24h.pchome.com.tw/prod/DCACQS-A900HQJLM",
       "total_price": 419.0,
       "packs": 1,
@@ -3645,11 +4257,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-016-152f17c1",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:06+08:00",
+      "fetched_at": "2026-12-23T15:54:31+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBACD6-A900BJ5SB",
       "total_price": 59.0,
       "packs": 1,
@@ -3666,11 +4278,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-017-3c828e9d",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:07+08:00",
+      "fetched_at": "2026-12-23T15:54:32+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAEGZ-A900H98PV",
       "total_price": 39.0,
       "packs": 1,
@@ -3687,11 +4299,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-018-4e553081",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:08+08:00",
+      "fetched_at": "2026-12-23T15:54:33+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC0H-A900HPEZ6",
       "total_price": 285.0,
       "packs": 12,
@@ -3708,11 +4320,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-019-5de5c21e",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:10+08:00",
+      "fetched_at": "2026-12-23T15:54:35+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJFE-A900KMY6I",
       "total_price": 97900.0,
       "packs": 1,
@@ -3729,11 +4341,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-021-1eac4af5",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:13+08:00",
+      "fetched_at": "2026-12-23T15:54:38+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJF2-1900K7A2W",
       "total_price": 24900.0,
       "packs": 1,
@@ -3750,12 +4362,12 @@
       "error": null
     },
     {
-      "runDate": "2026-12-20",
+      "runDate": "2026-12-23",
       "sku_id": "sku-022-565bbe47",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-20T19:00:57+08:00",
-      "url": "https://24h.pchome.com.tw/prod/DYAJC6-A900KMTC0",
+      "fetched_at": "2026-12-23T15:54:41+08:00",
+      "url": "https://24h.pchome.com.tw/prod/DYAJC6-A900KMQNP",
       "total_price": 30900.0,
       "packs": 1,
       "in_stock": true,
@@ -3767,15 +4379,15 @@
       "wow_total": null,
       "seller_type": null,
       "warranty_note": null,
-      "raw_title": "Apple 蘋果 Watch Ultra 4 GPS + LTE 49mm 原色鈦金屬錶殼搭配原色鈦金屬米蘭式錶環",
+      "raw_title": "Apple 蘋果 Watch Ultra 4 GPS + LTE 49mm 黑色鈦金屬錶殼搭配黑色鈦金屬米蘭式錶環",
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-023-026e88df",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:16+08:00",
+      "fetched_at": "2026-12-23T15:54:41+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC0H-A58156735",
       "total_price": 99.0,
       "packs": 4,
@@ -3792,11 +4404,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-024-d7636a5a",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:17+08:00",
+      "fetched_at": "2026-12-23T15:54:42+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC0H-A9008B8VH",
       "total_price": 255.0,
       "packs": 12,
@@ -3813,13 +4425,13 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-025-5712acbf",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:18+08:00",
+      "fetched_at": "2026-12-23T15:54:43+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC07-A900JHY3D",
-      "total_price": 96.0,
+      "total_price": 101.0,
       "packs": 1,
       "in_stock": false,
       "verified": true,
@@ -3834,11 +4446,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-026-38482b40",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:19+08:00",
+      "fetched_at": "2026-12-23T15:54:45+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAEHM-A900HQO9M",
       "total_price": 109.0,
       "packs": 3,
@@ -3855,11 +4467,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-027-8b6f3e60",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:20+08:00",
+      "fetched_at": "2026-12-23T15:54:45+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAE6W-A900KR529",
       "total_price": 469.0,
       "packs": 16,
@@ -3876,11 +4488,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-028-a246235b",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:21+08:00",
+      "fetched_at": "2026-12-23T15:54:47+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC0O-A9008Z6MU",
       "total_price": 109.0,
       "packs": 1,
@@ -3897,11 +4509,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-029-3ab98cb4",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:22+08:00",
+      "fetched_at": "2026-12-23T15:54:48+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC0O-A9008XLKX",
       "total_price": 109.0,
       "packs": 1,
@@ -3918,11 +4530,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-030-38ddffb9",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:24+08:00",
+      "fetched_at": "2026-12-23T15:54:49+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBACNZ-A900J1ZW2",
       "total_price": 569.0,
       "packs": 10,
@@ -3939,11 +4551,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-031-d797a733",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:25+08:00",
+      "fetched_at": "2026-12-23T15:54:51+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC23-A900FKJW7",
       "total_price": 199.0,
       "packs": 12,
@@ -3960,11 +4572,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-032-66e7513d",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:26+08:00",
+      "fetched_at": "2026-12-23T15:54:52+08:00",
       "url": "https://24h.pchome.com.tw/prod/DBAC04-A900JD17R",
       "total_price": 229.0,
       "packs": 12,
@@ -3981,11 +4593,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-033-a16bc373",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:26+08:00",
+      "fetched_at": "2026-12-23T15:54:53+08:00",
       "url": "https://24h.pchome.com.tw/prod/DSARBJ-A900KGCKA",
       "total_price": 1290.0,
       "packs": 1,
@@ -4002,11 +4614,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-034-c136c7d7",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:28+08:00",
+      "fetched_at": "2026-12-23T15:54:55+08:00",
       "url": "https://24h.pchome.com.tw/prod/DCBE2G-A900BIFE4",
       "total_price": 990.0,
       "packs": 1,
@@ -4023,11 +4635,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-035-de8fcdda",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:29+08:00",
+      "fetched_at": "2026-12-23T15:54:56+08:00",
       "url": "https://24h.pchome.com.tw/prod/DSAR0X-A900J9S6Y",
       "total_price": 3590.0,
       "packs": 1,
@@ -4044,11 +4656,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-036-396906aa",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:30+08:00",
+      "fetched_at": "2026-12-23T15:54:58+08:00",
       "url": "https://24h.pchome.com.tw/prod/DSAR1Z-A900EZHSV",
       "total_price": 1990.0,
       "packs": 1,
@@ -4065,11 +4677,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-037-36616f07",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:31+08:00",
+      "fetched_at": "2026-12-23T15:54:59+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAQ9M-A900HBWLK",
       "total_price": 7199.0,
       "packs": 1,
@@ -4086,11 +4698,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-038-ff46bf5e",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:32+08:00",
+      "fetched_at": "2026-12-23T15:55:00+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAQ9L-A900GIU88",
       "total_price": 6490.0,
       "packs": 1,
@@ -4107,11 +4719,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-039-b30df26d",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:33+08:00",
+      "fetched_at": "2026-12-23T15:55:02+08:00",
       "url": "https://24h.pchome.com.tw/prod/DCACQS-A900JS7YO",
       "total_price": 990.0,
       "packs": 1,
@@ -4128,11 +4740,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-040-f210d234",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:34+08:00",
+      "fetched_at": "2026-12-23T15:55:03+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAOFA-A900I84NN",
       "total_price": 1990.0,
       "packs": 1,
@@ -4149,11 +4761,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-041-18e1daa1",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:35+08:00",
+      "fetched_at": "2026-12-23T15:55:04+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAOFG-A900ILF2V",
       "total_price": 799.0,
       "packs": 1,
@@ -4170,11 +4782,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-042-9619e248",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:36+08:00",
+      "fetched_at": "2026-12-23T15:55:05+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJD2-A900GAFRM",
       "total_price": 490.0,
       "packs": 1,
@@ -4191,11 +4803,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-043-1cecc797",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:37+08:00",
+      "fetched_at": "2026-12-23T15:55:06+08:00",
       "url": "https://24h.pchome.com.tw/prod/DHABAX-A900K93QJ",
       "total_price": 32511.0,
       "packs": 1,
@@ -4212,13 +4824,13 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-044-494ce8da",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:38+08:00",
+      "fetched_at": "2026-12-23T15:55:08+08:00",
       "url": "https://24h.pchome.com.tw/prod/DHAEKY-A900KIY24",
-      "total_price": 30900.0,
+      "total_price": 29900.0,
       "packs": 1,
       "in_stock": true,
       "verified": true,
@@ -4233,11 +4845,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-045-7b901007",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:39+08:00",
+      "fetched_at": "2026-12-23T15:55:09+08:00",
       "url": "https://24h.pchome.com.tw/prod/DHBF85-1900KDPCM",
       "total_price": 30990.0,
       "packs": 1,
@@ -4254,11 +4866,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-046-b5851d7f",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:40+08:00",
+      "fetched_at": "2026-12-23T15:55:10+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJHH-A900KRQCZ",
       "total_price": 4490.0,
       "packs": 1,
@@ -4275,11 +4887,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-047-73d3f929",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:41+08:00",
+      "fetched_at": "2026-12-23T15:55:11+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJG7-A900HGGC7",
       "total_price": 4390.0,
       "packs": 1,
@@ -4296,11 +4908,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-048-72cf85b5",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:42+08:00",
+      "fetched_at": "2026-12-23T15:55:13+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJN5-1900K64X3",
       "total_price": 19900.0,
       "packs": 1,
@@ -4317,13 +4929,13 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-049-4605b5a5",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:43+08:00",
+      "fetched_at": "2026-12-23T15:55:14+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJK5-1900KMQXP",
-      "total_price": 22400.0,
+      "total_price": 22900.0,
       "packs": 1,
       "in_stock": false,
       "verified": true,
@@ -4338,11 +4950,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-050-dca79ba2",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:44+08:00",
+      "fetched_at": "2026-12-23T15:55:15+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJK6-1900KMRXP",
       "total_price": 26400.0,
       "packs": 1,
@@ -4359,11 +4971,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-051-bc8d46a6",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:45+08:00",
+      "fetched_at": "2026-12-23T15:55:16+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJF3-1900K79YQ",
       "total_price": 28400.0,
       "packs": 1,
@@ -4380,11 +4992,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-052-dbbae2d2",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:46+08:00",
+      "fetched_at": "2026-12-23T15:55:17+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJBU-1900K7S8Y",
       "total_price": 46900.0,
       "packs": 1,
@@ -4401,11 +5013,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-053-5a107b69",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:47+08:00",
+      "fetched_at": "2026-12-23T15:55:18+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJBY-1900K7SD4",
       "total_price": 50900.0,
       "packs": 1,
@@ -4422,11 +5034,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-054-a6580ea5",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:48+08:00",
+      "fetched_at": "2026-12-23T15:55:19+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJ2X-A900J9CTH",
       "total_price": 32900.0,
       "packs": 1,
@@ -4443,11 +5055,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-055-0ba6ecf1",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:49+08:00",
+      "fetched_at": "2026-12-23T15:55:20+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJ87-1900J84CN",
       "total_price": 36999.0,
       "packs": 1,
@@ -4464,11 +5076,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-056-26841031",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:50+08:00",
+      "fetched_at": "2026-12-23T15:55:23+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJNZ-A900KFJI9",
       "total_price": 44900.0,
       "packs": 1,
@@ -4485,11 +5097,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-057-ec1dd404",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:51+08:00",
+      "fetched_at": "2026-12-23T15:55:24+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJIR-A900K5QKY",
       "total_price": 42900.0,
       "packs": 1,
@@ -4506,11 +5118,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-058-cf777b91",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:52+08:00",
+      "fetched_at": "2026-12-23T15:55:25+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYAJFD-1900KKGVK",
       "total_price": 27900.0,
       "packs": 1,
@@ -4527,13 +5139,13 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-059-ba1c6440",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:53+08:00",
+      "fetched_at": "2026-12-23T15:55:26+08:00",
       "url": "https://24h.pchome.com.tw/prod/DGBJRG-A900KGVSW",
-      "total_price": 14980.0,
+      "total_price": 15580.0,
       "packs": 1,
       "in_stock": false,
       "verified": true,
@@ -4548,11 +5160,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-060-fd38bec8",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:53+08:00",
+      "fetched_at": "2026-12-23T15:55:27+08:00",
       "url": "https://24h.pchome.com.tw/prod/DGCT18-A900J9IRF",
       "total_price": 15800.0,
       "packs": 1,
@@ -4569,11 +5181,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-061-2fb6d6c9",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:54+08:00",
+      "fetched_at": "2026-12-23T15:55:28+08:00",
       "url": "https://24h.pchome.com.tw/prod/DSBC4Y-A900HTB6U",
       "total_price": 6490.0,
       "packs": 1,
@@ -4590,11 +5202,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-062-cb337cc1",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:55+08:00",
+      "fetched_at": "2026-12-23T15:55:29+08:00",
       "url": "https://24h.pchome.com.tw/prod/DGCI9J-A900KLMI7",
       "total_price": 13990.0,
       "packs": 1,
@@ -4611,13 +5223,13 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-063-bc2757d9",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:56+08:00",
+      "fetched_at": "2026-12-23T15:55:30+08:00",
       "url": "https://24h.pchome.com.tw/prod/DGCI7Z-A900K80R6",
-      "total_price": 13000.0,
+      "total_price": 15390.0,
       "packs": 1,
       "in_stock": true,
       "verified": true,
@@ -4632,11 +5244,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-064-8f666eb2",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:00:57+08:00",
+      "fetched_at": "2026-12-23T15:55:31+08:00",
       "url": "https://24h.pchome.com.tw/prod/DSABP4-A900I8GSV",
       "total_price": 5790.0,
       "packs": 1,
@@ -4653,11 +5265,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-065-7a33e57a",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:00:58+08:00",
+      "fetched_at": "2026-12-23T15:55:32+08:00",
       "url": "https://24h.pchome.com.tw/prod/DSAR0V-A900GEH7M",
       "total_price": 2990.0,
       "packs": 1,
@@ -4674,15 +5286,15 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-066-cb0b54aa",
       "platform": "pchome",
-      "status": "ok",
-      "fetched_at": "2026-12-22T16:00:59+08:00",
+      "status": "oos",
+      "fetched_at": "2026-12-23T15:55:33+08:00",
       "url": "https://24h.pchome.com.tw/prod/DRAH31-A900J9GWV",
       "total_price": 16999.0,
       "packs": 1,
-      "in_stock": true,
+      "in_stock": false,
       "verified": true,
       "rating": null,
       "review_count": null,
@@ -4695,11 +5307,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-067-caa01a43",
       "platform": "pchome",
       "status": "oos",
-      "fetched_at": "2026-12-22T16:01:00+08:00",
+      "fetched_at": "2026-12-23T15:55:35+08:00",
       "url": "https://24h.pchome.com.tw/prod/DXAO6O-A900G40SO",
       "total_price": 14990.0,
       "packs": 1,
@@ -4716,11 +5328,11 @@
       "error": null
     },
     {
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "sku_id": "sku-068-a12d6902",
       "platform": "pchome",
       "status": "ok",
-      "fetched_at": "2026-12-22T16:01:02+08:00",
+      "fetched_at": "2026-12-23T15:55:36+08:00",
       "url": "https://24h.pchome.com.tw/prod/DYBA1M-A900HZEME",
       "total_price": 2590.0,
       "packs": 1,
