@@ -1,8 +1,8 @@
 {
   "mode": "leaderboard",
   "summary": {
-    "run_date": "2026-12-25",
-    "run_timestamp": "2026-12-25 16:09",
+    "run_date": "2026-12-26",
+    "run_timestamp": "2026-12-26 15:50",
     "total_items": 68,
     "hot_gap_count": 12,
     "good_gap_count": 5,
@@ -203,6 +203,15 @@
           "refPer": 59.0,
           "discountPct": 49.2,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": 30.0,
+          "momoPer": 31.0,
+          "pchomePer": 59.0,
+          "refPer": 59.0,
+          "discountPct": 49.2,
+          "verified": false
         }
       ]
     },
@@ -343,6 +352,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": 269.0,
+          "momoPer": 269.0,
+          "pchomePer": 419.0,
+          "refPer": 419.0,
+          "discountPct": 35.8,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": 269.0,
           "momoPer": 269.0,
           "pchomePer": 419.0,
@@ -495,6 +513,15 @@
           "refPer": 43.33,
           "discountPct": 30.8,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": 30.0,
+          "momoPer": null,
+          "pchomePer": 43.33,
+          "refPer": 43.33,
+          "discountPct": 30.8,
+          "verified": false
         }
       ]
     },
@@ -635,6 +662,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": 19.05,
+          "momoPer": null,
+          "pchomePer": 25.0,
+          "refPer": 25.0,
+          "discountPct": 23.8,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": 19.05,
           "momoPer": null,
           "pchomePer": 25.0,
@@ -787,6 +823,15 @@
           "refPer": 30900.0,
           "discountPct": 22.7,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": 23900.0,
+          "momoPer": 26505.0,
+          "pchomePer": 30900.0,
+          "refPer": 30900.0,
+          "discountPct": 22.7,
+          "verified": false
         }
       ]
     },
@@ -933,6 +978,15 @@
           "refPer": 1790.0,
           "discountPct": 22.7,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": 1383.0,
+          "momoPer": 1750.0,
+          "pchomePer": 1790.0,
+          "refPer": 1790.0,
+          "discountPct": 22.7,
+          "verified": false
         }
       ]
     },
@@ -1037,6 +1091,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": 11.5,
+          "momoPer": null,
+          "pchomePer": 14.88,
+          "refPer": 14.88,
+          "discountPct": 22.7,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": 11.5,
           "momoPer": null,
           "pchomePer": 14.88,
@@ -1189,6 +1252,15 @@
           "refPer": 97900.0,
           "discountPct": 17.3,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": 80999.0,
+          "momoPer": null,
+          "pchomePer": 97900.0,
+          "refPer": 97900.0,
+          "discountPct": 17.3,
+          "verified": false
         }
       ]
     },
@@ -1329,6 +1401,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": 7489.0,
+          "momoPer": 8900.0,
+          "pchomePer": null,
+          "refPer": 8900.0,
+          "discountPct": 15.9,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": 7489.0,
           "momoPer": 8900.0,
           "pchomePer": null,
@@ -1481,6 +1562,15 @@
           "refPer": 19.92,
           "discountPct": 12.6,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": 17.42,
+          "momoPer": 19.92,
+          "pchomePer": 19.92,
+          "refPer": 19.92,
+          "discountPct": 12.6,
+          "verified": false
         }
       ]
     },
@@ -1627,6 +1717,15 @@
           "refPer": 19.92,
           "discountPct": 12.6,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": 17.42,
+          "momoPer": 19.92,
+          "pchomePer": null,
+          "refPer": 19.92,
+          "discountPct": 12.6,
+          "verified": false
         }
       ]
     },
@@ -1749,6 +1848,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": 6250.0,
+          "momoPer": 7490.0,
+          "pchomePer": 6599.0,
+          "refPer": 6599.0,
+          "discountPct": 5.3,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": 6250.0,
           "momoPer": 7490.0,
           "pchomePer": 6599.0,
@@ -1901,6 +2009,15 @@
           "refPer": 999.0,
           "discountPct": 1.1,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": 988.0,
+          "momoPer": 1290.0,
+          "pchomePer": 999.0,
+          "refPer": 999.0,
+          "discountPct": 1.1,
+          "verified": false
         }
       ]
     },
@@ -2041,6 +2158,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": 23.75,
+          "momoPer": 24.67,
+          "pchomePer": 23.75,
+          "refPer": 23.75,
+          "discountPct": 0.0,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": 23.75,
           "momoPer": 24.67,
           "pchomePer": 23.75,
@@ -2193,6 +2319,15 @@
           "refPer": 16.63,
           "discountPct": -8.2,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": 18.0,
+          "momoPer": 16.63,
+          "pchomePer": null,
+          "refPer": 16.63,
+          "discountPct": -8.2,
+          "verified": false
         }
       ]
     },
@@ -2315,6 +2450,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": 22.25,
+          "momoPer": null,
+          "pchomePer": 43.33,
+          "refPer": 43.33,
+          "discountPct": 48.6,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": 22.25,
           "momoPer": null,
           "pchomePer": 43.33,
@@ -2467,6 +2611,15 @@
           "refPer": 39.0,
           "discountPct": 46.2,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": 21.0,
+          "momoPer": 31.0,
+          "pchomePer": 39.0,
+          "refPer": 39.0,
+          "discountPct": 46.2,
+          "verified": false
         }
       ]
     },
@@ -2607,6 +2760,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": 12.17,
+          "momoPer": 19.92,
+          "pchomePer": 19.92,
+          "refPer": 19.92,
+          "discountPct": 38.9,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": 12.17,
           "momoPer": 19.92,
           "pchomePer": 19.92,
@@ -2759,6 +2921,15 @@
           "refPer": 19.92,
           "discountPct": 38.9,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": 12.17,
+          "momoPer": 19.92,
+          "pchomePer": 19.92,
+          "refPer": 19.92,
+          "discountPct": 38.9,
+          "verified": false
         }
       ]
     },
@@ -2899,6 +3070,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": 12.5,
+          "momoPer": 19.92,
+          "pchomePer": null,
+          "refPer": 19.92,
+          "discountPct": 37.2,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": 12.5,
           "momoPer": 19.92,
           "pchomePer": null,
@@ -3051,6 +3231,15 @@
           "refPer": 24900.0,
           "discountPct": 19.2,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": 20125.0,
+          "momoPer": null,
+          "pchomePer": 24900.0,
+          "refPer": 24900.0,
+          "discountPct": 19.2,
+          "verified": false
         }
       ]
     },
@@ -3197,6 +3386,15 @@
           "refPer": 13.0,
           "discountPct": -61.5,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": 21.0,
+          "momoPer": 36.0,
+          "pchomePer": 13.0,
+          "refPer": 13.0,
+          "discountPct": -61.5,
+          "verified": false
         }
       ]
     },
@@ -3301,6 +3499,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 24.75,
+          "refPer": 24.75,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 24.75,
@@ -3417,6 +3624,15 @@
           "refPer": 21.25,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 21.25,
+          "refPer": 21.25,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -3521,6 +3737,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 101.0,
+          "refPer": 101.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 101.0,
@@ -3637,6 +3862,15 @@
           "refPer": 36.33,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 36.33,
+          "refPer": 36.33,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -3741,6 +3975,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 29.31,
+          "refPer": 29.31,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 29.31,
@@ -3857,6 +4100,15 @@
           "refPer": 109.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 109.0,
+          "refPer": 109.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -3961,6 +4213,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 109.0,
+          "refPer": 109.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 109.0,
@@ -4077,6 +4338,15 @@
           "refPer": 56.9,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 56.9,
+          "refPer": 56.9,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -4181,6 +4451,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 16.58,
+          "refPer": 16.58,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 16.58,
@@ -4297,6 +4576,15 @@
           "refPer": 19.08,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 19.08,
+          "refPer": 19.08,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -4401,6 +4689,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 1290.0,
+          "refPer": 1290.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 1290.0,
@@ -4517,6 +4814,15 @@
           "refPer": 990.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 990.0,
+          "refPer": 990.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -4621,6 +4927,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 3590.0,
+          "refPer": 3590.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 3590.0,
@@ -4737,6 +5052,15 @@
           "refPer": 1990.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 1990.0,
+          "refPer": 1990.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -4841,6 +5165,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 7199.0,
+          "refPer": 7199.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 7199.0,
@@ -4957,6 +5290,15 @@
           "refPer": 5290.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 5290.0,
+          "refPer": 5290.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -5061,6 +5403,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 990.0,
+          "refPer": 990.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 990.0,
@@ -5177,6 +5528,15 @@
           "refPer": 1990.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 1990.0,
+          "refPer": 1990.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -5281,6 +5641,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 799.0,
+          "refPer": 799.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 799.0,
@@ -5397,6 +5766,15 @@
           "refPer": 490.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 490.0,
+          "refPer": 490.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -5501,6 +5879,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 32511.0,
+          "refPer": 32511.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 32511.0,
@@ -5617,6 +6004,15 @@
           "refPer": 29900.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 29900.0,
+          "refPer": 29900.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -5721,6 +6117,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 30990.0,
+          "refPer": 30990.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 30990.0,
@@ -5837,6 +6242,15 @@
           "refPer": 4490.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 4490.0,
+          "refPer": 4490.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -5941,6 +6355,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 4390.0,
+          "refPer": 4390.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 4390.0,
@@ -6057,6 +6480,15 @@
           "refPer": 19900.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 19900.0,
+          "refPer": 19900.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -6161,6 +6593,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 22900.0,
+          "refPer": 22900.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 22900.0,
@@ -6277,6 +6718,15 @@
           "refPer": 26400.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 26400.0,
+          "refPer": 26400.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -6381,6 +6831,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 28400.0,
+          "refPer": 28400.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 28400.0,
@@ -6497,6 +6956,15 @@
           "refPer": 46900.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 46900.0,
+          "refPer": 46900.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -6601,6 +7069,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 50900.0,
+          "refPer": 50900.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 50900.0,
@@ -6717,6 +7194,15 @@
           "refPer": 32900.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 32900.0,
+          "refPer": 32900.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -6821,6 +7307,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 36999.0,
+          "refPer": 36999.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 36999.0,
@@ -6937,6 +7432,15 @@
           "refPer": 44900.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 44900.0,
+          "refPer": 44900.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -7041,6 +7545,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 42900.0,
+          "refPer": 42900.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 42900.0,
@@ -7157,6 +7670,15 @@
           "refPer": 27900.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 27900.0,
+          "refPer": 27900.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -7261,6 +7783,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 15580.0,
+          "refPer": 15580.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 15580.0,
@@ -7377,6 +7908,15 @@
           "refPer": 15800.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 15800.0,
+          "refPer": 15800.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -7481,6 +8021,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 6490.0,
+          "refPer": 6490.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 6490.0,
@@ -7597,6 +8146,15 @@
           "refPer": 13150.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 13150.0,
+          "refPer": 13150.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -7701,6 +8259,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 15390.0,
+          "refPer": 15390.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 15390.0,
@@ -7817,6 +8384,15 @@
           "refPer": 5790.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 5790.0,
+          "refPer": 5790.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -7921,6 +8497,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 2990.0,
+          "refPer": 2990.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 2990.0,
@@ -8037,6 +8622,15 @@
           "refPer": 16999.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 16999.0,
+          "refPer": 16999.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -8147,6 +8741,15 @@
           "refPer": 14990.0,
           "discountPct": null,
           "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 14990.0,
+          "refPer": 14990.0,
+          "discountPct": null,
+          "verified": false
         }
       ]
     },
@@ -8251,6 +8854,15 @@
         },
         {
           "runDate": "2026-12-25",
+          "coupangPer": null,
+          "momoPer": null,
+          "pchomePer": 2590.0,
+          "refPer": 2590.0,
+          "discountPct": null,
+          "verified": false
+        },
+        {
+          "runDate": "2026-12-26",
           "coupangPer": null,
           "momoPer": null,
           "pchomePer": 2590.0,
